@@ -53,7 +53,7 @@ def generate_dynamic_data(evaluation_string):
 
 template_data = None
 # Open the questions JSON file
-with open('webvoyager.json', 'r') as questions_file:
+with open('webvoyager_template.json', 'r') as questions_file:
     template_data = json.load(questions_file)
 
 updated_data = []
