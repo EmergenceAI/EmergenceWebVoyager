@@ -1,0 +1,88 @@
+import json
+from datetime import datetime, timedelta
+
+def generate_valentines_week():
+    now = datetime.now()
+    year = now.year
+    valentines_day = datetime(year, 2, 14)
+    # Find the Sunday before or on Valentine's Day
+    start_date = valentines_day - timedelta(days=valentines_day.weekday() + 1)
+    # Find the Sunday after Valentine's Day
+    end_date = start_date + timedelta(days=7)
+    # If the current date is past the end date, update to the next year
+    if now > end_date:
+        year += 1
+        valentines_day = datetime(year, 2, 14)
+        start_date = valentines_day - timedelta(days=valentines_day.weekday() + 1)
+        end_date = start_date + timedelta(days=7)
+    date_range = f"Valentine's Day week, {start_date.strftime('%B %d')}-{end_date.strftime('%d')}, {year}"
+    return date_range
+
+def generate_weekend_dates_after_x_days(x_days):
+    # Gets the weekend dates after x days in the format "Jan 20-22, 2025"
+    now = datetime.now()
+    target_date = now + timedelta(days=x_days)
+    
+    # Find the next Friday after the target date
+    days_until_friday = (4 - target_date.weekday() + 7) % 7
+    friday = target_date + timedelta(days=days_until_friday)
+    sunday = friday + timedelta(days=2)
+    
+    # Format the dates
+    date_range = f"{friday.strftime('%b %d')}-{sunday.strftime('%d')}, {friday.year}"
+    return date_range
+
+
+def generate_dynamic_data(evaluation_string):
+    """Generate dynamic data based on the evaluation string.
+    Note that this can potentially run unsafe code. Ensure that the input expressions are safe."""
+
+    safe_env = {
+        "now": datetime.now,
+        "timedelta": timedelta,
+        "generate_valentines_week": generate_valentines_week,
+        "generate_weekend_dates_after_x_days": generate_weekend_dates_after_x_days
+    }
+    expression = evaluation_string[len("@eval:"):]  # Remove the prefix
+        # Try to evaluate the expression using eval with a restricted environment
+    evaluated_expression = eval(expression, None, safe_env)
+   
+    print(f"Evaluated expression: {evaluated_expression}")
+    return evaluated_expression
+
+
+template_data = None
+# Open the questions JSON file
+with open('webvoyager.json', 'r') as questions_file:
+    template_data = json.load(questions_file)
+
+updated_data = []
+updated_task_index=1
+# Iterate over the baseline data and update with questions data
+for index, item in enumerate(template_data, start=1):
+    task_id = item.get('webvoyager_task_id')
+
+    # Create intent_updated field
+    intent_updated = item['intent_template']
+    for key, value in item['instantiation_dict'].items():
+        #print(f"Key: {key}, Value: {value}")
+        if value.startswith("@eval:"):  # For @eval prefix
+            value = generate_dynamic_data(value)
+        intent_updated = intent_updated.replace(f"{{{{{key}}}}}", str(value))
+    item['task'] = intent_updated
+    if item.get('status') == "removed":
+        continue
+    domain=item['webvoyager_task_alias'].split('--')[0]
+    # print(f"Updated intent for task {task_id}: {intent_updated}")
+    updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "original_webvoyager_task_id":task_id, "questions_for_annotation":item['questions_for_annotation']})
+    updated_task_index+=1
+today_date = datetime.now().strftime("%d_%m_%Y")
+
+new_file_name = f'webvoyager_instantiated_{today_date}.json'
+# Write the modified contents to a new JSON file
+with open(new_file_name, 'w') as new_file:
+    json.dump(updated_data, new_file, indent=4)
+
+new_file_name = f'webvoyager_instantiated_with_meta_{today_date}.json'
+with open(new_file_name, 'w') as new_file:
+    json.dump(template_data, new_file, indent=4)
