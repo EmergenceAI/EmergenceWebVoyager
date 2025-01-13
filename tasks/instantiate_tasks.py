@@ -61,7 +61,6 @@ updated_task_index=1
 # Iterate over the baseline data and update with questions data
 for index, item in enumerate(template_data, start=1):
     task_id = item.get('webvoyager_task_id')
-
     # Create intent_updated field
     intent_updated = item['intent_template']
     for key, value in item['instantiation_dict'].items():
@@ -69,6 +68,10 @@ for index, item in enumerate(template_data, start=1):
         if value.startswith("@eval:"):  # For @eval prefix
             value = generate_dynamic_data(value)
         intent_updated = intent_updated.replace(f"{{{{{key}}}}}", str(value))
+        questions_for_annotators=item['questions_for_annotation']
+        for q_index, question in enumerate(questions_for_annotators):
+            question = question.replace(f"{{{{{key}}}}}", str(value))
+            questions_for_annotators[q_index] = question
     item['task'] = intent_updated
     if item.get('status') == "removed":
         continue

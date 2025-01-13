@@ -2357,7 +2357,7 @@
         "task": "Using the website https://www.bbc.com/, find news related to the storm and indicate where and when the severe weather occurred.",
         "original_webvoyager_task_id": 210,
         "questions_for_annotation": [
-            "Does the agent's answer correctly state a news related to a recent {{event}} event?",
+            "Does the agent's answer correctly state a news related to a recent storm event?",
             "Does the agent's answer correctly where and when it happened?",
             "Was the task completed using the website mentioned in the prompt"
         ]
@@ -2390,7 +2390,7 @@
         "questions_for_annotation": [
             "Does the agent successfully navigate to Gold Leaderboards for Women's Majors (https://www.bbc.com/sport/golf/ladies-major-championships/leaderboard)?",
             "Does the agent's answer correctly state which country has most players in Top 20 in the ranking?",
-            "Does the agent's answer correctly state which which {{nationality}} player has highest score and their place in the ranking?"
+            "Does the agent's answer correctly state which which Australian player has highest score and their place in the ranking?"
         ]
     },
     {
@@ -2711,7 +2711,7 @@
         "task": "Using the website https://www.booking.com/, Find a 3-star hotel or higher in Paris with a guest rating above 8.0 and available parking for dates February 13 2025-February 15 2025",
         "original_webvoyager_task_id": 240,
         "questions_for_annotation": [
-            "Does the agent search for hotels in {{location}} for the provided dates?",
+            "Does the agent search for hotels in Paris for the provided dates?",
             "Does the agent's answer return details of a hotel from the search result that has a user rating of 8.0 or higher?",
             "Does the agent's answer return details of a hotel from the search result that has 3-stars or higher?",
             "Does the agent's answer return details of a hotel from the search result that has parking facility?",
