@@ -700,12 +700,12 @@
             "Does the recipe have 50 or more reviews or ratings?",
             "Does the recipe include shrimp as an ingredient?",
             "Does the recipe include mussels as an ingredient?",
-            "Does the agent's answer correctly provide the atleast 2 main ingredients for the recipe?",
+            "Does the agent's answer correctly provide at least 2 main ingredients for the recipe?",
             "Does the agent's answer correctly provide the total time required for the recipe?",
             "Does the agent's answer correctly provide a summary of the preparation steps?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
-        "reference_answers": "'Easy Paella', 4.6 stars, 470 reviews, <Ingredients>, <preparation steps>, Total Time: 1 hr",
+        "reference_answers": "'Spanish Paella', 4.7 stars, 134 reviews, <Ingredients>, <preparation steps>, Total Time: 1 hr",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 31,
         "webvoyager_task_alias": "Allrecipes--31",
@@ -1991,17 +1991,17 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, check the release date and price for the latest version of the {{product}}.",
+        "intent_template": "Using the website {{website}}, check the price for the latest version of the {{product}}.",
         "instantiation_dict": {
-            "product": "iPhone",
+            "product": "iPhone 16",
             "website": "https://www.apple.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly provide details on the latest iPhone versions (iPhone 16)?",
-            "Does the agent's answer correctly provide details on the release dates for the latest iPhone versions (iPhone 16)?. This information is available in the Newsroom section of Apple Website.",
-            "Was the task completed using the website mentioned in the prompt: {{website}}"
+            "Does the agent's answer correctly provide details on the latest iPhone 16?",
+            "Does the agent's answer correctly provide details on the price of the iPhone 16?",
+            "Was the task completed using the website mentioned in the prompt?"
         ],
-        "reference_answers": "iPhone 15 ($799) or pro ($999) or pro Max ($1199); September 22, 2023",
+        "reference_answers": "iPhone 16 ($799); iPhone 16 Plus ($899); iPhone 16 Pro ($999); iPhone 16 Pro Max ($1,199)",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 91,
         "webvoyager_task_alias": "Apple--5",
@@ -2109,7 +2109,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Get information about the latest {{product}} model released by {{company}}, including its release date, base storage capacity, and starting price available on {{website}}",
+        "intent_template": "Get information about the latest {{product}} model released by {{company}}, including its base storage capacity and starting price available on {{website}}.",
         "instantiation_dict": {
             "product": "iPad mini",
             "company": "Apple",
@@ -2117,12 +2117,11 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer provide details of the latest iPad Mini product?",
-            "Does the agent's answer contain details about release date of the product?",
             "Does the agent's answer contain details about base storage capacity of the product?",
             "Does the agent's answer contain details about starting price of the product?",
-            "Was the task completed using the website mentioned in the prompt: {{website}}"
+            "Was the task completed using the website mentioned in the prompt?"
         ],
-        "reference_answers": "sixth-generation iPad Pro 11\u2011inch, iPad Pro 12.9\u2011inch; release date: October 26, 2022; base storage capacity 128 GB, starting price $799",
+        "reference_answers": "iPad Mini (6th generation); base storage capacity 64 GB, starting price $499",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 97,
         "webvoyager_task_alias": "Apple--11",
@@ -5901,7 +5900,7 @@
         },
         "questions_for_annotation": [
             "Does the agent find a page in the grammar section in Cambridge Dictionary on the difference between the words fewer and less?",
-            "Does the agent correctly state the difference answer provide examples illustrating when to use fewer and less from the page?"
+            "Does the agent correctly state the difference and provide examples illustrating when to use fewer and less from the page?"
         ],
         "reference_answers": "Article: 'Less or fewer?'; I do less work at weekends than I used to; Better cycle routes would mean fewer cars and fewer accidents.",
         "reference_answer_type": "possible",
