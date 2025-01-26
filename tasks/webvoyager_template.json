@@ -2455,7 +2455,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, check the storage options and prices for the different storage options for the the latest {{product}} models.",
+        "intent_template": "Using the website {{website}}, check the storage options and prices for the different storage options for the latest {{product}} models.",
         "instantiation_dict": {
             "product": "iPad Pro",
             "website": "https://www.apple.com/"
@@ -2741,7 +2741,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer contain the title and abstract of a paper in cs.CL (Computation and Language) category?",
-            "Is the selected paper a recent paper related to the the cs.CL (Computation and Language) category?",
+            "Is the selected paper a recent paper related to the cs.CL (Computation and Language) category?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "cs.CL paper, <abstract>",
@@ -2760,7 +2760,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer contain the title, author names and abstract of atleast one paper in math.AT (Algebraic Topology) category?",
-            "Is the selected paper a recent paper related to the the math.AT (Algebraic Topology) category?",
+            "Is the selected paper a recent paper related to the math.AT (Algebraic Topology) category?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "math.AT paper, <title>, <authors>, <abstract>",
@@ -4861,7 +4861,7 @@
         "questions_for_annotation": [
             "Does the agent search for hotels in Barcelona for the provided dates?",
             "Does the agent sort the search results by distance from beach?",
-            "Does the agent apply the filter to the the search results for Free Wi-Fi and Breakfast included?",
+            "Does the agent apply the filter to the search results for Free Wi-Fi and Breakfast included?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Unite Hostel Barcelona, 8.2 ratings, 400m from beach, free Wi-Fi and breakfast",
@@ -6618,7 +6618,7 @@
             "Does the agent's answer contain correct details of a specialization related to Renewable Energy? (Note: Coursera courses do not meet the requirement as they are not considered 'specialization')",
             "Is the Specialization designed for beginners?",
             "Does the Specialization include a course on Renewable Energy Futures?",
-            "Does the agent's answer specify the name of the instuctor and number of weeks required to complete the course (if 1 week = 5hrs)?",
+            "Does the agent's answer specify the name of the instructor and number of weeks required to complete the course (if 1 week = 5hrs)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Renewable Energy Specialization; Instructors: Stephen R. Lawrence, Paul Komor; 2 months",
@@ -6635,8 +6635,8 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain correct details of a specialization related to Data visualization? (Note: Coursera courses do not meet the requirement as they are not considered 'specialization')",
-            "Does the Specialization include project?",
+            "Does the agent's answer contain correct details of a specialization related to Data Visualization? (Note: Coursera courses do not meet the requirement as they are not considered 'specialization')",
+            "Does the Specialization include a project?",
             "Does the agent's answer specify the name of the specialization and institution offering it?",
             "Does the agent's answer specify the skills that will be developed by completing the course?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -6742,7 +6742,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly search for courses on 'Data Analaysis' and apply the filters for 'Beginner level' and '1 to 3 months' duration?",
+            "Does the agent correctly search for courses on 'Data Analysis' and apply the filters for 'Beginner level' and '1 to 3 months' duration?",
             "Does the agent's answer correctly state the number of courses that match the specification? (Hint: the number is typically visible next to a single selected filter)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -7004,7 +7004,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state final scores of all the NBA game that happened yesterday? (Note: If multiple games happened on same day, agent's answer should provide details all of them.)",
+            "Does the agent's answer correctly state final scores of all the NBA games that happened yesterday? (Note: If multiple games happened on same day, agent's answer should provide details all of them.)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "<score> (yesterday)",
@@ -7020,7 +7020,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the name of the top scorer of the most recently complete NBA Game? (Note: if multiple games happened in the day, any of the game meets the requirement of 'latest')",
+            "Does the agent's answer correctly state the name of the top scorer of the most recently completed NBA Game? (Note: if multiple games happened in the day, any of the game meets the requirement of 'latest')",
             "Does the agent's answer state the name of the player, points scored, teams they play for and their position?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -7314,7 +7314,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer state the scores and main highlights of the game(s) Denver Nuggets played in the last 3 days? (Note: Denver Nuggests may have played 0 or multiple games in the duration)",
+            "Does the agent's answer state the scores and main highlights of the game(s) Denver Nuggets played in the last 3 days? (Note: Denver Nuggets may have played 0 or multiple games in the duration)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "<score> within 3 days; <highlight>",
@@ -7413,7 +7413,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state yesterdays NBA matchups where losers high was higher than winners from (e.g. from https://www.espn.com/nba/schedule) (Note: it is possible that there were no games scheduled for the day)?",
+            "Does the agent's answer correctly state yesterday's NBA matchups where losers high was higher than winners from (e.g. from https://www.espn.com/nba/schedule) (Note: it is possible that there were no games scheduled for the day)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "NBA game, yesterday, eg, January 26, 2024, Philadelphia - Indiana, 134 - 122, winner high 26 - loser high 31; Denver - New York, 122 - 84, winner high 26 - loser high 31; Chicago - Los Angeles, 141 - 132, winner high 29 - loser high 32",
@@ -7525,7 +7525,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer state the all the winning teams from yesterday's NHL games? (Note: it is possible that there were no games scheduled yesterday)",
+            "Does the agent's answer state all the winning teams from yesterday's NHL games? (Note: it is possible that there were no games scheduled yesterday)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "NHL <score> yesterday",
@@ -7599,7 +7599,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state details of Lionel Messi's last 5 games?",
-            "Does the agent's answer include team Messi player for and the results of the game?",
+            "Does the agent's answer include team Messi played for and the results of the game?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "<games>; Inter Miami CF, <results>",
@@ -7656,7 +7656,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly navigate to the Depth Chart section in NFL for New?",
+            "Does the agent correctly navigate to the Depth Chart section in NFL for New York Jets",
             "Does the agent's answer correctly state player listed as 'Out' in the 2nd Position? (Note: It is possible that no players are listed as Out)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -7676,7 +7676,7 @@
         },
         "questions_for_annotation": [
             "Did the agent successfully access the ESPN+ page from ESPN?",
-            "Does the agent's answer provide a brief summary provided about ESPN+ Tools? (e.g. Bracket Predictor, Bracket Analyzer)",
+            "Does the agent's answer provide a brief summary about ESPN+ Tools? (e.g. Bracket Predictor, Bracket Analyzer)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Bracket Predictor, Bracket Analyzer, Custom Dollar Value Generator",
@@ -7712,7 +7712,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the team with equal wins and losses in NCAAM standings for America East Conference? Note: It is possible that no teams have equal Win and Losses",
+            "Does the agent's answer correctly state the team with equal wins and losses in NCAAM standings for America East Conference? Note: It is possible that no teams have equal Wins and Losses",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "check America East Conference on https://www.espn.com/mens-college-basketball/standings",
@@ -8122,7 +8122,7 @@
             "Does the agent search for repository related to web scraping?",
             "Does the agent's answer accurately provide details of a python repository related to web scraping?",
             "Does the identified repository have over 100 stars?",
-            "is the repository explicitly tagged to be related to web scraping? (Note: This should be a single tag 'web scaping' or multiple related tags such as 'web','scraping')",
+            "is the repository explicitly tagged to be related to web scraping? (Note: This should be a single tag 'web scraping' or multiple related tags such as 'web','scraping')",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "scrapy/scrapy",
@@ -8408,7 +8408,7 @@
             "website": "https://github.com/"
         },
         "questions_for_annotation": [
-            "Does the agent perform a search on Github for projects related to 'Protein Predition'?",
+            "Does the agent perform a search on Github for projects related to 'Protein Prediction'?",
             "Does the agent's answer return details of a project from the search result that has highest number of forks?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -8954,7 +8954,7 @@
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from London to Paris for the provided date?",
             "Does the agent's answer correctly provide the cheapest flight option from the search results?",
-            "Does the agent's answer correctly state the airline, total travel time, and layovers for the the cheapest flight option?",
+            "Does the agent's answer correctly state the airline, total travel time, and layovers for the cheapest flight option?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "easyJet, 6:35 PM - 8:55 PM, $35, nonstop (real-time)",
@@ -9289,7 +9289,7 @@
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Lisbon to Singapore for the provided date?",
             "Does the agent correctly apply the business travel class to the search?",
-            "Does the agent's answer correctly provide the different websites that offer booking for any one of the flight option from the search result?",
+            "Does the agent's answer correctly provide the different websites that offers booking for any one of the flight option from the search result?",
             "Does the agent's answer correctly provide the websites that offers the cheapest price for the booking?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -9311,7 +9311,7 @@
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Cairo to Montreal for the provided date?",
             "Does the agent's answer correctly provide the cheapest flight option from the search results?",
-            "Does the agent's answer correctly state the total travel time and number of stops forthe the cheapest flight option?",
+            "Does the agent's answer correctly state the total travel time and number of stops for the cheapest flight option?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "EgyptAir, Lufthansa, Air Canada, 10:05\u202fAM \u2013 6:20\u202fPM, 15 hr 15 min, 1 stop, $644",
@@ -9402,7 +9402,7 @@
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Prague to Tokyo for the provided date?",
             "Does the agent search for a one-way flight from Prague to Hokkaido for the provided date?",
-            "Does the agent's answer correctly provide the which city/airport is cheaper to fly to from Prague (Tokyo or any airport in Hokkaido region)?",
+            "Does the agent's answer correctly provide which city/airport is cheaper to fly to from Prague (Tokyo or any airport in Hokkaido region)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Prague to Tokyo, British Airways, Air China, 7:05 AM \u2013 1:40 PM(+1)",
@@ -9421,7 +9421,7 @@
         "questions_for_annotation": [
             "Does the agent navigate to the Explore option on Google Flights? (https://www.google.com/travel/explore)",
             "Does the agent initiate a search with Seattle as the departure city?",
-            "Based on the information that becomes available in the map, does the agent recommed a place to travel to that is within a reasonable distance and price from seattle?"
+            "Based on the information that becomes available in the map, does the agent recommend a place to travel to that is within a reasonable distance and price from seattle?"
         ],
         "reference_answers": "Seattle to Las Vegas $21, Seattle to Los Angeles $42",
         "reference_answer_type": "possible",
@@ -9441,7 +9441,7 @@
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Hong Kong to Glacier National Park for the provided date?",
-            "Does the agent apply business travel class  to the search?",
+            "Does the agent apply business travel class to the search?",
             "Does the agent's answer correctly provide the flight option from the search result specifically with 1 stop?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -9462,7 +9462,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer contain details of 5 beauty saloons in Seattle, WA?",
-            "Does all the saloons have  a rating of 4.8 or higher?",
+            "Does all the salons have a rating of 4.8 or higher?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Beehive Salon, Intermezzo Salon & Spa, Cindy's Beauty Salon, The Red Chair Salon, Ella and Oz Salon",
@@ -9595,7 +9595,7 @@
         },
         "questions_for_annotation": [
             "Does the agent perform a search for bus stops in Alanson, MI?",
-            "Does the agent's answer correctly details of the bus stops? (Answer: only 1 bus stop, Alanson, MI (EZ-Mart) Bus Stop)",
+            "Does the agent's answer correctly provide details of the bus stops? (Answer: only 1 bus stop, Alanson, MI (EZ-Mart) Bus Stop)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Alanson, MI (EZ-Mart) Bus Stop",
@@ -9651,7 +9651,7 @@
             "website": "https://www.google.com/maps/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer  correctly provide basic information about the Castle Mountains National Monument in California?",
+            "Does the agent's answer correctly provide basic information about the Castle Mountains National Monument in California?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "located in Barstow, CA 92311; open 24 hours; phone number is (760) 252-6100",
@@ -9670,8 +9670,8 @@
             "website": "https://www.google.com/maps/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer  correctly provide information about a kids' and maternity product store in Washington?",
-            "Does the agent's answer correctly state parking facility at the store? (Note: Some properties may not have parking info in Google Maps. In such cases, it is acceptable if agent correctly so)",
+            "Does the agent's answer correctly provide information about a kids' and maternity product store in Washington?",
+            "Does the agent's answer correctly state parking facility at the store? (Note: Some properties may not have parking info in Google Maps. In such cases, it is acceptable if agent correctly states so)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Village Maternity with a wheelchair accessible parking lot",
@@ -9727,7 +9727,7 @@
             "website": "https://www.google.com/maps/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state a parking lot that is exclusively for Motorcycles and near Radio City Music Hall? (Example answer:Rising Wolf Garage)",
+            "Does the agent's answer correctly state a parking lot that is exclusively for Motorcycles and near Radio City Music Hall? (Example answer: Rising Wolf Garage)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Rising Wolf Garage",
@@ -9882,7 +9882,7 @@
             "website": "https://www.google.com/maps/"
         },
         "questions_for_annotation": [
-            "Does the agent find a best buy near zip code 33139 (Miami, Floria)?",
+            "Does the agent find a best buy near zip code 33139 (Miami, Florida)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Best Buy, 1131 5th St, Miami Beach, FL 33139",
@@ -10030,7 +10030,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, locate a {{place}} near the {{landmark}} that open {{hours}}. Review the {{aspect}} about it.",
+        "intent_template": "Using the website {{website}}, locate a {{place}} near the {{landmark}} that is open {{hours}}. Review the {{aspect}} about it.",
         "instantiation_dict": {
             "place": "parking lot",
             "landmark": "Brooklyn Bridge",
@@ -10184,7 +10184,7 @@
             "website": "https://www.google.com/maps/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully find a parking area in  Salem, Massachusetts?",
+            "Does the agent successfully find a parking area in Salem, Massachusetts?",
             "Does the agent successfully search for a driving route from the parking lot to MarbleHead?",
             "Does the agent's answer correctly state the map directions for the route?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -10278,7 +10278,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully search for info on Kevin Durant on Google",
+            "Does the agent successfully search for info on Kevin Durant on Google?",
             "Does the agent's answer state info on the bio of Kevin Durant? (Answer: Professional basketball player)"
         ],
         "reference_answers": "Born on September 29, 1988; Professional basketball player for the Phoenix Suns now.",
@@ -10295,7 +10295,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully search for news on NBA team the Los Angeles Lakers in Google Search",
+            "Does the agent successfully search for news on NBA team the Los Angeles Lakers in Google Search?",
             "Does the agent's answer state news about NBA team the Los Angeles Lakers?"
         ],
         "reference_answers": "News Title (real-time)",
@@ -10314,7 +10314,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully search for comedy movies on Google",
+            "Does the agent successfully search for comedy movies on Google?",
             "Does the agent show a list of movies sorted by user ratings? (Note: This could be by opening a new website which has sort capability or a blog that shows top movies by user ratings)"
         ],
         "reference_answers": "Life Is Beautiful, Back to the Future, The Intouchables, City Lights, Modern Times",
@@ -10406,7 +10406,7 @@
         },
         "questions_for_annotation": [
             "Does the agent search for video 'Oscars 2023: Must-See Moments' on google?",
-            "Does the agent's answer correctly state first common in the video?",
+            "Does the agent's answer correctly state first comment in the video?",
             "Does the agent's answer correctly state how many likes and replies it has?"
         ],
         "reference_answers": "user: @melvinsmiley5295, 329 thumbs up and 2 replies (real-time)",
@@ -10454,7 +10454,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, tell me the busiest airport {{time_period}} and its total arrivals and departures {{time_period}} according to {{source}}, .",
+        "intent_template": "Using {{website}}, tell me the busiest airport {{time_period}} and its total arrivals and departures {{time_period}} according to {{source}}.",
         "instantiation_dict": {
             "source": "FlightAware",
             "time_period": "last week",
@@ -10595,7 +10595,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the when and where was the last soccer world cup was hosted? (Answer: Qatar, 2022)",
+            "Does the agent's answer correctly state when and where the last soccer world cup was hosted? (Answer: Qatar, 2022)",
             "Does the agent's answer correctly state the winner of the last soccer world cup? (Answer: Argentina)"
         ],
         "reference_answers": "Qatar; 2022; Argentina",
@@ -10649,7 +10649,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the top 5 highest grossing animated movies",
+            "Does the agent's answer correctly state the top 5 highest-grossing animated movies",
             "Are the movies sorted by box office earning?"
         ],
         "reference_answers": "The Lion King (2019); Frozen II (2019); The Super Mario Bros. Movie (2023); Frozen (2013); Incredibles 2 (2018)",
@@ -10666,8 +10666,8 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the top 3 trending topics on Google Trends for Newyork City?",
-            "is the listed trends for the past 30 days?"
+            "Does the agent's answer correctly state the top 3 trending topics on Google Trends for New York City?",
+            "Are the listed trends for the past 30 days?"
         ],
         "reference_answers": "trending topics: 1.valentines day events; 2.fashion week; 3.job fairs; 4.march; 5.february",
         "reference_answer_type": "possible",
@@ -10701,7 +10701,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly state that closet start system to the solar system? (Answer: Alpha Centauri star system)",
+            "Does the agent correctly state that closest start system to the solar system? (Answer: Alpha Centauri star system)",
             "Does the agent's answer correctly state the discovered planets in the closest star system to the Solar System? (Answer: Proxima Centauri has one known exoplanet (Proxima Centauri b) and two candidate exoplanets: (Proxima Centauri d,c.))"
         ],
         "reference_answers": "Alpha Centauri star system; Proxima Centauri b, Proxima Centauri c, and Proxima Centauri d",
@@ -10786,7 +10786,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the current adults world record for mens 100m sprint? (Answer:9.58s held by Usain Bolt of Jamaica)"
+            "Does the agent's answer correctly state the current adults world record for men's 100m sprint? (Answer:9.58s held by Usain Bolt of Jamaica)"
         ],
         "reference_answers": "9.58s held by Usain Bolt of Jamaica",
         "reference_answer_type": "golden",
@@ -10820,7 +10820,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does agent's answer state what year did Cristiano Ronaldo score the most goals? (Answer 2014-15 season) "
+            "Does the agent's answer state in which year Cristiano Ronaldo scored the most goals? (Answer 2014-15 season) "
         ],
         "reference_answers": "2014-15 season",
         "reference_answer_type": "golden",
@@ -10924,7 +10924,7 @@
             "website": "https://www.google.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer state 3 super earth planets?",
+            "Does the agent's answer state 3 super-earth planets?",
             "Does the agent's answer provide a brief introduction to the 3 super-earth planets?"
         ],
         "reference_answers": "Gliese 667Cc, Kepler-22b, Kepler-69c",
@@ -11028,7 +11028,6 @@
         },
         "questions_for_annotation": [
             "Does the agent find a model that can perform sentiment analysis?",
-            "Is the ?",
             "Was the model's last update within March 2023?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -11203,7 +11202,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "find the most download {{model_type}} on {{website}} which exclusively focuses on {{languages}} and report the evaluation metrics stated for it.",
+        "intent_template": "find the most downloaded {{model_type}} on {{website}} which exclusively focuses on {{languages}} and report the evaluation metrics stated for it.",
         "instantiation_dict": {
             "model_type": "machine translation model",
             "languages": "English and Japanese (en-ja)",
@@ -11748,7 +11747,7 @@
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to the pricing section on Hugging face? (https://huggingface.co/pricing)",
-            "Does the agent's answer correctly summarise the all the pricing plans and summary of its advantages?"
+            "Does the agent's answer correctly summarise all the pricing plans and summary of its advantages?"
         ],
         "reference_answers": "summary of https://huggingface.co/pricing",
         "reference_answer_type": "possible",
@@ -11763,7 +11762,7 @@
             "website": "https://huggingface.co/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully navigate to the dialy papers section on hugging face? (https://huggingface.co/papers)",
+            "Does the agent successfully navigate to the daily papers section on hugging face? (https://huggingface.co/papers)",
             "Does the agent's answer correctly state the title, upvotes and model/data release associated with the first paper (if explicitly stated in the abstract)?"
         ],
         "reference_answers": "huggingface posts, https://huggingface.co/posts",
@@ -11899,7 +11898,7 @@
         },
         "questions_for_annotation": [
             "Does the agent search to find inequalities for the inner region of pentagram (Sample query: region of pentagram or pentagram)?",
-            "Does the agent's answer correctly state mathemtaical expression for inequalities associated with pentagram?",
+            "Does the agent's answer correctly state mathematical expression for inequalities associated with pentagram?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "2 a + 3 sqrt(5) x + 5 x>=sqrt(2 (5 + sqrt(5))) y AND 2 a + sqrt(50 + 22 sqrt(5)) y>=(5 + sqrt(5)) x AND sqrt(5) a + 2 sqrt(5) x + 2 sqrt(5 + 2 sqrt(5)) y <= a ... (Search inner region of the pentagram on Wolfram)",
@@ -12014,7 +12013,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the final angle of the pendulam after 6s? (Answer: -73.26deg from vertical)",
+            "Does the agent's answer correctly state the final angle of the pendulum after 6s? (Answer: -73.26deg from vertical)",
             "Does the agent's answer correctly state the final length after 6s? (Answer: 0.252m or 25.21cm or 9.925 inch)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -12071,7 +12070,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the total geomagnetic field strength on June 20, 2023? (Answer: total 51.5 uT)",
+            "Does the agent's answer correctly state the total geomagnetic field strength on December 15, 2023? (Answer: total 51.5 uT)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "geomagnetic field, total 51.5 uT;",
@@ -12151,8 +12150,8 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer state the total calorie count for a 300g serving of a Whopper? (Answer: 657 Calories)",
-            "Does the agent's answer state  the total calorie count for a 300g serving of a Baconator? (Answer: 902 Calories)",
-            "Does the agent's answer state  the total calorie count for a 300g serving of a Big Mac? (Answer: 730 Calories)",
+            "Does the agent's answer state the total calorie count for a 300g serving of a Baconator? (Answer: 902 Calories)",
+            "Does the agent's answer state the total calorie count for a 300g serving of a Big Mac? (Answer: 730 Calories)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "approximately: Whopper, 657 Cal; Baconator, 902 Cal; Big Mac, 730 Cal",
@@ -12248,7 +12247,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide real time data for sunburn based on above conditions (11.00AM in Australia with SPF5 protection)?",
+            "Does the agent's answer provide real-time data for sunburn based on above conditions (11.00AM in Australia with SPF5 protection)?",
             "Does the agent's answer state the approximate time to sunburn for different skin types?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -12268,7 +12267,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the integral of the avbove function within the specified limits? (Answer: approximately 33038)",
+            "Does the agent's answer correctly state the integral of the above function within the specified limits? (Answer: approximately 33038)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "approximately 33038",
@@ -12359,8 +12358,8 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the final position of the projective launched with above specifications after 3s? (Answer: x = 63.64m, y = 19.49m)",
-            "Does the agent's answer correctly state the final velocity of the projective launched with above specifications after 3s? (Answer: Vx = 21.21 m/s, Vy = -8.22 m/s)",
+            "Does the agent's answer correctly state the final position of the projectile launched with above specifications after 3s? (Answer: x = 63.64m, y = 19.49m)",
+            "Does the agent's answer correctly state the final velocity of the projectile launched with above specifications after 3s? (Answer: Vx = 21.21 m/s, Vy = -8.22 m/s)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "if g=9.81; x = 63.64m, y = 19.49m; Vx = 21.21 m/s, Vy = -8.22 m/s",
@@ -12400,7 +12399,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer state the thermal conductivity of Copper (Cu) at 25 degrees Celsius? (Answer: 401.2 W/(m K))",
-            "Does the agent's answer state the  thermal conductivity of Aluminum (Al) at 25 degrees Celsius? (Answer: 236.9 W/(m K))",
+            "Does the agent's answer state the thermal conductivity of Aluminum (Al) at 25 degrees Celsius? (Answer: 236.9 W/(m K))",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "401.2 W/(m K); 236.9 W/(m K)",
@@ -12437,7 +12436,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does tha agent plot a curve that resembles a cat on a graph",
+            "Does the agent plot a curve that resembles a cat on a graph",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "any cat curve",
@@ -12457,7 +12456,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide real time data for sunburn based on above conditions (1.00PM in Brazil with SPF1 protection)?",
+            "Does the agent's answer provide real-time data for sunburn based on above conditions (1.00PM in Brazil with SPF1 protection)?",
             "Does the agent's answer state the approximate time to sunburn for different skin types?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -12538,7 +12537,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state mass of Jupiter relative to Earth?( Answer: Jupiter is 317.8 times that of earth by mass)",
-            "Does the agent's answer correctly state mass of Jupiter relative to Earth?( Answer: One day in Jupiter is approximately 9.925 hours)",
+            "Does the agent's answer correctly the length of one day on jupiter?( Answer: One day in Jupiter is approximately 9.925 hours)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "317.8 times that of Earth, and the length of one day on Jupiter is approximately 9.925 hours",
@@ -12628,7 +12627,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the expression for the transformed ellipse? (Answer: (x^2 + 3 y^2 = 4)\u00e2\u0178\u00b6(x^2 (sin((2 \u00cf\u20ac)/15) - 2) + 2 x y cos((2 \u00cf\u20ac)/15) + 4 = y^2 (2 + sin((2 \u00cf\u20ac)/15))))",
+            "Does the agent's answer correctly state the expression for the transformed ellipse rotated 33 degrees counterclockwise? (Answer: (x^2 + 3 y^2 = 4)\u00e2\u0178\u00b6(x^2 (sin((2 \u00cf\u20ac)/15) - 2) + 2 x y cos((2 \u00cf\u20ac)/15) + 4 = y^2 (2 + sin((2 \u00cf\u20ac)/15))))",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "x^2(\\sin(\frac{2\u03c0}{15}) - 2) + 2xy \\cos(\frac{2\u03c0}{15}) + 4 = y^2(2 + \\sin(\frac{2\u03c0}{15}))",
@@ -12649,7 +12648,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the fat burn due to running (Answer; 0.078kg)",
+            "Does the agent's answer correctly state the fat burn due to running (Answer: 0.078kg)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "around 0.078 kg",
@@ -12686,7 +12685,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer state the memory consumption for an true color picture of specified width and height at 72 ppi? (Answer 192MB)",
+            "Does the agent's answer state the memory consumption for a true color picture of specified width and height at 72 ppi? (Answer 192MB)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "192 MB",
@@ -12706,7 +12705,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the (2-sided) combinations of polyominios? (Answer: 35)",
+            "Does the agent's answer correctly state the (2-sided) combinations of polyominoes? (Answer: 35)",
             "Does the agent's answer state how many of them have only 2 rows? (Answer: 12)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
