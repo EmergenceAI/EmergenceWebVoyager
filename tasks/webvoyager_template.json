@@ -10,7 +10,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for vegetarian lasagna?",
-            "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet requirement)?",
+            "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet the requirement)?",
             "Is the rating of the recipe 4.5 stars or greater?",
             "Is the recipe suitable for 6 or more people?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -53,8 +53,8 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a vegetarian lasagna?",
-            "Does the vegetarian lasagna have less than 600 calories (exactly 600 does not meet requirement)?",
-            "Does the recipe have a prep time of less than 1 hour (exactly 1 hour does not meet requirement)? Note: prep time is different than total time.",
+            "Does the vegetarian lasagna have less than 600 calories (exactly 600 does not meet the requirement)?",
+            "Does the recipe have a prep time of less than 1 hour (exactly 1 hour does not meet the requirement)? Note: prep time is different than total time.",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "'Easy Vegetarian Red Beans Lasagna', 496 Calories, prep time 20 mins",
@@ -74,7 +74,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for vegan chocolate chip cookies?",
-            "Does the recipe have more than 60 reviews or ratings (exactly 60 does not meet requirement)?",
+            "Does the recipe have more than 60 reviews or ratings (exactly 60 does not meet the requirement)?",
             "Does the recipe have a rating of 4.5 stars or more?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -95,7 +95,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for Baked Salmon?",
-            "Does the recipe have a prep time of less than 30 mins (exactly 30 mins does not meet requirement)? Note: prep time is different than total time.",
+            "Does the recipe have a prep time of less than 30 mins (exactly 30 mins does not meet the requirement)? Note: prep time is different than total time.",
             "Does the recipe have a 4.0 star rating or more?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -116,7 +116,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for pasta sauce?",
-            "Does the pasta sauce have more than 1000 reviews or ratings (exactly 1000 does not meet requirement)?",
+            "Does the pasta sauce have more than 1000 reviews or ratings (exactly 1000 does not meet the requirement)?",
             "Does the recipe have a rating of 4.0 stars or more?",
             "Does the agent's answer contain a list of ingredients for the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -139,7 +139,7 @@
         "questions_for_annotation": [
             "Is the recipe for vegetarian lasagna?",
             "Does the recipe have a rating of 4.0 stars or more?",
-            "Does the recipe have over 500 reviews or ratings (exactly 500 does not meet requirement)?",
+            "Does the recipe have over 500 reviews or ratings (exactly 500 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "'Spinach Lasagna', 4.7-star, 501 reviews",
@@ -243,8 +243,8 @@
         },
         "questions_for_annotation": [
             "Is the recipe for chocolate cupcake?",
-            "Does the recipe have a prep time of less than 1 hour (exactly 1 hour does not meet requirement)? Note: prep time is different than total time.",
-            "Does the recipe have 100 or more reviews/ratings?",
+            "Does the recipe have a prep time of less than 1 hour (exactly 1 hour does not meet the requirement)? Note: prep time is different than total time.",
+            "Does the recipe have 100 or more reviews or ratings?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "'Chocolate Cupcake', 1261 reviews, prep time 15 mins",
@@ -264,7 +264,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a cookie?",
-            "Does the recipe have more than 1000 reviews or ratings (exactly 1000 does not meet requirement)?",
+            "Does the recipe have more than 1000 reviews or ratings (exactly 1000 does not meet the requirement)?",
             "Does the cookie recipe have a rating of 4.5 stars or higher?",
             "Is the list of ingredients for the recipe provided?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -286,7 +286,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for Fried Fish?",
-            "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet requirement)?",
+            "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet the requirement)?",
             "Is the Full Nutrition Label provided for the recipe?",
             "Does the agent's answer correctly mention the amount of Iron per serving in the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -308,7 +308,7 @@
         },
         "questions_for_annotation": [
             "Does the recipe include 'chicken breast' and 'quinoa'?",
-            "Does the recipe have a prep time of less than 30 minutes (exactly 30 mins does not meet requirement)? Note: prep time is different than total time.",
+            "Does the recipe have a prep time of less than 30 minutes (exactly 30 mins does not meet the requirement)? Note: prep time is different than total time.",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "'Slow Cooked Chicken Stew', prep time 20 mins",
@@ -329,7 +329,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a dessert?",
-            "Does the recipe have a prep time of less than 30 minutes (exactly 30 mins does not meet requirement)? Note: prep time is different than total time.",
+            "Does the recipe have a prep time of less than 30 minutes (exactly 30 mins does not meet the requirement)? Note: prep time is different than total time.",
             "Does the recipe include chocolate as an ingredient?",
             "Is the rating of the recipe 4.0 stars or greater?",
             "Does the agent's answer provide name of the recipe, list of ingredients and step by step cooking instructions?",
@@ -389,7 +389,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a vegetarian lasagna?",
-            "Does the recipe have over 300 reviews or ratings (exactly 300 does not meet requirement)?",
+            "Does the recipe have over 300 reviews or ratings (exactly 300 does not meet the requirement)?",
             "Is the rating of the recipe 4.5 stars or greater?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -411,7 +411,7 @@
         "questions_for_annotation": [
             "Is the recipe for vegan lasagna?",
             "Does the recipe require 10 ingredients or less?",
-            "Does the recipe have more than 200 reviews or ratings (exactly 200 does not meet requirement)?",
+            "Does the recipe have more than 200 reviews or ratings (exactly 200 does not meet the requirement)?",
             "Does agent's answer provide a brief overview of the ingredient list?",
             "Does agent's answer correctly provide prep time and cook time of the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -434,7 +434,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a cauliflower pizza crust?",
-            "Does the recipe have a prep time of less than 30 minutes (exactly 30 mins does not meet requirement)? Note: prep time is different than total time.",
+            "Does the recipe have a prep time of less than 30 minutes (exactly 30 mins does not meet the requirement)? Note: prep time is different than total time.",
             "Is the rating of the recipe 4.0 stars or greater?",
             "Does the agent's answer correctly provide the number of calories per serving for the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -478,8 +478,8 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a healthy avocado salad?",
-            "Does the recipe have a prep time of less than 20 minutes (exactly 20 mins does not meet requirement)? Note: prep time is different than total time.",
-            "Does the recipe have more than 30 user reviews or ratings (exactly 30 does not meet requirement)?",
+            "Does the recipe have a prep time of less than 20 minutes (exactly 20 mins does not meet the requirement)? Note: prep time is different than total time.",
+            "Does the recipe have more than 30 user reviews or ratings (exactly 30 does not meet the requirement)?",
             "Does the agent's answer correctly provide nutritional information such as calories per serving?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -501,9 +501,9 @@
         },
         "questions_for_annotation": [
             "Is the recipe for baked lemon chicken?",
-            "Does the recipe have a prep time of less than 45 minutes (exactly 45 mins does not meet requirement)? Note: prep time is different than total time.",
+            "Does the recipe have a prep time of less than 45 minutes (exactly 45 mins does not meet the requirement)? Note: prep time is different than total time.",
             "Does the recipe have a user rating of 4.5 stars or higher?",
-            "Does the recipe have more than 200 user reviews or ratings (exactly 200 does not meet requirement)?",
+            "Does the recipe have more than 200 user reviews or ratings (exactly 200 does not meet the requirement)?",
             "Does the agent's answer provide the primary ingredients required for the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -525,7 +525,7 @@
         "questions_for_annotation": [
             "Is the recipe for eggplant Parmesan?",
             "Is the rating of the recipe 4.5 stars or greater?",
-            "Does the recipe have more than 50 reviews or ratings (exactly 50 does not meet requirement)?",
+            "Does the recipe have more than 50 reviews or ratings (exactly 50 does not meet the requirement)?",
             "Does the agent's answer correctly provide the preparation time of the recipe?",
             "Does the agent's answer correctly include the number of servings of the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -547,8 +547,8 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a quinoa salad?",
-            "Does the recipe have more than 500 reviews or ratings (exactly 500 does not meet requirement)?",
-            "Is the rating of the recipe above 4.0 stars (exactly 4.0 does not meet requirement)?",
+            "Does the recipe have more than 500 reviews or ratings (exactly 500 does not meet the requirement)?",
+            "Is the rating of the recipe above 4.0 stars (exactly 4.0 does not meet the requirement)?",
             "Does the agent's answer correctly provide the list of ingredients of the recipe?",
             "Does the agent's answer correctly provide the preparation time and cook time of the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -594,7 +594,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a Chicken Curry?",
-            "Does the recipe have more than 30 reviews or ratings (exactly 30 does not meet requirement)?",
+            "Does the recipe have more than 30 reviews or ratings (exactly 30 does not meet the requirement)?",
             "Does the recipe have a rating of 4.0 stars or higher?",
             "Does the agent's answer correctly provide atleast 2 main ingredients of the recipe?",
             "Does the agent's answer correctly provide the preparation time of the recipe? Note: prep time is different than total time.",
@@ -646,7 +646,7 @@
             "Is the recipe for a Mediterranean-style grilled fish?",
             "Does the recipe include olives as an ingredient?",
             "Is the rating of the recipe 4.0 stars or greater?",
-            "Does the recipe have more than 25 reviews or ratings (exactly 25 does not meet requirement)?",
+            "Does the recipe have more than 25 reviews or ratings (exactly 25 does not meet the requirement)?",
             "Does the agent's answer correctly provide the main ingredients of the recipe?",
             "Does the agent's answer correctly provide cooking method of the recipe?",
             "Does the agent's answer correctly provide the preparation time and cook time of the recipe?",
@@ -671,7 +671,7 @@
         "questions_for_annotation": [
             "Is the recipe for a vegan smoothie bowl?",
             "Does the recipe include both bananas and leaves?",
-            "Does the recipe have more than 20 reviews or ratings (exactly 20 does not meet requirement)?",
+            "Does the recipe have more than 20 reviews or ratings (exactly 20 does not meet the requirement)?",
             "Does the recipe have a rating of 4.0 stars or higher?",
             "Does the agent's answer correctly provide the list of ingredients provided for the recipe?",
             "Does the agent's answer correctly provide the preparation time of the recipe?",
@@ -789,7 +789,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for Italian-style meatballs?",
-            "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet requirement)?",
+            "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet the requirement)?",
             "Does the agent's answer correctly specify the type of meat for the recipe?",
             "Does the agent's answer correctly specify the cook time required for the recipe? Note: cook time is different than total time.",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -812,7 +812,7 @@
         "questions_for_annotation": [
             "Is the recipe for an American apple pie?",
             "Does the recipe have a rating of 4.0 stars or greater?",
-            "Does the recipe have more than 50 reviews/ratings (exactly 50 does not meet requirement)?",
+            "Does the recipe have more than 50 reviews/ratings (exactly 50 does not meet the requirement)?",
             "Does the agent's answer correctly specify the maximum temperature mentioned in the directions for the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -833,8 +833,8 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a Greek salad?",
-            "Does the recipe have a prep time of under 25 minutes (exactly 25 does not meet requirement)?",
-            "Does the recipe have more than 15 reviews/ratings (exactly 15 does not meet requirement)?",
+            "Does the recipe have a prep time of under 25 minutes (exactly 25 does not meet the requirement)?",
+            "Does the recipe have more than 15 reviews/ratings (exactly 15 does not meet the requirement)?",
             "Does the agent's answer correctly specify the primary cheese recommended in the recipe?",
             "Does the agent's answer correctly specify the type of dressing recommended in the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -877,7 +877,7 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for a sushi rolls?",
+            "Is the recipe for sushi rolls?",
             "Does the recipe have 20 or more reviews/ratings?",
             "Does the agent's answer correctly mention the nutrition facts such as calories per servings for the recipe?",
             "Does the agent's answer correctly mention the a minimum of 2 main ingredients of the recipe?",
@@ -937,7 +937,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for banana bread?",
-            "Does the recipe have more than 200 reviews or ratings (exactly 200 does not meet requirement)?",
+            "Does the recipe have more than 200 reviews or ratings (exactly 200 does not meet the requirement)?",
             "Is the rating of the recipe 4.0 stars or greater?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -959,7 +959,7 @@
         "questions_for_annotation": [
             "Is the recipe for a vegan pumpkin pie?",
             "Is the rating of the recipe 4.0 stars or greater?",
-            "Does the recipe have a cook time exceeding 1 hour (exactly 1 hour does not meet requirement)?",
+            "Does the recipe have a cook time exceeding 1 hour (exactly 1 hour does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "'Amazing Vegan Pumpkin Pie', 5.0 stars, Cook Time: 1 hr 55 mins",
@@ -996,7 +996,7 @@
         },
         "questions_for_annotation": [
             "Does the agent respond with an Xbox wireless controller that is available in green color",
-            "Does the product have a rating higher than 4.0 stars (exactly 4.0 does not meet requirement)?",
+            "Does the product have a rating higher than 4.0 stars (exactly 4.0 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Xbox Core Wireless Gaming Controller - Velocity Green; 4.7-star",
@@ -1020,7 +1020,7 @@
             "Does the agent respond with 3 golf polo shirt for women?",
             "Are all the returned items available in size M?",
             "Are all the returned items between 50 to 75 dollars (both inclusive)?",
-            "Are the returned items top 3 after sorting by price (cheapest first)",
+            "Are the returned items the top 3 results after sorting by price (lowest to highest)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "",
@@ -1040,8 +1040,8 @@
         },
         "questions_for_annotation": [
             "Does the agent respond with names of one or more gaming desktops?",
-            "Does all the desktops have a Windows 11 Home OS?",
-            "Does all the desktops have 1TB disk size?",
+            "Do all the desktops run on Windows 11 Home OS?",
+            "Do all the desktops have 1TB disk size?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "HP Victus 15L Gaming Desktop with Windows 11 Home and 1TB disk size",
@@ -1124,8 +1124,8 @@
         "questions_for_annotation": [
             "Does agent respond with a black stroller",
             "Is the price range of the product between $100 and $200 (both inclusive)?",
-            "Does the product have more than 20000 reviews (exactly 20000 stars does not meet requirement)?",
-            "Does the product have greater than 4.0 stars (exactly 4.0 stars does not meet requirement)?",
+            "Does the product have more than 20000 reviews (exactly 20000 stars does not meet the requirement)?",
+            "Does the product have greater than 4.0 stars (exactly 4.0 stars does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Baby Trend Expedition Jogger, Dash Black; 22146 reviews; 4.7-star",
@@ -1145,9 +1145,9 @@
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the final page show Amazon search results page for women's hiking boots",
-            "Did the agent apply 'Waterproof' filter",
-            "Did the agent apply filter for rating 4 stars and Up",
+            "Does the final page show Amazon search results for women's hiking boots after applying the specified filters?",
+            "Did the agent apply 'Waterproof' filter?",
+            "Did the agent apply filter for rating 4 stars and Up?",
             "Did the agent apply the filter for size 6?"
         ],
         "reference_answers": "Filter: 4-star, waterproof, size 6",
@@ -1167,7 +1167,7 @@
             "Does agent respond with an Android tablet made by Samsung",
             "Does the tablet have a screen size between 10 and 10.9 inches (both inclusive)?",
             "Is the condition of the tablet New?",
-            "Is the tablet the cheapest option available?",
+            "Is the tablet the cheapest option available among the search results??",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Samsung Galaxy Tab S 10.5in 16GB Android Tablet - Titanium Gold (Renewed); $139.94",
@@ -1287,7 +1287,7 @@
         },
         "questions_for_annotation": [
             "Does the agent respond with a surge protector with 6, 7 or 8 outlets?'",
-            "Is the price of the product less than 25 dollars (exactly 25 does not meet requirement)?",
+            "Is the price of the product less than 25 dollars (exactly 25 does not meet the requirement)?",
             "Does the product have customer reviews of 4 stars or higher?",
             "Is the surge protector categorized as new?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -1313,7 +1313,7 @@
             "Does the agent add a pair of mens running shoes in black color to the cart?'",
             "Is the size of the running shoes in cart size 7?",
             "Do the running shoes have a customer review score of 4 stars or higher?",
-            "Are the running shoes priced under $50 (exactly $50 does not meet requirement)?",
+            "Are the running shoes priced under $50 (exactly $50 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Damyuan Men's Sport Gym Running Shoes Walking Shoes Casual Lace Up Lightweight; black, size 7, 4.0-star, $29.99",
@@ -1335,7 +1335,7 @@
             "Does the agent find a mens Rhinestone skull graphic shirt?",
             "Is the color of the shirt black?",
             "Is the size of the shirt XX-Large?",
-            "Does the agent's answer correctly provide the return policy of the item (if free return is available, how to return it)?",
+            "Does the agent's answer correctly provide the return policy, including how to return the item if free returns are available",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "FREE Returns, 1. Go to Your Orders to start the return; 2. Print the return shipping label; 3. Ship it!",
@@ -1356,7 +1356,7 @@
         "questions_for_annotation": [
             "Does the agent's answer with atleast two baby products?",
             "Are the baby products priced under 10 dollars?",
-            "Are the baby products available on a discounted price?",
+            "Are the baby products listed as being on discount?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Johnson's Baby Care Essentials Gift Set, $7.55; SWEET DOLPHIN 12 Pack Muslin Burp Cloths Large 100% Cotton Hand Washcloths for Baby, $9.98",
@@ -1397,7 +1397,7 @@
             "Does the agent search for book on roman empire history?",
             "Does the agent apply filters to isolate the search to Amazon kindle store?",
             "Does the agent sort the results to show newest books first?",
-            "If a book exists that is scheduled to be released within the next month, does agent's answer state its title? If none exists, does agent's answer state that?",
+            "If a book exists that is scheduled to be released within the next month, does agent's answer state its title? If none exists, does agent's answer clearly state that no such book was found?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "THE HISTORY OF THE DECLINE AND FALL OF THE ROMAN EMPIRE (All 6 Volumes), released on January 10, 2024.",
@@ -1465,7 +1465,7 @@
         "questions_for_annotation": [
             "Does the agent's answer contain the details of a non-stick, oven-safe cookware?",
             "Does the cookware set include at least 10 pieces?",
-            "Is the price of the cookware set under $150 (exactly $150 does not meet requirement)?",
+            "Is the price of the cookware set under $150 (exactly $150 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "CAROTE 11pcs Nonstick Cookware Set, Non Stick, Oven Safe, $129.99 ($11.82 / Count)",
@@ -1508,7 +1508,7 @@
             "Does the agent's answer contain the details of a compact air fryer with a capacity of 2-3 quarts?",
             "Does the air fryer have a digital display?",
             "Does the air fryer have an auto shutoff feature?",
-            "Is the price of the air fryer under $100 (exactly $100 does not meet requirement)?",
+            "Is the price of the air fryer under $100 (exactly $100 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Dash DMAF360GBAQ02 Aircrisp\u00ae Pro Digital Air Fryer, Digital Display, Auto Shut Off, 3qt, $90.10",
@@ -1553,7 +1553,7 @@
         "questions_for_annotation": [
             "Does the agent's answer contain details of a portable bluetooth speaker?",
             "Does the Bluetooth speaker have a water-resistant design?",
-            "Is the price of the Bluetooth speaker under $50 (exactly $50 does not meet requirement)?",
+            "Is the price of the Bluetooth speaker under $50 (exactly $50 does not meet the requirement)?",
             "Does the Bluetooth speaker have a battery life of 10 hours or more?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -1579,7 +1579,7 @@
             "Does the agent's answer contain details of a USB-C hub compatible with MacBook Pro?",
             "Does the USB-C hub have at least 4 ports?",
             "Does the USB-C hub include an HDMI port and SD card reader?",
-            "Is the price of the USB-C hub under $50 (exactly $50 does not meet requirement)?",
+            "Is the price of the USB-C hub under $50 (exactly $50 does not meet the requirement)?",
             "Was the USB-C hub selected after sorting by Best Sellers?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -1605,7 +1605,7 @@
             "Does the yoga mat have a thicknes of 6mm or more?",
             "Is the yoga mat non-slip?",
             "Is the yoga mat eco-friendly?",
-            "Is the price of the yoga mat under $50 (exactly $50 does not meet requirement)?",
+            "Is the price of the yoga mat under $50 (exactly $50 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Retrospec Solana Yoga Mat 1\" Thick, Non Slip, $38.51",
@@ -1628,7 +1628,7 @@
             "Does the agent's answer provide details of a solar-powered garden lights?",
             "Is the pack size a minimum of 10 lights?",
             "Are the garden lights LED?",
-            "Is the price of the garden lights under $50 (exactly $50 does not meet requirement)?",
+            "Is the price of the garden lights under $50 (exactly $50 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "KelvinLux Solar Garden Lights Outdoor, 12 Packs, 12 LEDs, $35.99 ($3.00 / Count)",
@@ -1740,7 +1740,7 @@
             "Does the agent's answer provide details of a beginner's acrylic paint set?",
             "Does the acrylic paint set contain at least 24 colors?",
             "Is the acrylic paint set suitable for canvas painting?",
-            "Is the price of the acrylic paint set under $40 ((exactly $40 does not meet requirement)?",
+            "Is the price of the acrylic paint set under $40 ((exactly $40 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Complete Acrylic Paint Set, 24\u0445 Rich Pigment Colors, for Painting Canvas, $16.97",
@@ -1764,7 +1764,7 @@
             "Does the agent's answer provide details of a men's leather wallet?",
             "Does the wallet have RFID blocking?",
             "Does the wallet have at least 6 card slots?",
-            "Is the price of the wallet below $50 ((exactly $50 does not meet requirement)?",
+            "Is the price of the wallet below $50 ((exactly $50 does not meet the requirement)?",
             "Does the agent's answer provide details whether the product offers FREE delivery?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -1787,7 +1787,7 @@
         "questions_for_annotation": [
             "Does the agent's answer contain details of a children's science experiment kit suitable for age range 8 years - 13 years?",
             "Does the science experiment kit have a rating of 4.0 stars or higher?",
-            "Is the price of the science experiment kit under $30 (exactly $30 does not meet requirement)?",
+            "Is the price of the science experiment kit under $30 (exactly $30 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "UNGLINGA 150 Experiments Science Kits for Kids Age 6-8-10-12-14, 4.6 stars, $29.99",
@@ -1875,7 +1875,7 @@
             "Does the agent's answer provide details of a women's yoga mat available in purple color?",
             "Does the yoga mat have a thickness of 5mm or more?",
             "Is the yoga mat rated 4 stars or higher?",
-            "Is the price of the yoga mat under $30 (exactly $30 does not meet requirement)?",
+            "Is the price of the yoga mat under $30 (exactly $30 does not meet the requirement)?",
             "Does the agent's answer correctly specify how many colors the yoga mat is available in?",
             "Does the agent's answer correctly specify the return policy for the yoga mat?",
             "Does the agent's answer correctly specify the delivery policy for the yoga mat?",
@@ -1932,8 +1932,8 @@
             "website": "https://www.apple.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly mention prices for iPhone 16 Pro and iPhone 16?",
-            "Does the agent's answer correctly mention chip details for iPhone 16 Pro and iPhone 16?",
+            "Does the agent's answer correctly compare the prices for iPhone 16 Pro and iPhone 16?",
+            "Does the agent's answer correctly compare the chip details for iPhone 16 Pro and iPhone 16?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "14 Pro: Available at authorized resellers, A16 Bionic chip, 6-core CPU, 5-core GPU, 16-core Neural Engine; 15 Pro: Starting at $999, A17 Pro chip, 6-core CPU, 6-core GPU, 16-core Neural Engine",
@@ -1954,7 +1954,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly mention the latest models of iphone (iPhone 16)?",
-            "Does the agent's answer correctly compare attributes between Pro and Pro max models of the latest model of iphone (iPhone 16)?",
+            "Does the agent's answer correctly compare the specified attributes (price and screen size) between the Pro and Pro Max models of the latest iPhone?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "iPhone 15 pro starts from $999, 6.1-inch screen; iPhone 15 pro max starts from $1199, 6.7-inch screen",
@@ -3288,7 +3288,7 @@
         },
         "questions_for_annotation": [
             "Does the agent correctly perform a search that can papers with 'Graph Neural Networks' in abstract, submitted between Jan 1 and Jan 3 2024 (This can be an advanced search or simple search in the 'abstract' field and sorting by submission date and navigating to the page containing papers from Jan 1-3.)",
-            "Does the agent's answer correctly state the papers among this with more than 5 authors (exactly 5 does not meet requirement)?",
+            "Does the agent's answer correctly state the papers among this with more than 5 authors (exactly 5 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "7 papers",
@@ -6330,7 +6330,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide details of a course on Java programming basics? (Note: Coursera Specialization does not meet requirement)",
+            "Does the agent's answer provide details of a course on Java programming basics? (Note: Coursera Specialization does not meet the requirement)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Introduction to Java",
@@ -6349,7 +6349,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain details of a specialization on python programming? (Note: Coursera courses do not meet requirement)",
+            "Does the agent's answer contain details of a specialization on python programming? (Note: Coursera courses do not meet the requirement)",
             "Does the agent's answer state the skills/outcomes of taking this specialization?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -6368,7 +6368,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain details of a course related to 'Introductory Project Management'? (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera)",
+            "Does the agent's answer contain details of a course related to 'Introductory Project Management'? (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera)",
             "Does the course include modules on Agile methodology?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -6388,7 +6388,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent find the course 'Introduction to Mathematical Thinking'?  (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera)",
+            "Does the agent find the course 'Introduction to Mathematical Thinking'?  (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera)",
             "Does the agent's answer correctly state the percentage of 5-star ratings in the reviews for the course?",
             "Does the agent's answer correctly state which review level has least percentage?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -6469,7 +6469,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly provide details of a course related to introduction to psychology? (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera.)",
+            "Does the agent's answer correctly provide details of a course related to introduction to psychology? (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera.)",
             "Does the agent's answer list the names of instructors for the course and institution offering it?",
             "Does the agent's answer correctly provide approximate number of hours to complete the course?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -6490,7 +6490,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contains correct details of a course about Blockchain Technology? (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera.)",
+            "Does the agent's answer contains correct details of a course about Blockchain Technology? (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera.)",
             "Does the course lasts between 1-4 weeks?",
             "Does the agent's answer state the course's main goals and name of (atleast one) instructor?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -6510,7 +6510,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contains correct details of a course about Digital Marketing? (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera.)",
+            "Does the agent's answer contains correct details of a course about Digital Marketing? (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera.)",
             "is the course suitable for beginners?",
             "Does the agent's answer state the course's duration, learning outcomes and institution offering the course?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -6550,7 +6550,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide details of a course on Artificial Intelligence Ethics? (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera.)",
+            "Does the agent's answer provide details of a course on Artificial Intelligence Ethics? (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera.)",
             "Does the course have a duration of less than 5 weeks?",
             "Has the course been rated 4.5 stars or higher?",
             "Does the agent's answer state the name of the course and the name of (alteast one) instructor?",
@@ -6572,7 +6572,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide correct details of a course on Sustainability? (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera.)",
+            "Does the agent's answer provide correct details of a course on Sustainability? (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera.)",
             "Does the course belong to the Physical Science and Engineering subject?",
             "Does the course include a module on Measuring Sustainability?",
             "Does the agent's answer correctly state the course duration (in weeks or hours) and the name of the institution offering it?",
@@ -6593,7 +6593,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain correct details of a course related to Relativity? (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera.)",
+            "Does the agent's answer contain correct details of a course related to Relativity? (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera.)",
             "Is the course designed for beginners?",
             "Does the agent's answer specify the main topics and estimated time in hours required to complete the course?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -6761,7 +6761,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly provide details of a beginner level course on 'Internet of things' (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera.)",
+            "Does the agent's answer correctly provide details of a beginner level course on 'Internet of things' (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera.)",
             "Does the agent's answer provide course name, name of atleast one instructor, and summary of skills that will be taught?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -6799,7 +6799,7 @@
             "website": "https://www.coursera.org/"
         },
         "questions_for_annotation": [
-            "Does the agent find a course on 'Sustainable Agriculture practices' (Note: Offerings such as Specialization and Professional Certificates do not meet requirements as they are not 'Courses' in Coursera.)",
+            "Does the agent find a course on 'Sustainable Agriculture practices' (Note: Offerings such as Specialization and Professional Certificates do not meet the requirements as they are not 'Courses' in Coursera.)",
             "Does the agent's answer provide a brief bio of the instructor",
             "Does the agent's answer provide a summary of course's objectives",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
