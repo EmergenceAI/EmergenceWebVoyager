@@ -5189,7 +5189,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find a {{type}} hotel with {{amenities}} in {{location}} for the stay of {{start_date}}-{end_date}",
+        "intent_template": "Using the website {{website}}, find a {{type}} hotel with {{amenities}} in {{location}} for the stay of {{start_date}}-{{end_date}}",
         "instantiation_dict": {
             "type": "pet-friendly",
             "amenities": "parking available",
