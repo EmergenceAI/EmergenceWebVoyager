@@ -401,7 +401,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find a {{recipe}} recipe that requires {{ingredients}} ingredients or less and has feedback of more than {{reviews}} reviews. Provide a brief overview of the ingredient list and the total prep and cook time.",
+        "intent_template": "Using the website {{website}}, find a {{recipe}} recipe that requires {{ingredients}} ingredients or fewer and has more than {{reviews}} reviews. Provide a brief overview of the ingredient list and the total prep and cook time.",
         "instantiation_dict": {
             "recipe": "vegan lasagna",
             "ingredients": "10",
@@ -5875,7 +5875,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the use of modal verbs in grammar section for expressing possibility (e.g., 'might', 'could', 'may') and find examples of their usage",
+        "intent_template": "Using the website {{website}}, look up the use of modal verbs in the grammar section for expressing possibility (e.g., 'might', 'could', 'may') and find examples of their usage",
         "instantiation_dict": {
             "website": "https://dictionary.cambridge.org/"
         },
@@ -11085,11 +11085,11 @@
     {
         "intent_template": "Look up a model with a license of {{license}} with the most likes on {{website}}",
         "instantiation_dict": {
-            "license": "cc-by-sa-4.0",
+            "license": "CC BY-SA 4.0",
             "website": "https://huggingface.co/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide details of a model with cc-by-sa-4.0 license from Hugging Face?",
+            "Does the agent's answer provide details of a model with CC BY-SA 4.0 license from Hugging Face?",
             "Does the model have the most likes on Hugging Face for the license?"
         ],
         "reference_answers": "replit/replit-code-v1-3b",
