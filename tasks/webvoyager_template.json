@@ -2251,7 +2251,7 @@
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "There are trade-in offers.",
-        "reference_answer_type": "golden",
+        "reference_answer_type": "possible",
         "webvoyager_task_id": 104,
         "webvoyager_task_alias": "Apple--18",
         "id": 105,
@@ -2915,7 +2915,7 @@
             "Does the agent's answer correctly state seperator between abstracts? (Hint: -----)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
-        "reference_answers": "-----",
+        "reference_answers": "----- is the seperator between multiple abstracts",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 140,
         "webvoyager_task_alias": "ArXiv--11",
