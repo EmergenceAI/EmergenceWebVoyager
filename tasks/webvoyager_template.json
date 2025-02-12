@@ -1167,7 +1167,7 @@
             "Does agent respond with an Android tablet made by Samsung",
             "Does the tablet have a screen size between 10 and 10.9 inches (both inclusive)?",
             "Is the condition of the tablet New?",
-            "Is the tablet the cheapest option available among the search results??",
+            "Is the tablet the cheapest option available among the search results? (This would typically require sorting by price or browsing the full search results)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Samsung Galaxy Tab S 10.5in 16GB Android Tablet - Titanium Gold (Renewed); $139.94",
