@@ -74,8 +74,8 @@ FALLBACK_TASKS = {
 
 def get_task_from_gcp(task_id: int) -> Optional[dict]:
     """Fetch task data from GCP or fallback to local data"""
-    task_url_prefix = f"https://storage.googleapis.com/annotationtask/Operator/tasks/Output/{task_id}/response.json"
-    task_video = f"https://storage.googleapis.com/annotationtask/Operator/tasks/Output/{task_id}/video.mp4"
+    task_url_prefix = f"https://storage.googleapis.com/annotationtask/Operator/{task_id}/response.json"
+    task_video = f"https://storage.googleapis.com/annotationtask/Operator/{task_id}/video.mp4"
     
     logger.info(f"Fetching task  {task_url_prefix} and video {task_video} from Cloud Storage")
     # Validate task_id is positive

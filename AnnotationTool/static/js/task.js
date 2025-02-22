@@ -192,12 +192,14 @@ function loadTask(taskId) {
 
             videoContainer.autoplay = true; // Add this line to make the video auto-play
             document.getElementById('comments').value = '';
+
+            showlogMessage('Task Loaded', 'success');
         })
         .catch(error => {
             console.error('Error loading task:', error);
             showlogMessage('Error loading task: ' + error.message, 'error');
         });
-        showlogMessage('Task Loaded', 'success');
+        
 }
 
 function submitAnnotation(taskId) {
