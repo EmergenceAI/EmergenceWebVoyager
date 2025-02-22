@@ -1,5 +1,5 @@
 # Task Annotation Web Application
-
+A light
 ## Project Structure
 ```
 ├── main.py              # FastAPI application
@@ -10,7 +10,7 @@
 │   ├── css/
 │   │   └── custom.css  # Custom styles
 │   └── js/
-│       └── task.js     # Client-side JavaScript
+│       └── task.js     # Client-side JavaScript for task.html
 └── pyproject.toml      # Python dependencies
 ```
 
@@ -51,11 +51,3 @@ python main.py
    - Checkbox-based question answering
    - Additional comments section
    - Annotation submission
-
-## Customization
-The application uses Bootstrap dark theme from Replit CDN:
-```html
-<link href="https://cdn.replit.com/agent/bootstrap-agent-dark-theme.min.css" rel="stylesheet">
-```
-
-Custom styles are defined in `static/css/custom.css` for additional theming.
