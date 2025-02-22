@@ -1,5 +1,5 @@
 # Task Annotation Web Application
-A lightweight platform for manual annotation of webagents suitable Emergence WebVoyager. 
+A lightweight platform for fast manual annotation of webagents especially tailored for Emergence WebVoyager. 
 ## Project Structure
 ```
 ├── main.py              # FastAPI application
@@ -23,42 +23,18 @@ A lightweight platform for manual annotation of webagents suitable Emergence Web
 - Activate the virtual enviroment: `source .venv/bin/activate` (Windows: `.venv\Scripts\activate`)
 - Generate the requirements.txt from toml file: `uv pip compile pyproject.toml -o requirements.txt`
 - Install the generated requirements file: `uv pip install -r requirements.txt`
-- To install extras/dev dependancies: `uv pip install -r pyproject.toml`
 
-- .env file in project root is needed with the following (sample `.env-example` is included for convience):
-    - Follow the directions in the sample file
-    - You will need to set `AUTOGEN_MODEL_NAME` (for example `gpt-4-turbo-preview`) and `AUTOGEN_MODEL_API_KEY`
-    - If you are using a model other than OpenAI, you need to set `AUTOGEN_MODEL_BASE_URL` for example `https://api.groq.com/openai/v1`
-    - If you want to use local chrome browser over playwright browser, go to chrome://version/ in chrome, find the path to your profile and set `BROWSER_STORAGE_DIR` to the path value
-
+- .env file in AnnotationTool root is needed with the following (sample `.env-example` is included for convenience):
+    - TOOL_USERNAME=["ANNOTATOR1", "ANNOTATOR2", "ANNOTATOR3"] #List of userids for the login page
+    - TOOL_PASSWORD=STATIC_PASSWORD #static password to be used for login.
 
 ## Running the Application
-1. Install Python 3.10 or higher
-
-2. Install the dependencies:
-```bash
-pip install fastapi python-multipart uvicorn jinja2
-```
-
-3. Run the application:
 ```bash
 python main.py
 ```
+Access the application at: http://localhost:5000, redirects to http://localhost:5000/login initially
 
-4. Access the application at: http://localhost:5000
-
-## Default Login Credentials
-- Username: admin
-- Password: admin
-
-## Features
-1. User Authentication
-   - Login page with username/password
-   - Session management
-
-2. Task Annotation Interface
-   - Task description display
-   - Video player integration
-   - Checkbox-based question answering
-   - Additional comments section
-   - Annotation submission
+## Customisations
+The video element in the UI allows upto 2x speed control. However, for especially long videos it is useful to have it much higher.
+- Use the URL with `videospeed` parameter to change the video replay speed : http://localhost:5000/task?videospeed=10 (10x the normal speed)
+- Do not need questions based annotation and a direct binary annotation? Turn off questions based annotation by using URL parameter `questions`. e.g.  http://localhost:5000/task?questions=false

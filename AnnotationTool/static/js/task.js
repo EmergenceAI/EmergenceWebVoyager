@@ -1,5 +1,5 @@
 let taskStatus = "";
-let showquestions=false;
+let showquestions=true;
 let videoSpeed=2.5;
 let currentTaskIndex = 1;
 
@@ -13,8 +13,8 @@ document.addEventListener('DOMContentLoaded', function() {
         videoSpeed = parseFloat(urlParamVideoSpeed);
     }
 
-    if (urlParamQuestions && urlParamQuestions.toLowerCase() === 'true') {
-        showquestions = true;
+    if (urlParamQuestions && urlParamQuestions.toLowerCase() === 'false') {
+        showquestions = false;
     }
 
     document.getElementById('submitBtn').disabled = true;
