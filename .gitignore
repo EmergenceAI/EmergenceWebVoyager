@@ -2,3 +2,4 @@ AnnotationTool/requirements.txt
 AnnotationTool/.env
 
 .env
+/AnnotationTool/data

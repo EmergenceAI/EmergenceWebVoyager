@@ -94,22 +94,20 @@ def get_task_from_gcp(task_id: int) -> Optional[dict]:
         raise HTTPException(status_code=404, detail="Task not found")
 
     
-def save_annotation_to_gcp(username: str, task_id: int, annotation_data: dict) -> bool:
+def save_annotation(username: str, task_id: int, annotation_data: dict) -> bool:
     """Save annotation data to GCP or log locally"""
     if not ANNOTATIONS_BUCKET:
-        logger.warning("GCP storage not configured, annotation data logged locally")
-        logger.info(f"Annotation data: {json.dumps(annotation_data, indent=2)}")
+        save_annotation_to_file(username, task_id, annotation_data)
         return True
 
     storage_client = get_storage_client()
     if not storage_client:
-        logger.warning("No storage client available, annotation data logged locally")
-        logger.info(f"Annotation data: {json.dumps(annotation_data, indent=2)}")
-        return True
+        logger.error("No storage client available, annotation data logged locally")
+        return False
 
     try:
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"{username}_{task_id}_{timestamp}.json"
+        filename = f"{task_id}_{username}_{timestamp}.json"
 
         bucket = storage_client.bucket(ANNOTATIONS_BUCKET)
         blob = bucket.blob(filename)
@@ -123,6 +121,26 @@ def save_annotation_to_gcp(username: str, task_id: int, annotation_data: dict) -
         logger.error(f"Error saving annotation to GCP: {str(e)}")
         return False
 
+def save_annotation_to_file(username: str, task_id: int, annotation_data: dict) -> bool:
+    """Save annotation data to a local file"""
+    try:
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        filename = f"{task_id}_{username}_{timestamp}.json"
+        directory = "data"
+
+        if not os.path.exists(directory):
+            os.makedirs(directory)
+
+        filepath = os.path.join(directory, filename)
+        with open(filepath, 'w') as file:
+            json.dump(annotation_data, file, indent=2)
+
+        logger.info(f"Annotation data saved locally to {filepath}")
+        return True
+    except Exception as e:
+        logger.error(f"Error saving annotation to file: {str(e)}")
+        return False
+    
 @app.get("/ping")
 async def ping():
     """Test endpoint to verify server is running"""
@@ -172,8 +190,8 @@ async def annotate_task(request: Request):
 
     data = await request.json()
     task_id = data.get("task_id")
-    print(data)
-    if not save_annotation_to_gcp(username, task_id, data):
+
+    if not save_annotation(username, task_id, data):
         raise HTTPException(status_code=500, detail="Failed to save annotation")
 
     return {"success": True}
