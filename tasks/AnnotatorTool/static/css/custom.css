@@ -1,0 +1,92 @@
+/* Additional custom styles */
+.card {
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+.container{
+    width: 85%;
+    padding:1vw ;
+}
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--bs-primary);
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.largeFont{
+    font-size: 1.25rem;
+}
+#taskVideo {
+    border-radius: 4px;
+    background-color: var(--bs-dark);
+    min-height: 300px;
+    width: 80%;
+    margin: 0 10%;
+}
+
+.checkbox-container {
+    margin-bottom: 0.5rem;
+    margin-left: 1.5rem;
+    padding: 0.25rem 0;
+}
+
+.alert {
+    border-radius: 4px;
+}
+
+.lead {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+#optionsContainer .answer-section {
+    margin-bottom: 1.5rem;
+    padding: 1rem 0;
+    background-color: var(--bs-dark);
+    border-radius: 4px;
+}
+#showlog{
+    justify-content: center;
+    width: 30%; 
+}
+
+.fade-out {
+    opacity: 0;
+    transition: opacity 5s linear; 
+}
+
+.success{
+    color: green;
+}
+.error{
+    color: red;
+}
+.warn{
+    color: orange;
+}
+
+.section-heading {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.task-container {
+    margin-bottom: 1.5rem;
+}
+
+#annotationForm {
+    margin-bottom: 2rem;
+}
+
+.container {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+}
