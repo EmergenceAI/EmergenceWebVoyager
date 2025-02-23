@@ -135,7 +135,7 @@ function loadTask(taskId) {
                 taskStatus = this.value;
                 console.log(`Task status changed to: ${taskStatus}`);
 
-                if (taskStatus === 'Success' || taskStatus === 'Failure') {
+                if (taskStatus === 'Success' || taskStatus === 'Failure' || taskStatus === 'Unknown') {
                     //Enable Submit button
                     document.getElementById('submitBtn').disabled = false;
                     document.getElementById('submitContainer').title = "Submit annotation"; 

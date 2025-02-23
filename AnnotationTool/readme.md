@@ -30,7 +30,9 @@ A lightweight platform for fast manual annotation of webagents especially tailor
     - UPLOAD_TO_GCP=True (Default is False) #If True, the annotation output is also uploaded to preconfigured GCS Bucket
     - OUTPUT_BUCKET_NAME = "GCP BUCKET NAME" (Optional: Only required if UPLOAD_TO_GCP is True)
     - OUTPUT_BUCKET_FOLDER= "FOLDER WITHIN BUCKET" (Optional. Defaults to the root of the bucket)
-    
+
+Note that to upload results to GCP, either the bucket needs to be available for allUsers to create documents in. Alternately, for a private storage bucket you can set env. variable GOOGLE_APPLICATION_CREDENTIALS with value as path to JSON file with service account access key.
+ 
 ## Running the Application
 ```bash
 python main.py
