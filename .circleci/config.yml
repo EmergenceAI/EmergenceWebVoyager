@@ -24,6 +24,9 @@ jobs:
           name: Install uv
           command: pip install uv
       - run:
+          name: create venv
+          command: uv venv
+      - run:
           name: Generate requirements.txt
           command: uv pip compile AnnotationTool/pyproject.toml -o requirements.txt
       - run:
