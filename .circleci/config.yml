@@ -86,13 +86,3 @@ workflows:
           gcp_region: << pipeline.parameters.gcp_region >>
           image_name: << pipeline.parameters.image_name >>
           sa_key_dev: << pipeline.parameters.sa_key_dev >>
-      - deploy_prod:
-          requires:
-            - build
-          filters:
-            branches:
-              only: master
-          gcp_project_prod: << pipeline.parameters.gcp_project_prod >>
-          gcp_region: << pipeline.parameters.gcp_region >>
-          image_name: << pipeline.parameters.image_name >>
-          sa_key_prod: << pipeline.parameters.sa_key_prod >>
