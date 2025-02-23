@@ -1,0 +1,98 @@
+version: 2.1
+
+parameters:
+  gcp_project_dev:
+    type: string
+    default: "nsi-dev"
+  gcp_region:
+    type: string
+    default: "us-central1"
+  image_name:
+    type: string
+    default: "em-webagent-annotation"
+  sa_key_dev:
+    type: string
+    default: "GCP_SA_KEY_DEV"
+
+jobs:
+  build:
+    docker:
+      - image: cimg/python:3.11
+    steps:
+      - checkout
+      - run:
+          name: Change directory to AnnotationTool
+          command: cd AnnotationTool
+      - run:
+          name: Install uv
+          command: pip install uv
+      - run:
+          name: Create virtual environment
+          command: uv venv --python 3.11
+      - run:
+          name: Activate virtual environment
+          command: .venv\Scripts\activate
+      - run:
+          name: Generate requirements.txt
+          command: uv pip compile pyproject.toml -o requirements.txt
+      - run:
+          name: Install dependencies
+          command: uv pip install -r requirements.txt
+
+  deploy_dev:
+    docker:
+      - image: google/cloud-sdk:latest
+    parameters:
+      gcp_project_dev:
+        type: string
+      gcp_region:
+        type: string
+      image_name:
+        type: string
+      sa_key_dev:
+        type: string
+    steps:
+      - checkout
+      - run:
+          name: Authenticate to GCP
+          command: echo $<< parameters.sa_key_dev >> | base64 --decode > ${HOME}/gcp-key.json
+      - run:
+          name: Set GCP project
+          command: gcloud config set project << parameters.gcp_project_dev >>
+      - run:
+          name: Deploy to Cloud Run
+          command: |
+            gcloud auth activate-service-account --key-file=${HOME}/gcp-key.json
+            gcloud builds submit --tag gcr.io/<< parameters.gcp_project_dev >>/<< parameters.image_name >> .
+            gcloud run deploy << parameters.image_name >> \
+              --image gcr.io/<< parameters.gcp_project_dev >>/<< parameters.image_name >> \
+              --platform managed \
+              --region << parameters.gcp_region >> \
+              --no-allow-unauthenticated \
+              --min-instances 1
+
+workflows:
+  version: 2
+  deploy:
+    jobs:
+      - build
+      - deploy_dev:
+          requires:
+            - build
+          filters:
+            branches:
+              only: dev
+          gcp_project_dev: << pipeline.parameters.gcp_project_dev >>
+          gcp_region: << pipeline.parameters.gcp_region >>
+          image_name: << pipeline.parameters.image_name >>
+          sa_key_dev: << pipeline.parameters.sa_key_dev >>
+      - deploy_prod:
+          requires:
+            - build
+          filters:
+            branches:
+              only: master
+          gcp_project_prod: << pipeline.parameters.gcp_project_prod >>
+          gcp_region: << pipeline.parameters.gcp_region >>
+          image_name: << pipeline.parameters.image_name >>
+          sa_key_prod: << pipeline.parameters.sa_key_prod >>
