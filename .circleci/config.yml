@@ -75,7 +75,7 @@ workflows:
             - build
           filters:
             branches:
-              only: dev
+              only: draft
           gcp_project_dev: << pipeline.parameters.gcp_project_dev >>
           gcp_region: << pipeline.parameters.gcp_region >>
           image_name: << pipeline.parameters.image_name >>
