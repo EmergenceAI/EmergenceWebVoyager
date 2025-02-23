@@ -2,7 +2,7 @@ let taskStatus = "";
 let showquestions=true;
 let videoSpeed=2.5;
 let currentTaskIndex = 1;
-
+let task_details="";
 document.addEventListener('DOMContentLoaded', function() {
     // Set welcome message
     document.getElementById('submitContainer').title = "Set task status to enable submission"; 
@@ -88,6 +88,7 @@ function loadTask(taskId) {
             return response.json();
         })
         .then(task => {
+            task_details=task;
             currentTaskIndex = taskId;
             // Set task description
             document.getElementById('taskQuestion').textContent = task.Task;
@@ -243,21 +244,20 @@ function submitAnnotation(taskId) {
         ?.split('=')[1];
 
     const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
-    const data = {
-        task_id: taskId,
-        annotations: questionsStatus,
-        task_status: final_annotation,
-        comments: comments,
-        username: username,
-        timestamp: timestamp
-    };
-    console.log('Submitting annotation:', data);
+ 
+    task_details["annotations"]=questionsStatus;
+    task_details["task_status"]=final_annotation;
+    task_details["comments"]=comments;
+    task_details["username"]=username;
+    task_details["annotation_timestamp"]=timestamp;
+
+    console.log('Submitting annotation:', task_details);
     fetch('/annotatetask', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
         },
-        body: JSON.stringify(data)
+        body: JSON.stringify(task_details)
     })
     .then(response => {
         if (!response.ok) {

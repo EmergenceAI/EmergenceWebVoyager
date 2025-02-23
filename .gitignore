@@ -3,3 +3,5 @@ AnnotationTool/.env
 
 .env
 /AnnotationTool/data
+AnnotationTool/em-annotator-gcp_serviceaccount.json
+*.pyc

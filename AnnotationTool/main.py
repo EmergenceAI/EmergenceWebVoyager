@@ -2,10 +2,10 @@ import os
 import json
 import logging
 import requests
-from config import ALLOWED_USERS, ALLOWED_PASSWORD, UPLOAD_TO_GCP, VIDEO_URLS, TASK_DATA_URLS
+from config import ALLOWED_USERS, ALLOWED_PASSWORD, UPLOAD_TO_GCP
+from cloud_storage_helper import upload_to_gcs
 from datetime import datetime
 from typing import Optional
-from fastapi import Query
 from fastapi import FastAPI, Request, Form, HTTPException
 from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
@@ -80,7 +80,6 @@ def get_task_from_gcp(task_id: int) -> Optional[dict]:
 
     try:
         response = requests.get(task_url_prefix)
-        print(response.content)
         task_data = json.loads(response.content.decode('utf-8-sig'))
         print(task_data)
         task_data['video_url'] = task_video
@@ -93,32 +92,20 @@ def get_task_from_gcp(task_id: int) -> Optional[dict]:
 def save_annotation(username: str, task_id: int, annotation_data: dict) -> bool:
     """Save annotation data to GCP or log locally"""
 
-    save_annotation_to_file(username, task_id, annotation_data)
-    
+    filename=save_annotation_to_file(username, task_id, annotation_data)
+    print("Upload to GCP", UPLOAD_TO_GCP)
     if UPLOAD_TO_GCP:
         print("Uploading to GCP")
-        storage_client = get_storage_client()
-        if not storage_client:
-            logger.error("No storage client available, annotation data logged locally")
-            return False
-        
-    
         try:
             timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-            filename = f"{task_id}_{username}_{timestamp}.json"
-            OUTPUT_BUCKET = "annotationtask"
-            print(f"creating bucket client for {OUTPUT_BUCKET}")
-            bucket = storage_client.bucket(OUTPUT_BUCKET)
-            blob = bucket.blob(filename)
-            print("uploading to GCP")
-            blob.upload_from_string(
-                json.dumps(annotation_data, indent=2),
-                content_type='application/json'
-            )
-            return True
+            gcp_filename = f"{task_id}_{username}_{timestamp}.json"
+            public_url=upload_to_gcs("annotationresult", filename, f"Operator/{gcp_filename}")
+            print("Public URL", public_url)
+            return public_url
         except Exception as e:
             logger.error(f"Error saving annotation to GCP: {str(e)}")
-            return False
+            return None
+    return filename
 
 def save_annotation_to_file(username: str, task_id: int, annotation_data: dict) -> bool:
     """Save annotation data to a local file"""
@@ -135,10 +122,10 @@ def save_annotation_to_file(username: str, task_id: int, annotation_data: dict) 
             json.dump(annotation_data, file, indent=2)
 
         logger.info(f"Annotation data saved locally to {filepath}")
-        return True
+        return filepath
     except Exception as e:
         logger.error(f"Error saving annotation to file: {str(e)}")
-        return False
+        return None
     
 @app.get("/ping")
 async def ping():
@@ -191,7 +178,7 @@ async def annotate_task(request: Request):
         raise HTTPException(status_code=401, detail="Unauthorized")
 
     data = await request.json()
-    task_id = data.get("task_id")
+    task_id = data.get("Index")
 
     if not save_annotation(username, task_id, data):
         raise HTTPException(status_code=500, detail="Failed to save annotation")
