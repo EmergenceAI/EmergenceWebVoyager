@@ -78,12 +78,10 @@ function loadTask(taskId) {
                 if (response.status === 401) {
                     window.location.href = '/login';
                 } else if (response.status === 404) {
-                    alert('Task not found');
                     // Revert to previous valid task index
                     currentTaskIndex = Math.max(1, currentTaskIndex - 1);
                     document.getElementById('taskIndex').value = currentTaskIndex;
                 }
-                alert(`Error loading task ID: ${taskId}`);
             }
             return response.json();
         })
@@ -215,7 +213,7 @@ function loadTask(taskId) {
         })
         .catch(error => {
             console.error('Error loading task:', error);
-            showlogMessage('Error loading task: ' + error.message, 'error');
+            showlogMessage('Error loading task: '+taskId, 'error');
         });
         
 }

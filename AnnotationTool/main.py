@@ -2,7 +2,7 @@ import os
 import json
 import logging
 import requests
-from config import ALLOWED_USERS, ALLOWED_PASSWORD, UPLOAD_TO_GCP
+from config import ALLOWED_USERS, ALLOWED_PASSWORD, UPLOAD_TO_GCP, OUTPUT_BUCKET_NAME, OUTPUT_BUCKET_FOLDER
 from cloud_storage_helper import upload_to_gcs
 from datetime import datetime
 from typing import Optional
@@ -81,7 +81,7 @@ def get_task_from_gcp(task_id: int) -> Optional[dict]:
     try:
         response = requests.get(task_url_prefix)
         task_data = json.loads(response.content.decode('utf-8-sig'))
-        print(task_data)
+        logger.debug(task_data)
         task_data['video_url'] = task_video
         return task_data
     except requests.exceptions.RequestException as e:
@@ -93,14 +93,21 @@ def save_annotation(username: str, task_id: int, annotation_data: dict) -> bool:
     """Save annotation data to GCP or log locally"""
 
     filename=save_annotation_to_file(username, task_id, annotation_data)
-    print("Upload to GCP", UPLOAD_TO_GCP)
+    logger.debug("Upload to GCP Status:", UPLOAD_TO_GCP)
     if UPLOAD_TO_GCP:
-        print("Uploading to GCP")
+        logger.debug("Initiate upload to GCP")
         try:
             timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
             gcp_filename = f"{task_id}_{username}_{timestamp}.json"
-            public_url=upload_to_gcs("annotationresult", filename, f"Operator/{gcp_filename}")
-            print("Public URL", public_url)
+            if OUTPUT_BUCKET_NAME is None:
+                raise ValueError("Environment variable OUTPUT_BUCKET_NAME must be set")
+            
+            output_file_path = gcp_filename
+
+            if OUTPUT_BUCKET_FOLDER:
+                output_file_path = f"{OUTPUT_BUCKET_FOLDER}/{gcp_filename}"
+
+            public_url=upload_to_gcs(OUTPUT_BUCKET_NAME, filename, output_file_path)
             return public_url
         except Exception as e:
             logger.error(f"Error saving annotation to GCP: {str(e)}")
@@ -142,8 +149,6 @@ async def login_page(request: Request):
 
 @app.post("/login")
 async def login(username: str = Form(...), password: str = Form(...)):
-    print(ALLOWED_USERS)
-    print(ALLOWED_PASSWORD)
     if (ALLOWED_USERS is None) or (ALLOWED_PASSWORD is None):
         ValueError("Environment variables TOOL_USERNAME and TOOL_PASSWORD must be set")
 

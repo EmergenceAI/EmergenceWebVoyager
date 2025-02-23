@@ -27,7 +27,10 @@ A lightweight platform for fast manual annotation of webagents especially tailor
 - .env file in AnnotationTool root is needed with the following (sample `.env-example` is included for convenience):
     - TOOL_USERNAME=["ANNOTATOR1", "ANNOTATOR2", "ANNOTATOR3"] #List of userids for the login page
     - TOOL_PASSWORD=STATIC_PASSWORD #static password to be used for login.
-
+    - UPLOAD_TO_GCP=True (Default is False) #If True, the annotation output is also uploaded to preconfigured GCS Bucket
+    - OUTPUT_BUCKET_NAME = "GCP BUCKET NAME" (Optional: Only required if UPLOAD_TO_GCP is True)
+    - OUTPUT_BUCKET_FOLDER= "FOLDER WITHIN BUCKET" (Optional. Defaults to the root of the bucket)
+    
 ## Running the Application
 ```bash
 python main.py
