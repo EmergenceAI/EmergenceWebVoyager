@@ -27,12 +27,6 @@ jobs:
           name: Install uv
           command: pip install uv
       - run:
-          name: Create virtual environment
-          command: uv venv --python 3.11
-      - run:
-          name: Activate virtual environment
-          command: .venv\Scripts\activate
-      - run:
           name: Generate requirements.txt
           command: uv pip compile pyproject.toml -o requirements.txt
       - run:
