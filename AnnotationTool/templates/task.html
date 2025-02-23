@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Annotation</title>
+    <link href="https://cdn.replit.com/agent/bootstrap-agent-dark-theme.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="/static/css/custom.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+        <!-- Task Navigation -->
+        <div class="row mb-4">
+            <div class="col-12 d-flex justify-content-center align-items-center">
+                <button class="btn btn-outline-secondary me-3" id="prevTask">
+                    <i class="bi bi-arrow-left"></i>
+                </button>
+                <div class="d-flex align-items-center">
+                    <input type="number" class="form-control text-center" id="taskIndex" style="width: 80px;" min="1">
+                    <button class="btn btn-primary ms-2" id="goToTask">Go</button>
+                </div>
+                <button class="btn btn-outline-secondary ms-3" id="nextTask">
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        <div id="showlog" class="row mb-4">
+            Test
+        </div>
+        <!-- Welcome Message -->
+        <div class="row mb-4">
+            <div class="col-12 text-end">
+                <small class="text-muted" id="welcomeMessage"></small>
+            </div>
+        </div>
+
+        </div>
+
+
+        <!-- Task Description -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <h5 class="section-heading d-inline">Task: </h5>
+                <p id="taskQuestion" class="lead d-inline"></p>
+            </div>
+        </div>
+
+
+        <!-- Video Player -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <video id="taskVideo" controls>
+                    Your browser does not support the video element.
+                </video>
+            </div>
+        </div>
+
+        <!-- Answer and Annotation Form -->
+        <div class="row">
+            <div class="col-12">
+                <form id="annotationForm">
+                    <div id="optionsContainer">
+                        <!-- Answer and questions will be dynamically added here -->
+                    </div>
+                    <div class="mb-3">
+                        <label for="comments" class="form-label">Additional Comments</label>
+                        <textarea class="form-control" id="comments" rows="3"></textarea>
+                    </div>
+                    <div class="text-center" id="submitContainer">
+                        <button type="submit" id="submitBtn" class="btn btn-primary" style="min-height: 3rem;">Submit Annotation</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/task.js"></script>
+</body>
+</html>
