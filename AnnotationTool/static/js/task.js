@@ -176,6 +176,22 @@ function loadTask(taskId) {
                     label.className = 'form-check-label ms-2';
                     label.htmlFor = `question-${index}`;
                     label.textContent = question;
+                     // Add event listener for checkbox state change
+                    input.addEventListener('change', function() {
+                        const checkboxes = document.querySelectorAll('#optionsContainer input[type="checkbox"]');
+                        const questionsStatus = Array.from(checkboxes).map(cb => ({
+                            question: cb.value,
+                            checked: cb.checked
+                        }));
+                        const allChecked = questionsStatus.every(qs => qs.checked);
+                        if (allChecked) {
+                            document.getElementById('taskStatus').value='Success';
+                            console.log('All checkboxes are checked');
+                        } else {
+                            document.getElementById('taskStatus').value='';
+                            console.log('Not all checkboxes are checked');
+                        }
+                    });
 
                     div.appendChild(input);
                     div.appendChild(label);
