@@ -2,7 +2,7 @@ import os
 import json
 import logging
 import requests
-
+from config import ALLOWED_USERS, ALLOWED_PASSWORD, UPLOAD_TO_GCP, VIDEO_URLS, TASK_DATA_URLS
 from datetime import datetime
 from typing import Optional
 from fastapi import Query
@@ -21,10 +21,6 @@ app = FastAPI()
 # Mount static files
 app.mount("/static", StaticFiles(directory="static"), name="static")
 templates = Jinja2Templates(directory="templates")
-
-# GCP bucket configuration
-TASKS_BUCKET = os.environ.get("GCP_TASKS_BUCKET")
-ANNOTATIONS_BUCKET = os.environ.get("GCP_ANNOTATIONS_BUCKET")
 
 # Global storage client cache
 _storage_client = None
@@ -96,30 +92,33 @@ def get_task_from_gcp(task_id: int) -> Optional[dict]:
     
 def save_annotation(username: str, task_id: int, annotation_data: dict) -> bool:
     """Save annotation data to GCP or log locally"""
-    if not ANNOTATIONS_BUCKET:
-        save_annotation_to_file(username, task_id, annotation_data)
-        return True
 
-    storage_client = get_storage_client()
-    if not storage_client:
-        logger.error("No storage client available, annotation data logged locally")
-        return False
-
-    try:
-        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"{task_id}_{username}_{timestamp}.json"
-
-        bucket = storage_client.bucket(ANNOTATIONS_BUCKET)
-        blob = bucket.blob(filename)
-
-        blob.upload_from_string(
-            json.dumps(annotation_data, indent=2),
-            content_type='application/json'
-        )
-        return True
-    except Exception as e:
-        logger.error(f"Error saving annotation to GCP: {str(e)}")
-        return False
+    save_annotation_to_file(username, task_id, annotation_data)
+    
+    if UPLOAD_TO_GCP:
+        print("Uploading to GCP")
+        storage_client = get_storage_client()
+        if not storage_client:
+            logger.error("No storage client available, annotation data logged locally")
+            return False
+        
+    
+        try:
+            timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+            filename = f"{task_id}_{username}_{timestamp}.json"
+            OUTPUT_BUCKET = "annotationtask"
+            print(f"creating bucket client for {OUTPUT_BUCKET}")
+            bucket = storage_client.bucket(OUTPUT_BUCKET)
+            blob = bucket.blob(filename)
+            print("uploading to GCP")
+            blob.upload_from_string(
+                json.dumps(annotation_data, indent=2),
+                content_type='application/json'
+            )
+            return True
+        except Exception as e:
+            logger.error(f"Error saving annotation to GCP: {str(e)}")
+            return False
 
 def save_annotation_to_file(username: str, task_id: int, annotation_data: dict) -> bool:
     """Save annotation data to a local file"""
@@ -156,14 +155,12 @@ async def login_page(request: Request):
 
 @app.post("/login")
 async def login(username: str = Form(...), password: str = Form(...)):
-    allowed_users = os.getenv("TOOL_USERNAME", None)
-    allowed_password = os.getenv("TOOL_PASSWORD", None)
-    if (allowed_users is None) or (allowed_password is None):
+    print(ALLOWED_USERS)
+    print(ALLOWED_PASSWORD)
+    if (ALLOWED_USERS is None) or (ALLOWED_PASSWORD is None):
         ValueError("Environment variables TOOL_USERNAME and TOOL_PASSWORD must be set")
-    print(allowed_users)
-    print(allowed_password)
-    
-    if password == allowed_password and username in allowed_users:
+
+    if password == ALLOWED_PASSWORD.strip() and username in ALLOWED_USERS:
         response = JSONResponse(content={"success": True})
         response.set_cookie(key="username", value=username)
         return response

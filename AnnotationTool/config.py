@@ -1,0 +1,7 @@
+import os 
+
+ALLOWED_USERS = os.getenv("TOOL_USERNAME", None)
+ALLOWED_PASSWORD = os.getenv("TOOL_PASSWORD", None)
+UPLOAD_TO_GCP = os.getenv("UPLOAD_TO_GCP", None)
+VIDEO_URLS = os.getenv("ANNOTATION_VIDEO_URLS", None)
+TASK_DATA_URLS = os.getenv("ANNOTATION_TASK_DATA_URLS", None)

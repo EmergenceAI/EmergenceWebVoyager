@@ -191,6 +191,7 @@ function loadTask(taskId) {
                             document.getElementById('taskStatus').value='';
                             console.log('Not all checkboxes are checked');
                         }
+                        document.getElementById('taskStatus').dispatchEvent(new Event('change'));
                     });
 
                     div.appendChild(input);
