@@ -184,11 +184,11 @@ async def annotate_task(request: Request):
 
     data = await request.json()
     task_id = data.get("Index")
-
-    if not save_annotation(username, task_id, data):
+    url = save_annotation(username, task_id, data)
+    if not url:
         raise HTTPException(status_code=500, detail="Failed to save annotation")
 
-    return {"success": True}
+    return {"success": True, "url": url}
 
 if __name__ == "__main__":
     try:

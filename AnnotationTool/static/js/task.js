@@ -267,6 +267,7 @@ function submitAnnotation(taskId) {
         return response.json();
     })
     .then(result => {
+        console.log('Annotation submission result:',result);
         if (result.success) {
             showlogMessage('Annotation Submitted!', 'success');
             
