@@ -156,8 +156,13 @@ async def login_page(request: Request):
 
 @app.post("/login")
 async def login(username: str = Form(...), password: str = Form(...)):
-    allowed_users = ["user1", "user2", "user3"]
-    allowed_password = "admin"
+    allowed_users = os.getenv("TOOL_USERNAME", None)
+    allowed_password = os.getenv("TOOL_PASSWORD", None)
+    if (allowed_users is None) or (allowed_password is None):
+        ValueError("Environment variables TOOL_USERNAME and TOOL_PASSWORD must be set")
+    print(allowed_users)
+    print(allowed_password)
+    
     if password == allowed_password and username in allowed_users:
         response = JSONResponse(content={"success": True})
         response.set_cookie(key="username", value=username)
