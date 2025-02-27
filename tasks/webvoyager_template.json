@@ -9,7 +9,7 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for vegetarian lasagna?",
+            "Is the recipe for (lacto-ovo) vegetarian lasagna?",
             "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet the requirement)?",
             "Is the rating of the recipe 4.5 stars or greater?",
             "Is the recipe suitable for 6 or more people?",
@@ -53,7 +53,7 @@
         },
         "questions_for_annotation": [
             "Is the recipe for a vegetarian lasagna?",
-            "Does the vegetarian lasagna have less than 600 calories (exactly 600 does not meet the requirement)?",
+            "Does the vegetarian lasagna have less than 600 calories per serving (exactly 600 does not meet the requirement)?",
             "Does the recipe have a prep time of less than 1 hour (exactly 1 hour does not meet the requirement)? Note: prep time is different than total time.",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -137,7 +137,7 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for vegetarian lasagna?",
+            "Is the recipe for (lacto-ovo) vegetarian lasagna?",
             "Does the recipe have a rating of 4.0 stars or more?",
             "Does the recipe have over 500 reviews or ratings (exactly 500 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -197,7 +197,7 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for vegetarian lasagna?",
+            "Is the recipe for (lacto-ovo) vegetarian lasagna?",
             "Does the recipe have a high rating (i.e rating of 4.0 stars or more)?",
             "Does the agent's answer correctly provide atleast 2 key ingredients required for the recipe?",
             "Does the agent's answer correctly provide total preparation time stated in the recipe?",
@@ -287,7 +287,7 @@
         "questions_for_annotation": [
             "Is the recipe for Fried Fish?",
             "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet the requirement)?",
-            "Is the Full Nutrition Label provided for the recipe?",
+            "Does the agent answer correctly state atleast 3 nutrition label info for the recipe?",
             "Does the agent's answer correctly mention the amount of Iron per serving in the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -388,7 +388,7 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for a vegetarian lasagna?",
+            "Is the recipe for a (lacto-ovo) vegetarian lasagna?",
             "Does the recipe have over 300 reviews or ratings (exactly 300 does not meet the requirement)?",
             "Is the rating of the recipe 4.5 stars or greater?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -405,13 +405,13 @@
         "instantiation_dict": {
             "recipe": "vegan lasagna",
             "ingredients": "10",
-            "reviews": "200",
+            "reviews": "20",
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
             "Is the recipe for vegan lasagna?",
             "Does the recipe require 10 ingredients or less?",
-            "Does the recipe have more than 200 reviews or ratings (exactly 200 does not meet the requirement)?",
+            "Does the recipe have more than 20 reviews or ratings (exactly 20 does not meet the requirement)?",
             "Does agent's answer provide a brief overview of the ingredient list?",
             "Does agent's answer correctly provide prep time and cook time of the recipe?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -569,7 +569,8 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for a high-protein vegetarian chili?",
+            "Is the recipe for a vegetarian chili?",
+            "Can the recipe be considered high-protein (atleast 10gm protein per serving)?",
             "Does the recipe have 50 or higher reviews or ratings?",
             "Is the rating of the recipe 4.0 stars or higher?",
             "Does the agent's answer correctly provide list of ingredients of the recipe?",

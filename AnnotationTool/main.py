@@ -36,37 +36,6 @@ def get_storage_client():
             logger.warning(f"Failed to initialize GCP storage client: {str(e)}")
     return _storage_client
 
-# Fallback task data for development/testing
-FALLBACK_TASKS = {
-    1: {
-        "Task": "Watch the video and identify if the person is walking or running",
-        "questions_for_annotation": [
-            "Is the person's movement consistent throughout the video?",
-            "Are they carrying anything?",
-            "Is the lighting adequate for clear visibility?"
-        ],
-        "answer": "The person is walking at a steady pace"
-    },
-    2: {
-        "Task": "Analyze the conversation and determine the speaker's tone",
-        "questions_for_annotation": [
-            "Is the speaker's tone formal or informal?",
-            "Are there any signs of emotional distress?",
-            "Is there background noise affecting clarity?"
-        ],
-        "answer": "The speaker maintains a formal, professional tone"
-    },
-    3: {
-        "Task": "Evaluate the quality of the product demonstration",
-        "questions_for_annotation": [
-            "Are all product features clearly demonstrated?",
-            "Is the demonstration well-paced?",
-            "Is the audio quality sufficient?"
-        ],
-        "answer": "The demonstration covers key features effectively"
-    }
-}
-
 
 def get_task_from_gcp(task_id: int) -> Optional[dict]:
     """Fetch task data from GCP or fallback to local data"""
