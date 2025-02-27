@@ -738,7 +738,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Find a recipe for {{recipe_type}} on {{website}} with at least {{reviews}} reviews. Show the Nutrition Facts and the total carbohydrate content per serving.",
+        "intent_template": "Find a recipe for {{recipe_type}} on {{website}} with at least {{reviews}} reviews. List the Nutrition Facts and the total carbohydrate content per serving.",
         "instantiation_dict": {
             "recipe_type": "low-carb breakfast",
             "reviews": "25",
