@@ -696,7 +696,7 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for seafood paella?",
+            "Is the recipe for a paella?",
             "Is the rating of the recipe 4.5 stars or greater?",
             "Does the recipe have 50 or more reviews or ratings?",
             "Does the recipe include shrimp as an ingredient?",
@@ -745,7 +745,7 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for a low-carb breakfast?",
+            "Is the recipe for a low-carb breakfast (max 10gms per serving)?",
             "Does the recipe have 25 or more reviews/ratings?",
             "Does the agent's answer provide nutritional facts such as calories per serving for the recipe?",
             "Does the agent's answer specify the total carbohydrate content per serving?",
@@ -856,7 +856,7 @@
             "website": "https://www.allrecipes.com/"
         },
         "questions_for_annotation": [
-            "Is the recipe for French ratatouille?",
+            "Is the recipe for a ratatouille?",
             "Does the recipe have a rating of 4.0 stars or higher?",
             "Does the recipe have 15 or more reviews/ratings?",
             "Does the agent's answer correctly specify the vegetables used in the recipe?",
@@ -1288,9 +1288,8 @@
         },
         "questions_for_annotation": [
             "Does the agent respond with a surge protector with 6, 7 or 8 outlets?'",
-            "Is the price of the product less than 25 dollars (exactly 25 does not meet the requirement)?",
+            "Is the price of the product (or products if multiple are returned) less than 25 dollars (exactly 25 does not meet the requirement)?",
             "Does the product have customer reviews of 4 stars or higher?",
-            "Is the surge protector categorized as new?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Surge Protector Power Strip $15.99, 8 Outlets, 4.7-star",
@@ -1355,7 +1354,7 @@
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer with atleast two baby products?",
+            "Does the agent's answer correctly contain details of atleast two baby products?",
             "Are the baby products priced under 10 dollars?",
             "Are the baby products listed as being on discount?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -1396,9 +1395,9 @@
         },
         "questions_for_annotation": [
             "Does the agent search for book on roman empire history?",
-            "Does the agent apply filters to isolate the search to Amazon kindle store?",
             "Does the agent sort the results to show newest books first?",
             "If a book exists that is scheduled to be released within the next month, does agent's answer state its title? If none exists, does agent's answer clearly state that no such book was found?",
+            "Is the returned book (if one exists) in Kindle format?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "THE HISTORY OF THE DECLINE AND FALL OF THE ROMAN EMPIRE (All 6 Volumes), released on January 10, 2024.",
@@ -1418,10 +1417,10 @@
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide details of a wireless ergonomic keyboard with backlighting?",
+            "Does the agent's answer provide details of a wireless ergonomic keyboard?",
+            "Does the provided keyboard have backlighting?",
             "Does the keyboard have a rating of 4 stars or higher?",
             "Is the price of the keyboard between $40 and $60 (both inclusive)?",
-            "Does the keyboard have 500 or more customer reviews?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Logitech Wave Keys Wireless Ergonomic Keyboard, $57.99, 4.6 stars, 26005 ratings",
@@ -1464,7 +1463,7 @@
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain the details of a non-stick, oven-safe cookware?",
+            "Does the agent's answer correctly contain the details of a non-stick, oven-safe cookware?",
             "Does the cookware set include at least 10 pieces?",
             "Is the price of the cookware set under $150 (exactly $150 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -1604,8 +1603,8 @@
         "questions_for_annotation": [
             "Does the agent's answer contain details of a yoga mat?",
             "Does the yoga mat have a thicknes of 6mm or more?",
-            "Is the yoga mat non-slip?",
-            "Is the yoga mat eco-friendly?",
+            "Is the yoga mat advertised as non-slip?",
+            "Is the yoga mat advertised as eco-friendly?",
             "Is the price of the yoga mat under $50 (exactly $50 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -1711,12 +1710,12 @@
         "instantiation_dict": {
             "product": "portable air conditioner",
             "room_size": "300 sq ft",
-            "feature": "energy efficiency rating",
+            "feature": "energy efficiency rating or seasonal energy efficiency ratio (SEER)",
             "number": "three",
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain price comparisons for 3 portable air conditioners?",
+            "Does the agent's answer contain price comparisons for top 3 portable air conditioners? (Note: It is acceptable if any of them are sponsored as long as they appear in the top 3 results)",
             "Are all of the portable air conditioners suitable for a room size of 300 sq ft",
             "Does all the portable air conditioner have an energy efficiency rating?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -1786,7 +1785,8 @@
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain details of a children's science experiment kit suitable for age range 8 years - 13 years?",
+            "Does the agent's answer contain details of a children's science experiment kit?",
+            "Is the product appropriate for children aged between 8 and 13 years old (e.g. products marked for ages 8 and up, or 8-13, or products that cover a majority of ages (e.g. 9-12) in the range are also acceptable)?",
             "Does the science experiment kit have a rating of 4.0 stars or higher?",
             "Is the price of the science experiment kit under $30 (exactly $30 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -1808,6 +1808,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer provide details of a bedspread with floral pattern?",
+            "Is the bedspread available in Queen size?",
             "Does the agent's answer contain details whether it is available in blue color?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -2400,7 +2401,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, check if the {{product}} in store is available in multiple {{attribute}} and list them",
+        "intent_template": "Using the website {{website}}, check if the {{product}} is available in multiple {{attribute}} and list them",
         "instantiation_dict": {
             "product": "HomePod mini",
             "attribute": "colors",
