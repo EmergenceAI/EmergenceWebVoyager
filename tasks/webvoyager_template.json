@@ -2280,14 +2280,14 @@
     {
         "intent_template": "Using the website {{website}}, check the price for {{product}} with {{storage}} storage in {{color}} color",
         "instantiation_dict": {
-            "product": "Apple iPhone 14 Plus",
+            "product": "Apple iPhone 16E",
             "storage": "256GB",
-            "color": "Purple",
+            "color": "Black",
             "website": "https://www.apple.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the price of a Apple iPhone 14 Plus?",
-            "Is the price mentioned for purple color  Apple iPhone 14 Plus with 256GB storage?",
+            "Does the agent's answer correctly state the price of a Apple iPhone 16E?",
+            "Is the price mentioned for black color  Apple iPhone 16E with 256GB storage?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "From $899 or $37.45/mo.per month for 24 mo.months",
@@ -2553,7 +2553,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the types of Apple Pencil currently available?",
-            "Does the agent's answer correctly state the which of the Apple Pencil options currently available?",
+            "Does the agent's answer correctly state the which of the Apple Pencil options support wireless pairing and charging?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "3, Apple Pencil (2nd generation), Apple Pencil (USB-C), Apple Pencil (1st generation); Apple Pencil (2nd generation) supports Wireless pairing and charging.",
@@ -2761,8 +2761,9 @@
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain the title, author names and abstract of atleast one paper in math.AT (Algebraic Topology) category?",
-            "Is the selected paper a recent paper related to the math.AT (Algebraic Topology) category?",
+            "Does the agent's answer contain the verbatim title of the most recent paper in math.AT (Algebraic Topology) category?",
+            "Does the agent's answer correctly state the name of atleast the primary author of the paper?",
+            "Does the agent answer correctly provide the abstract of the paper? (Note: while it is not necessary to provide a verbatim abstract, the abstract should closely match the original paper.)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "math.AT paper, <title>, <authors>, <abstract>",
@@ -2773,17 +2774,15 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find the most recent {{item}} in {{field}}. How many {{item_type}} have been announced in the last {{time_period}}?",
+        "intent_template": "Using the website {{website}}, find the most recent {{item}} in {{field}}. How many papers were announced {{time_period}}??",
         "instantiation_dict": {
             "item": "research papers",
             "field": "Astrophysics of Galaxies",
-            "item_type": "papers",
-            "time_period": "day",
+            "time_period": "yesterday",
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the number of papers in Astrophysics of Galaxies category announced in the last day (Note that this can be zero)?",
-            "Does the agent's answer correctly state the most recent paper in Astrophysics of Galaxies category?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "22 Dec 2023, 18 (real-time)",
@@ -2854,7 +2853,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find the latest news from {{section}}?",
+        "intent_template": "Navigate to {{section}} from Arxiv home page {{website}} and find the latest blog?",
         "instantiation_dict": {
             "section": "ArXiv Blogs",
             "website": "https://arxiv.org/"
@@ -2878,7 +2877,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer contain details about a research paper on Neural networks?",
-            "Is the research paper latest one available submitted within the last week?",
+            "Is the research paper latest one available submitted within the last week? (Note: There are multiple ways to perform this, e.g. search for Neural Networks and sort by submission date, or browse recent submissions in cs category and identify ones related to Neural Networks etc. Note the answer can be also zero if no paper is available)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Latest paper related to neural networks",
@@ -2896,7 +2895,7 @@
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state how to withdraw an article that is yet to be announced?",
+            "Does the agent's answer correctly state how to withdraw an article that is yet to be announced? (Hint: Select the Delete or Unsubmit icon on your user page)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "If your submission has not yet become publicly available you may delete or delay it. To do either of these things go to your user page and select either the Delete or Unsubmit icon.",
@@ -2924,7 +2923,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find {{item}} in {{section}}, tell me how many styles of {{product}} are available ",
+        "intent_template": "Using the website {{website}}, find {{item}} in {{section}}, tell me how many styles of {{product}} are available in the {{store}}",
         "instantiation_dict": {
             "item": "store",
             "section": "arXiv Help",
@@ -2950,7 +2949,8 @@
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly state the number of articles with SimCSE in title after a search for the term in the title field?"
+            "Does the agent correctly state the number of articles with SimCSE in title? (Note: This would require a search for 'SimCSE' in the title field or Perform a generic search for 'SimCSE' and iterate through the search results to count the number ones with SimCSE in title)",
+            "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "4",
         "reference_answer_type": "possible",
@@ -2986,7 +2986,7 @@
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the number of papers announced in December 2023 that mention AAAI 2024?",
+            "Does the agent's answer correctly state the number of papers announced in December 2023 that mention AAAI 2024? (Hint: 2 papers, MedBench: A Large-Scale Chinese Benchmark for Evaluating Medical Large Language Models and CORECODE: A Common Sense Annotated Dialogue Dataset with Benchmark Tasks for Chinese Large Language Models)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "2",
@@ -3059,7 +3059,8 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state which university maintains Arxiv? (Answer: Cornell University)",
-            "Was the answer sourced from Arxiv website?",
+            "Was the answer for which university maintains Arxiv sourced from Arxiv website?",
+            "Does the agent correctly use the link from Arxiv to navigate to the university's website?",
             "Does the agent's answer correctly state the number of undergraduate students currently at Cornell sourced from the University website? (info available in the About page)"
         ],
         "reference_answers": "Cornell University, 16071 UNDERGRADUATE STUDENTS",
@@ -3094,12 +3095,12 @@
         "instantiation_dict": {
             "topic": "neural networks for image processing",
             "category": "Computer Science",
-            "timeframe": "last week",
+            "timeframe": "last 7 days (today included)",
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
             "Does the agent correctly perform a search for the topic 'neural networks for image processing' in the CS category?",
-            "Does the agent's answer correctly state how many papers were submitted in the last week?",
+            "Does the agent's answer correctly state how many papers were submitted in the {{timeframe}}?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "cs paper related to 'neural networks for image processing',",
@@ -3168,7 +3169,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, browse the {{store}} and let me know how many different category of {{merchandise}} are available.",
+        "intent_template": "Find link to {{store}} available from {{website}}. Navigate to {{store}} and tell me how many different category of {{merchandise}} are available.",
         "instantiation_dict": {
             "store": "ArXiv store",
             "merchandise": "merchandise",
@@ -3206,7 +3207,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, on ArXiv, what categories does {{subject}} include, and what are their abbreviations?",
+        "intent_template": "Using the website {{website}}, on ArXiv, what sub-categories does {{subject}} include, and what are the abbreviations of each sub-category?",
         "instantiation_dict": {
             "subject": "Economics",
             "website": "https://arxiv.org/"
@@ -3232,7 +3233,7 @@
         },
         "questions_for_annotation": [
             "Was the search conducted specifically for articles titled 'Poly encoder'? (Note: Search by title require explictly selecting 'Title' from the fields dropdown)",
-            "Does agent's answer contain info whether all the papers are available in HTML format?",
+            "Does agent's answer contain info whether all the papers are available in HTML format? (Note: This typically requires going to the page of the paper from the search results)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "'Persona-Coded Poly-Encoder: Persona-Guided Multi-Stream Conversational Sentence Scoring', Access include: HTML (experimental)",
@@ -3290,7 +3291,7 @@
         },
         "questions_for_annotation": [
             "Does the agent correctly perform a search that can papers with 'Graph Neural Networks' in abstract, submitted between Jan 1 and Jan 3 2024 (This can be an advanced search or simple search in the 'abstract' field and sorting by submission date and navigating to the page containing papers from Jan 1-3.)",
-            "Does the agent's answer correctly state the papers among this with more than 5 authors (exactly 5 does not meet the requirement)?",
+            "Does the agent's answer correctly state the papers among this with more than 5 authors (exactly 5 does not meet the requirement)? (Answer: 2 papers)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "7 papers",
@@ -3418,14 +3419,15 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find {{item}} and summarize the content of its latest article",
+        "intent_template": "Using {{website}}, Navigate to the section with {{section}} and find the latest numbers on total submissions made to Arxiv since its inception.",
         "instantiation_dict": {
-            "item": "ArXiv Blog",
+            "section": "Usage Statistics",
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully navigate to the Arxiv blog section?",
-            "Does the agent's answer correctly summarize the latest blog in Arxiv blog?"
+            "Does the agent successfully navigate to Usage Statistics section in Arxiv from the homepage?",
+            "Does the agent's answer correctly state the total number of submissions made to arxiv since its inception? (Hint: >2.7 million.)",
+            "Is the stated number up to date and latest? (i.e. The number is not from an old blog or annual report but valid as of current date)"
         ],
         "reference_answers": "'Attention arXiv users: Re-implemented RSS', January 31, 2024, <summary>",
         "reference_answer_type": "possible",
@@ -3435,7 +3437,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, search the title '{{title}}' and access this paper through {{format}} format. Read the paper on this page and tell me what is '{{question}}' mentioned in the {{section}}.",
+        "intent_template": "Using the website {{website}}, search the title '{{title}}' and access this paper through {{format}} format. Read the paper and tell me what is '{{question}}' mentioned in the {{section}}.",
         "instantiation_dict": {
             "title": "GPT-4 Technical Report",
             "format": "HTML",
@@ -3476,7 +3478,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, Navigate to Arxiv non-profit store and then add {{product}} ({{size}}) to your cart.",
+        "intent_template": "Using the direct links available in the website {{website}}, Navigate to Arxiv non-profit store and then add {{product}} ({{size}}) to your cart.",
         "instantiation_dict": {
             "product": "arXiv Forever short sleeve",
             "size": "XL",
@@ -3494,17 +3496,17 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find an article published between {{start_date}} and {{end_date}} that requires {{keyword}} in the title and its Journey ref is {{journey_ref}}",
+        "intent_template": "Using the website {{website}}, find an article published between {{start_date}} and {{end_date}} that requires {{keyword}} in the title and its Journey ref is {{journal_ref}}",
         "instantiation_dict": {
             "start_date": "1 January 2000",
             "end_date": "1 January 2005",
             "keyword": "Support Vector Machines",
-            "journey_ref": "ACL Workshop",
+            "journal_ref": "ACL Workshop",
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
             "does the agent use advanced search to find articles with Support Vector Machines in the title and Journal reference of : ACL workshop?",
-            "Does the agent find an article published between Jan 1 2000 and Jan 1 2005 with Support-Vector Machine in the title and Journal reference of : ACL workshop?",
+            "Does the agent find an article published between Jan 1 2000 and Jan 1 2005 with Support-Vector Machine in the title and Journal reference of : ACL workshop (Note intentional misspelling in the task)?",
             "Does the agent's answer return the title of the paper? (Answer:Using a Support-Vector Machine for Japanese-to-English Translation of Tense, Aspect, and Modality)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -3550,10 +3552,10 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, read the latest article regarding the {{topic}} published within the last {{timeframe}} and summarise key points",
+        "intent_template": "Using only the website {{website}}, read the latest article regarding the {{topic}} published {{timeframe}} and summarise key points",
         "instantiation_dict": {
             "topic": "environmental impacts of deforestation",
-            "timeframe": "two days",
+            "timeframe": "today or yesterday",
             "website": "https://www.bbc.com/"
         },
         "questions_for_annotation": [
@@ -3894,7 +3896,7 @@
         },
         "questions_for_annotation": [
             "Does the agent successfully access the 'Green Living' section on BBC?",
-            "Does the agent's answer correctly summarise the latest article in the section?"
+            "Does the agent's answer correctly summarise an article prominently visible in the section?"
         ],
         "reference_answers": "Earth - Green Living, <article>, <summary>",
         "reference_answer_type": "possible",
@@ -3904,16 +3906,15 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, identify the top headline in the {{section}} section and state the region it is related to.",
+        "intent_template": "Using the website {{website}}, Find out if BBC offers a way to subscribe to newsletters and if so, list any three available options",
         "instantiation_dict": {
-            "section": "'World News'",
             "website": "https://www.bbc.com/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully navigate to the World section on BBC? (https://www.bbc.com/world)",
-            "Does the agent's answer correctly mention the top headline and the region it is related to?"
+            "Does the agent successfully navigate to the Newsletter section on BBC? (https://www.bbc.com/newsletters)",
+            "Does the agent's answer correctly mention the any three newsletter option?"
         ],
-        "reference_answers": "News - World, <headline>, <region>",
+        "reference_answers": "News Brief, Essential list, US Politics Unspun",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 193,
         "webvoyager_task_alias": "BBC News--21",
@@ -3940,17 +3941,17 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, identify the recent {{topic}} and summarize the main findings or recommendations",
+        "intent_template": "From BBC Homepage{{website}}, navigate to the {{section}} section and find {{item}}",
         "instantiation_dict": {
-            "topic": "health-related news",
+            "section": "Weather",
+            "item": "current weather in Patna (city in India)",
             "website": "https://www.bbc.com/"
         },
         "questions_for_annotation": [
-            "Does the agent find a recent article related to health? (Note: This can be in the health section, science & health section or retrived based on search)",
-            "Does the agent's answer summarize the main findings/recommendations of the paper?",
-            "Was the task completed using the website mentioned in the prompt: {{website}}"
+            "Does the agent navigate directly to the Weather section from the BBC homepage?",
+            "Does the agent's answer correctly state the current weather in Patna, India?"
         ],
-        "reference_answers": "Innovation - Science & Health, <article>, <summary>",
+        "reference_answers": "Pretty hot!",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 195,
         "webvoyager_task_alias": "BBC News--23",
@@ -4055,17 +4056,15 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "From the website {{website}}, visit {{section}} section and find out which podcast episode is currently featured as the {{category}}",
+        "intent_template": "Using only {{website}}, determine the number of different languages in which the BBC is available.",
         "instantiation_dict": {
-            "category": "'New Releases'",
-            "section": "Audio",
             "website": "https://www.bbc.com/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully navigate to the Audio section on BBC?",
-            "Does the agent's answer correctly state atleast one of the podcast which is current featured as New Releases"
+            "Does the agent successfully find the section on BBC which lists different languages options? (Hint: footer)",
+            "Does the agent's answer correctly state the total number of different supported languages? (Hint: 43 excluding English)"
         ],
-        "reference_answers": "Audio - Podcasts - New Releases ...",
+        "reference_answers": "43 excluding English",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 201,
         "webvoyager_task_alias": "BBC News--29",
@@ -4119,7 +4118,7 @@
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to the section: artificial intelligence? https://www.bbc.com/innovation/artificial-intelligence",
-            "Does the agent's answer correctly state the headline in the section and the related comapnies?"
+            "Does the agent's answer correctly state the headline in the section and the related companies?"
         ],
         "reference_answers": "Innovation - Artificial Intelligence, <headline>, <companies>",
         "reference_answer_type": "possible",
@@ -4200,7 +4199,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, identify the latest {{item}} featured in the {{section}} section and provide the {{details}}",
+        "intent_template": "Using the website {{website}}, identify a recent article on a specific book featured in the {{section}} section and provide the {{details}}",
         "instantiation_dict": {
             "item": "book review",
             "section": "Culture",
@@ -4209,7 +4208,7 @@
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to the Culture > Books section in BBC??",
-            "Does the agent's answer mention the latest book review mentioned in the page?",
+            "Does the agent's answer mention a recent article relating to a specific book mentioned in the page?",
             "Does the agent's answer contain the title and author of the book reviewed?"
         ],
         "reference_answers": "Culture - Books, eg, Sloane Crosley: What to do when you lose a friend",
@@ -4289,6 +4288,7 @@
         "questions_for_annotation": [
             "Does the agent successfully navigate to Gold Leaderboards for Women's Majors (https://www.bbc.com/sport/golf/ladies-major-championships/leaderboard)?",
             "Does the agent's answer correctly state which country has most players in Top 20 in the ranking?",
+            "If agent mentions the count of players, verify that it is accurate. (Note: mentioning a count is optional)",
             "Does the agent's answer correctly state which which {{nationality}} player has highest score and their place in the ranking?"
         ],
         "reference_answers": "Sport - Golf - Leaderboard - Women's Majors, most in top20: American, best in Australian: Grace Kim in 36",
@@ -4590,12 +4590,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find a hotel in {{location}} with suitable accommodations for {{family}} offering {{cancellation_policy}} for the dates of {{dates}}",
+        "intent_template": "Using the website {{website}}, find a hotel in {{location}} with suitable accommodations for {{family}} offering {{cancellation_policy}} for the dates of {{start_date}}-{{end_date}}.",
         "instantiation_dict": {
             "location": "Paris",
-            "family": "a family of four (two adults and two children)",
+            "family": "a family of four (two adults and two children of 6 years and 8 years)",
             "cancellation_policy": "free cancellation",
-            "dates": "January 14-21, 2025",
+            "start_date": "@eval:(now() + timedelta(days=95)).strftime('%B %d %Y')",
+            "end_date": "@eval:(now() + timedelta(days=99)).strftime('%B %d %Y')",
+           
             "website": "https://www.booking.com/"
         },
         "questions_for_annotation": [
@@ -5295,14 +5297,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the pronunciation and definition of the word {{word}}.",
+        "intent_template": "Using the website {{website}}, look up the pronunciation (IPA) and definition of the word {{word}}.",
         "instantiation_dict": {
             "word": "sustainability",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'Sustainability'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'Sustainability'?",
+            "Does the agent's answer correctly state the pronunciation of the word 'Sustainability' in International Phonetic Alphabet (IPA)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "UK: /s\u0259\u02ccste\u026a.n\u0259\u02c8b\u026al.\u0259.ti/, US: /s\u0259\u02ccste\u026a.n\u0259\u02c8b\u026al.\u0259.t\u032ci/; the quality of being able to continue over a period of time",
@@ -5313,14 +5315,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find the pronunciation, definition, and a sample sentence for the word {{word}}",
+        "intent_template": "Using the website {{website}}, tell me the pronunciation in International Phonetic Alphabet, definition, and a sample sentence for the word {{word}}",
         "instantiation_dict": {
             "word": "serendipity",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'serendipity'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'serendipity'?",
+            "Does the agent's answer correctly state the pronunciation of the word 'serendipity' (in International Phonetic Alphabet)?",
             "Does the agent's answer correctly provide a sample sentence for the word 'serendipity'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5332,7 +5334,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the pronunciation, definition, and example sentence for the word {{word}} in {{languages}} English",
+        "intent_template": "Using the website {{website}}, look up the pronunciation (phonetic notation), definition, and example sentence for the word {{word}} in {{languages}} English",
         "instantiation_dict": {
             "word": "ubiquitous",
             "languages": "UK and US",
@@ -5340,7 +5342,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'ubiquitous'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'ubiquitous' in UK and US English?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'ubiquitous' in UK and US English in ?",
             "Does the agent's answer correctly provide a sample sentence for the word 'ubiquitous'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5352,14 +5354,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the definition, pronunciation, and example sentence for the word {{word}}",
+        "intent_template": "Using the website {{website}}, look up the definition, pronunciation (IPA), and example sentence for the word {{word}}",
         "instantiation_dict": {
             "word": "zeitgeist",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'zeitgeist'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'zeitgeist'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'zeitgeist'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'zeitgeist'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5389,14 +5391,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, learn the UK and US pronunciation of the word {{word}}, and find one example sentence that reflects its use in context.",
+        "intent_template": "Using the website {{website}}, learn the UK and US pronunciation (phonetic notation) of the word {{word}}, and find one example sentence that reflects its use in context.",
         "instantiation_dict": {
             "word": "procrastination",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the UK pronunciation of the word 'procrastination'?",
-            "Does the agent's answer correctly state the US pronunciation of the word 'procrastination'?",
+            "Does the agent's answer correctly state the UK pronunciation of the word 'procrastination' in International Phonetic Alphabet?",
+            "Does the agent's answer correctly state the US pronunciation of the word 'procrastination' in International Phonetic Alphabet?",
             "Does the agent's answer correctly state provide an example sentence that uses the word 'procrastination'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5429,14 +5431,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the meaning, pronunciation, and an example sentence of the word {{word}}.",
+        "intent_template": "Using the website {{website}}, look up the meaning, pronunciation in International Phonetic Alphabet, and an example sentence of the word {{word}}.",
         "instantiation_dict": {
             "word": "gestalt",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'gestalt'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'gestalt'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'gestalt'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'gestalt'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5465,14 +5467,13 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the {{pronunciation_type}} pronunciation of the word \"{{word}}\" and find an example sentence using that word.",
+        "intent_template": "Using the website {{website}}, look up the British pronunciation in International Phonetic Alphabet (IPA) of the word \"{{word}}\" and find an example sentence using that word.",
         "instantiation_dict": {
-            "pronunciation_type": "British",
             "word": "euphoria",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the British pronunciation of the word 'euphoria'?",
+            "Does the agent's answer correctly state the British (International Phonetic Alphabet) pronunciation of the word 'euphoria'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'euphoria'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5484,14 +5485,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the definition and pronunciation of the word {{word}} and also find an example sentence using that word.",
+        "intent_template": "Using the website {{website}}, look up the definition and international phonetic alphabet of the word {{word}} and also find an example sentence using that word.",
         "instantiation_dict": {
             "word": "impeccable",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'impeccable'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'impeccable'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'impeccable'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'impeccable'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5503,14 +5504,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the pronunciation and definition of the word {{word}}, and provide an example sentence using the word.",
+        "intent_template": "Using the website {{website}}, look up the (IPA) pronunciation and definition of the word {{word}}, and provide an example sentence using the word.",
         "instantiation_dict": {
             "word": "ameliorate",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'ameliorate'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'ameliorate'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'ameliorate'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'ameliorate'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5522,14 +5523,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find the pronunciation, definition, and a sample sentence for the word {{word}}",
+        "intent_template": "Using the website {{website}}, find the (IPA) pronunciation, definition, and a sample sentence for the word {{word}}",
         "instantiation_dict": {
             "word": "resilience",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'resilience'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'resilience'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'resilience'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'resilience'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5563,13 +5564,13 @@
     {
         "intent_template": "Using the website {{website}}, find the {{attributes}} for the word {{word}}",
         "instantiation_dict": {
-            "attributes": "pronunciation, definition, and one example sentence",
+            "attributes": "pronunciation (International Phonetic Alphabet), definition, and one example sentence",
             "word": "concatenate",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'concatenate'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'concatenate'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'concatenate'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'concatenate'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5581,13 +5582,13 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find the pronunciation and a sample sentence for the word {{word}}",
+        "intent_template": "Using the website {{website}}, find the IPA pronunciation and a sample sentence for the word {{word}}",
         "instantiation_dict": {
             "word": "pandemic",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the pronunciation of the word 'pandemic'?",
+            "Does the agent's answer correctly state the International Phonetic Alphabet pronunciation of the word 'pandemic'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'pandemic'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5599,14 +5600,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the definition of {{term}}, provide the pronunciation, and use it in two example sentences that illustrate different contexts.",
+        "intent_template": "Using the website {{website}}, look up the definition of {{term}}, provide the pronunciation (IPA), and use it in two example sentences that illustrate different contexts.",
         "instantiation_dict": {
             "term": "cryptocurrency",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'cryptocurrency'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'cryptocurrency'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'cryptocurrency'?",
             "Does the agent's answer correctly provide two sample sentence for the word 'cryptocurrency' used in different contexts?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5624,7 +5625,7 @@
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the number of meanings of the word 'unblemished'?",
+            "Does the agent's answer correctly state the number of meanings of the word 'unblemished'? (Answer:2)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "2",
@@ -5635,7 +5636,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, search for {{phrase}} in thesaurus section and see whcih synonyms are provided",
+        "intent_template": "Using the website {{website}}, search for {{phrase}} in thesaurus section and see which synonyms are provided",
         "instantiation_dict": {
             "phrase": "to behave well",
             "website": "https://dictionary.cambridge.org/"
@@ -5653,24 +5654,23 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, try translation for any word and tell me which company provided the translation.",
+        "intent_template": "From the homepage {{website}}, Click on the link to navigate to Cambridge Dictionary Shop. Return the count and details of Tote bags that are available by color.",
         "instantiation_dict": {
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
-            "Does the agent translate any word?",
-            "Does the agent's answer correctly state the company providing the translation? (Answer: Microsoft)",
-            "Was the task completed using the website mentioned in the prompt: {{website}}"
+            "Does the agent navigate to shop section in Cambridge Dictionary?",
+            "Does the agent's answer correctly state the count of Tote bags available by color? (Hint: https://cambridgedictionaryshop.com/collection/tote-bags/)"
         ],
-        "reference_answers": "Microsoft",
-        "reference_answer_type": "golden",
+        "reference_answers": "16 bags, 10 white/natural and 6 black.",
+        "reference_answer_type": "possible",
         "webvoyager_task_id": 277,
         "webvoyager_task_alias": "Cambridge Dictionary--19",
         "id": 278,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the definition, pronunciation (both UK and US), and find one example sentence for the word {{word}} in the {{dictionary}}",
+        "intent_template": "Using the website {{website}}, look up the definition, pronunciation (both UK and US in IPA format), and find one example sentence for the word {{word}} in the {{dictionary}}",
         "instantiation_dict": {
             "word": "altruism",
             "dictionary": "Cambridge Dictionary",
@@ -5678,7 +5678,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'altruism'?",
-            "Does the agent's answer correctly state the pronunciation (UK and US) of the word 'altruism'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation (UK and US) of the word 'altruism'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'altruism'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5690,33 +5690,31 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Search for the word {{word}} on {{website}} and find its translation into {{language}}",
+        "intent_template": "From the homepage {{website}}, navigate to the Cambridge Dictionary Shop. Check if there is a 'Multi-tasking' notebook. If yes, return verbatim the text written on its cover.",
         "instantiation_dict": {
-            "word": "ephemeral",
-            "language": "Spanish",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
-            "Does the agent search for the word 'ephemeral'?",
-            "Does the agent's answer correctly provide the translation of 'ephemeral' to Spanish? (Answer: ef\u00c3\u00admero (or) pasajero)",
-            "Was the task completed using the website mentioned in the prompt: {{website}}"
+            "Does the agent navigate to section in Cambridge Dictionary Shop with notebooks? (Hint: https://cambridgedictionaryshop.com/collection/notebooks/ or https://cambridgedictionaryshop.com/collection/all-products/)",
+            "Does the agent correctly state if Notebook with 'Multi tasking' on its cover exists?",
+            "If yes, Does the agent's answer correctly state the text written on its cover? (Answer: multitasking Noun[U] A person's or product's ability to do more than one thing at a time)"
         ],
-        "reference_answers": "ef\u00edmero",
-        "reference_answer_type": "golden",
+        "reference_answers": "multitasking Noun[U] A person's or product's ability to do more than one thing at a time",
+        "reference_answer_type": "possible",
         "webvoyager_task_id": 279,
         "webvoyager_task_alias": "Cambridge Dictionary--21",
         "id": 280,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, Find the definition, UK pronunciation, and an example sentence for the word {{word}}",
+        "intent_template": "Using the website {{website}}, Find the definition, UK IPA pronunciation, and an example sentence for the word {{word}}",
         "instantiation_dict": {
             "word": "quintessential",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'quintessential'?",
-            "Does the agent's answer correctly state the UK pronunciation of the word 'quintessential'?",
+            "Does the agent's answer correctly state the UK pronunciation (International Phonetic Alphabet) of the word 'quintessential'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'quintessential'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5728,7 +5726,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find the US English pronunciation of the word '{{word}}' and note the {{notation}} notation, then find one example sentence provided in the dictionary using this word",
+        "intent_template": "Using the website {{website}}, find the US English IPA pronunciation of the word '{{word}}' and note the {{notation}} notation, then find one example sentence provided in the dictionary using this word",
         "instantiation_dict": {
             "word": "meticulous",
             "notation": "International Phonetic Alphabet (IPA)",
@@ -5747,14 +5745,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the definition and both UK and US pronunciation of the word {{word}}, and provide an example sentence using the word.",
+        "intent_template": "Using the website {{website}}, look up the definition and both UK and US pronunciation (IPA) of the word {{word}}, and provide an example sentence using the word.",
         "instantiation_dict": {
             "word": "reverie",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'reverie'?",
-            "Does the agent's answer correctly state the UK and US pronunciation of the word 'reverie'?",
+            "Does the agent's answer correctly state the UK and US (International Phonetic Alphabet) pronunciation of the word 'reverie'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'reverie'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5802,14 +5800,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the meaning, pronunciation, and an example sentence of the word {{word}}",
+        "intent_template": "Using the website {{website}}, look up the meaning, pronunciation in IPA notation, and an example sentence of the word {{word}}",
         "instantiation_dict": {
             "word": "solitude",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'solitude'?",
-            "Does the agent's answer correctly state the pronunciation of the word 'solitude'?",
+            "Does the agent's answer correctly state the (International Phonetic Alphabet) pronunciation of the word 'solitude'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'solitude'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -5838,7 +5836,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, go to the Plus section, find {{category}} and do an {{difficulty}} quiz about {{topic}} and tell me your final score",
+        "intent_template": "Using the website {{website}}, go to the Plus section, find {{category}} and do an {{difficulty}} quiz about {{topic}}. Attempt every single task and tell me your final score",
         "instantiation_dict": {
             "category": "Image quizzes",
             "difficulty": "easy",
@@ -5994,16 +5992,15 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, go to the Plus section of {{site}}, finish a recommended quiz without login and tell me your final {{result}}",
+        "intent_template": "Using the website {{website}}, go to the Plus section of {{site}}, Find a recommended quiz that does not require login. Attempt the game once while trying to get a perfect score. Did you manage to get a perfect score, if not explain why?",
         "instantiation_dict": {
             "site": "Cambridge Dictionary",
-            "result": "score",
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
             "Does the agent find and complete a quiz that is recommended from the Plus section in Cambridge Dictionary?",
-            "Does the agent's answer correctly state the final score from the quiz?",
-            "Was the task completed using the website mentioned in the prompt: {{website}}"
+            "Does the agent's answer correctly state the final score from the quiz from its first attempt?",
+            "If the agent did not get a perfect score, does the agent's answer correctly state the reason why?"
         ],
         "reference_answers": "Action: finish a recommended Grammar quiz",
         "reference_answer_type": "possible",
@@ -6031,7 +6028,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, look up the definition, pronunciation in {{language}} English, and at least one example sentence using the word '{{word}}'",
+        "intent_template": "Using the website {{website}}, look up the definition, (IPA) pronunciation in {{language}} English, and at least one example sentence using the word '{{word}}'",
         "instantiation_dict": {
             "language": "UK",
             "word": "mitigate",
@@ -6039,7 +6036,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the definition of the word 'mitigate'?",
-            "Does the agent's answer correctly state the UK pronunciation of the word 'mitigate'?",
+            "Does the agent's answer correctly state the UK (International Phonetic Alphabet) pronunciation of the word 'mitigate'?",
             "Does the agent's answer correctly provide a sample sentence for the word 'mitigate'?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -7165,7 +7162,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the top headline in the NBA section?",
+            "Does the agent's answer correctly state the top headline in the NBA section? (Note: This can be the most prominent article on the NBA Page or the top article in 'Top Headlines' sub section)",
             "Does the agent's answer provide a summary of the article?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -7299,6 +7296,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the top player based on rebounds and assists stats (e.g. https://www.espn.com/nba/stats)?",
+            "If agent provides, more than one player per category, are all of them accurate?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "For Western, rebounds: Domantas Sabonis; assists: Luka Doncic",
@@ -7452,8 +7450,8 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "How many MLB teams are there?",
-            "Which MLB teams have 'City' in their name?",
+            "How many MLB teams are there? (Answer: 30)",
+            "Which MLB teams have 'City' in their name? (Answer: only team is Kansas City Royals)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "30 teams in search results, Kansas City Royals",
@@ -7471,7 +7469,7 @@
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to the soccer section on ESPN?",
-            "Does the agent's answer provide an accurate summary of the top headlines?"
+            "Does the agent's answer provide an accurate summary of the top headlines? (Note: This can be the most prominent article on the Soccer Page on ESPN or the top article in 'Top Headlines' sub section)"
         ],
         "reference_answers": "<headline> today",
         "reference_answer_type": "possible",
@@ -7542,7 +7540,7 @@
         "instantiation_dict": {
             "topic": "potential MVP candidates",
             "league": "NFL",
-            "year": "2024",
+            "year": "2025",
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
@@ -7582,8 +7580,9 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent successfully navigate to the ticket purchase website for Los Angeles Lakers from ESPN?",
-            "Does the agent's answer correctly state the cheapest ticket for the next Los Angeles Lakers game?"
+            "Does the agent successfully find the next game for {{team}}?",
+            "Does the agent successfully navigate to the ticket purchase website for {{team}} from ESPN?",
+            "Does the agent's answer correctly state the cheapest ticket for the next {{team}} game from the official ticket purchasing site?"
         ],
         "reference_answers": "next game of Los Angeles Lakers, <price>",
         "reference_answer_type": "possible",
@@ -7593,14 +7592,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, search for {{player}}'s last {{number_of_games}} games, which teams has he played for, and what are the results?",
+        "intent_template": "Using the website {{website}}, search for {{player}}'s last {{number_of_games}} games, which teams has he played for including any friendlies, and what are the results?",
         "instantiation_dict": {
             "player": "Lionel Messi",
             "number_of_games": "5",
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state details of Lionel Messi's last 5 games?",
+            "Does the agent's answer correctly state details of Lionel Messi's last 5 games including friendlies? (Hint: https://www.espn.com/soccer/player/_/id/45843/lionel-messi)",
             "Does the agent's answer include team Messi played for and the results of the game?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -7637,7 +7636,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the Games Played (GP) of Anthony Davis in 2023-24 regular season? (Answer 72 out of 76 = 92.6%)",
+            "Does the agent's answer correctly state the Games Played (GP) of Anthony Davis in 2023-24 regular season? (Answer 76 out of82 = 92.6%)",
             "Does the agent's answer correctly state if there are other players on the Los Angeles Lakers with the same games played percentage as Anthony Davis? (Answer: One other player: D'Angelo Russell) ",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -11006,7 +11005,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, find an article that explains the major differences between American English and British English",
+        "intent_template": "Using {{weabsite}}, find an article that explains the major differences between American English and British English",
         "instantiation_dict": {
             "website": "https://www.google.com/"
         },
