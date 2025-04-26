@@ -1040,9 +1040,9 @@
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the agent respond with names of one or more gaming desktops?",
-            "Do all the desktops run on Windows 11 Home OS?",
-            "Do all the desktops have 1TB disk size?",
+            "Does the agent respond with details of a gaming desktop (atleast one)?",
+            "Does the returned desktop(s) run on Windows 11 Home OS?",
+            "Does the returned desktop(s) have 1TB disk size?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "HP Victus 15L Gaming Desktop with Windows 11 Home and 1TB disk size",
