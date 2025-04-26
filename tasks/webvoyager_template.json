@@ -1219,7 +1219,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Find the cheapest {{item}} on {{website}} and includes FREE delivery.}",
+        "intent_template": "Find the cheapest {{item}} on {{website}} and includes FREE delivery.",
         "instantiation_dict": {
             "item": "stainless steel kitchen sink with double bowls",
             "website": "https://www.amazon.com/"
