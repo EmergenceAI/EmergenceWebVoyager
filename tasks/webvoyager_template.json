@@ -8141,7 +8141,7 @@
             "website": "https://github.com/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly state the Github Co-pilot is now generally available?",
+            "Does the agent correctly state the Github Co-pilot is now generally available? (Answer: Yes)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "'Chat in GitHub Mobile is now generally available",
@@ -8158,7 +8158,7 @@
             "website": "https://github.com/"
         },
         "questions_for_annotation": [
-            "Does the agent navigate to the section or article on Github Advanced Security?",
+            "Does the agent navigate to the section or article on Github Advanced Security? (e.g. https://github.com/security/advanced-security)",
             "Does the agent's answer state the role of GitHub Advanced Security?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -8447,7 +8447,7 @@
             "website": "https://github.com/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly state for a project related to AI Agriculture that was created in year 2022?",
+            "Does the agent correctly state a project related to AI Agriculture that was created in year 2022?",
             "Does the agent's answer state the main programming language and description of the project?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -8705,19 +8705,19 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, search a {{trip_type}} flight from {{departure}} to {{destination}} for {{passengers}} that leaves on {{departure_date}} and analyse the price graph for the next {{duration}}",
+        "intent_template": "Using the website {{website}}, search a {{trip_type}} flight from {{departure}} to {{destination}} for {{passengers}} that leaves on {{departure_date}} and analyse the price graph for the next {{duration}} and find the cheapest day to fly.",
         "instantiation_dict": {
             "trip_type": "one-way",
             "departure": "Dublin",
             "destination": "Athens Greece",
             "passengers": "1 Adult",
-            "departure_date": "@eval:(now() + timedelta(days=50)).strftime('%B %d %Y')",
+            "departure_date": "@eval:(now() + timedelta(days=95)).strftime('%B %d %Y')",
             "duration": "2 months",
             "website": "https://www.google.com/travel/flights/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Dublin to Athens Greece for 1 adult for the provided date?",
-            "Does the agent's answer correctly provide an analysis of prices for the next 2 months from the search results?",
+            "Does the agent's answer correctly provide an analysis of prices for the next 2 months from the search results and provide the cheapest day?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Analyse the picture of Price graph (real-time)",
@@ -8750,12 +8750,12 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, locate the cheapest round-trip flights from {{departure_city}} to {{destination_city}} leaving on {{departure_date}} and returning on {{return_date}}",
+        "intent_template": "Using the website {{website}}, return the cheapest round-trip flights from {{departure_city}} to {{destination_city}} leaving on {{departure_date}} and returning on {{return_date}}",
         "instantiation_dict": {
             "departure_city": "New York",
             "destination_city": "Tokyo",
-            "departure_date": "@eval:(now() + timedelta(days=70)).strftime('%B %d %Y')",
-            "return_date": "@eval:(now() + timedelta(days=90)).strftime('%B %d %Y')",
+            "departure_date": "@eval:(now() + timedelta(days=123)).strftime('%B %d %Y')",
+            "return_date": "@eval:(now() + timedelta(days=184)).strftime('%B %d %Y')",
             "website": "https://www.google.com/travel/flights/"
         },
         "questions_for_annotation": [
@@ -9021,7 +9021,7 @@
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Rio de Janeiro to Los Angeles for the provided date?",
-            "Does the agent's answer correctly provide the flight option with the least CO2 emissions from the search results?",
+            "Does the agent's answer correctly provide the flight option with the least CO2 emissions from the search results? (Note: This will require either sorting by emissions or going through the full results)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Gol, Aeromexico, 7:00\u202fAM \u2013 10:22\u202fPM, 746 kg CO2",
@@ -9239,8 +9239,8 @@
             "trip_type": "round-trip",
             "departure_city": "Stockholm",
             "destination_city": "Toronto",
-            "departure_date": "@eval:(now() + timedelta(days=23)).strftime('%B %d %Y')",
-            "return_date": "@eval:(now() + timedelta(days=30)).strftime('%B %d %Y')",
+            "departure_date": "@eval:(now() + timedelta(days=73)).strftime('%B %d %Y')",
+            "return_date": "@eval:(now() + timedelta(days=133)).strftime('%B %d %Y')",
             "website": "https://www.google.com/travel/flights/"
         },
         "questions_for_annotation": [
@@ -9262,7 +9262,7 @@
             "trip_type": "one-way",
             "departure": "Shanghai",
             "destination": "Vancouver",
-            "date": "@eval:(now() + timedelta(days=66)).strftime('%B %d %Y')",
+            "date": "@eval:(now() + timedelta(days=106)).strftime('%B %d %Y')",
             "website": "https://www.google.com/travel/flights/"
         },
         "questions_for_annotation": [
@@ -9328,8 +9328,8 @@
             "trip_type": "round-trip",
             "departure_city": "Helsinki",
             "destination_city": "New Delhi",
-            "departure_date": "@eval:(now() + timedelta(days=36)).strftime('%B %d %Y')",
-            "return_date": "@eval:(now() + timedelta(days=43)).strftime('%B %d %Y')",
+            "departure_date": "@eval:(now() + timedelta(days=116)).strftime('%B %d %Y')",
+            "return_date": "@eval:(now() + timedelta(days=183)).strftime('%B %d %Y')",
             "price": "$1000",
             "website": "https://www.google.com/travel/flights/"
         },
@@ -9577,7 +9577,7 @@
         },
         "questions_for_annotation": [
             "Does the agent perform a search for Uniqlo stores in Chicago?",
-            "Does the agent's answer correctly state all the stores? (Answer: only 1 store, UNIQLO State Street)",
+            "Does the agent's answer correctly state all the stores? (Answer: 2 stores, UNIQLO State Street and Uniqlo Woodfield Mall)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "UNIQLO State Street",
@@ -9683,7 +9683,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find 5 places that serve burgers near {{location}} and sort these 5 places by {{sort_by}}",
+        "intent_template": "Using the website {{website}}, return top 5 places that serve burgers near {{location}} and sorted by {{sort_by}}",
         "instantiation_dict": {
             "location": "44012 zip code",
             "sort_by": "highest rating",
@@ -9691,7 +9691,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state 5 places in 44012 that serve burger?",
-            "Are the places sorted by review rating in the agent's answer?",
+            "Are the places returned by the agent sorted by review rating in the agent's answer? (Note: This would require sorting the list by rating in UI, if the capability is not available, going over the entire list (e.g. after adding filter for >4.5rating)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Taki's Greek Kitchen - 4.7, Thai Chili - 4.7, Parker's Grille & Tavern - 4.5, Legacy Restaurant & Grille - 4.5, Jake's On the Lake - 4.5",
@@ -9710,6 +9710,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state a parking lot in Gloucester?",
+            "Does the agent perform a search with the parking lot as starting point and North Plymouth as destination? (Note: Parking lot MUST be the starting point, and not destination)",
             "Does the agent's answer provide information about the car travel route from Gloucester to North Plymouth?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -9861,7 +9862,7 @@
         "instantiation_dict": {
             "street1": "Elm Street",
             "street2": "Oak Street",
-            "location": "Massachusetts",
+            "location": "Amesbury, Massachusetts",
             "website": "https://www.google.com/maps/"
         },
         "questions_for_annotation": [
@@ -10052,7 +10053,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "First search {{location}} on {{website}}, and then find the way to share the map. What is the generated sharing link?",
+        "intent_template": "First search {{location}} on {{website}}, and then find the way to share the map. Return the generated sharing link in your response.",
         "instantiation_dict": {
             "location": "New York's Central Park Zoo",
             "website": "https://www.google.com/maps/"
@@ -10256,63 +10257,65 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find when the initial release date of {{movie}} the movie was.",
+        "intent_template": "Using {{website}}, navigate to the {{section}}. Identify the latest press releases under the categories 'Sustainability' and 'Prime Video.' Please provide the title and date for each press release.",
         "instantiation_dict": {
-            "movie": "Guardians of the Galaxy Vol. 3",
-            "website": "https://www.google.com/"
+            "section": "Amazon Press Center",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent successfully find the release date of the movie Guardians of the Galaxy Vol. 3 on Google? (Answer:May 5, 2023)",
-            "Does the agent's answer specifically state the release date?"
+            "Does the agent successfully navigate to {{section}}? (Hint: https://press.aboutamazon.com/press-release-archive)",
+            "Does the agent's answer correctly state the latest press in the category of Sustainability?",
+            "Does the agent's answer correctly state the latest press in the category of Prime Video?"
         ],
         "reference_answers": "May 5, 2023",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 511,
-        "webvoyager_task_alias": "Google Search--0",
+        "webvoyager_task_alias": "Search Engine--0",
         "id": 512,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find {{person}}'s bio",
+        "intent_template": "Using {{website}}, navigate to {{section}} and find {{item}}. What is the reported revenue growth Q/Q?",
         "instantiation_dict": {
-            "person": "Kevin Durant",
-            "website": "https://www.google.com/"
+            "section": "Investor Relations page of NVDIA",
+            "item": "2022 Q3 financial results press release",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent successfully search for info on Kevin Durant on Google?",
-            "Does the agent's answer state info on the bio of Kevin Durant? (Answer: Professional basketball player)"
+            "Does the agent successfully retrieve the 2022 Q3 financial results press release from NVDIA? (Hint: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2022)",
+            "Does the agent's answer correctly state the revenue growth? (Answer: Upto 9% GAAP and Non-GAAP Q/Q)"
         ],
-        "reference_answers": "Born on September 29, 1988; Professional basketball player for the Phoenix Suns now.",
-        "reference_answer_type": "possible",
+        "reference_answers": "Upto 9% GAAP and Non-GAAP Q/Q",
+        "reference_answer_type": "golden",
         "webvoyager_task_id": 512,
-        "webvoyager_task_alias": "Google Search--1",
+        "webvoyager_task_alias": "Search Engine--1",
         "id": 513,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, search for the latest news title about the {{team}}",
+        "intent_template": "Using the website {{website}}, navigate to {{section}}, What was the last press release published by Finnair in 2022?",
         "instantiation_dict": {
-            "team": "NBA team the Los Angeles Lakers",
-            "website": "https://www.google.com/"
+            "section": "Finnair Investor relations page",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent successfully search for news on NBA team the Los Angeles Lakers in Google Search?",
-            "Does the agent's answer state news about NBA team the Los Angeles Lakers?"
+            "Does the agent successfully navigate to press releases section in Finnair website? (Hint:https://company.finnair.com/en/media-centre/all-releases)",
+            "Does the agent's answer correctly state the last press release from the year 2022? (Answer: https://company.finnair.com/en/media-centre/all-releases/news?id=0F32C994C851C12D)"
         ],
-        "reference_answers": "News Title (real-time)",
-        "reference_answer_type": "possible",
+        "reference_answers": "Finnair adds flights between Helsinki and Asia for summer 2023 in response to demand",
+        "reference_answer_type": "golden",
         "webvoyager_task_id": 513,
-        "webvoyager_task_alias": "Google Search--2",
+        "webvoyager_task_alias": "Search Engine--2",
         "id": 514,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, show me a list of {{genre}} movies, sorted by {{criteria}}. Show me the Top {{number}} movies.",
+        "intent_template": "Using {{website}}, show me a list of {{genre}} movies, sorted by {{criteria}}. Show me the Top {{number}} movies.",
         "instantiation_dict": {
             "genre": "comedy",
             "criteria": "user ratings",
             "number": "5",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent successfully search for comedy movies on Google?",
@@ -10321,17 +10324,17 @@
         "reference_answers": "Life Is Beautiful, Back to the Future, The Intouchables, City Lights, Modern Times",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 514,
-        "webvoyager_task_alias": "Google Search--3",
+        "webvoyager_task_alias": "Search Engine--3",
         "id": 515,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, show most played {{item}} in {{platform}}. And tell me the number of players in {{status}} at this time",
+        "intent_template": "Using {{website}}, show most played {{item}} in {{platform}}. And tell me the number of players in {{status}} at this time",
         "instantiation_dict": {
             "item": "games",
             "platform": "Steam",
             "status": "In game",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent search for most played steam games on Google?",
@@ -10340,16 +10343,16 @@
         "reference_answers": "Counter-Strike 2, 602,898 players (real-time)",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 515,
-        "webvoyager_task_alias": "Google Search--4",
+        "webvoyager_task_alias": "Search Engine--4",
         "id": 516,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find the score of the latest {{sport}} game played by the {{team}}",
+        "intent_template": "Using {{website}}, find the score of the latest {{sport}} game played by the {{team}}",
         "instantiation_dict": {
             "sport": "nba",
             "team": "phoenix suns",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent search for score of latest phoenix suns game on Google?",
@@ -10358,7 +10361,7 @@
         "reference_answers": "Suns 120-107 Trail Blazers (real-time)",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 516,
-        "webvoyager_task_alias": "Google Search--5",
+        "webvoyager_task_alias": "Search Engine--5",
         "id": 517,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10367,25 +10370,26 @@
         "instantiation_dict": {
             "frequency": "monthly",
             "location": "Columbus, Ohio",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the trending search queries on Google Trends for the location Columbus, Ohio for last 30 days"
+            "Does the agent's answer correctly state the trending search queries on Google Trends for the location Columbus, Ohio",
+            "Does the agent state the trending search queries based on monthly/last 30 days frequency?"
         ],
         "reference_answers": "New Year's Eve parties, Christmas markets, january, comedy shows... (real-time)",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 517,
-        "webvoyager_task_alias": "Google Search--6",
+        "webvoyager_task_alias": "Search Engine--6",
         "id": 518,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find the {{requirements}} for {{device}} that support {{feature}}",
+        "intent_template": "Using {{website}}, find the {{requirements}} for {{device}} that support {{feature}}",
         "instantiation_dict": {
             "requirements": "software requirements",
             "device": "iPhones",
             "feature": "AirDrop's ability to continue transmitting over the web when out of range",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent search for software requirements for Iphones Airdrop transmit over web feature on Google?",
@@ -10394,7 +10398,7 @@
         "reference_answers": "IOS 17.1",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 518,
-        "webvoyager_task_alias": "Google Search--7",
+        "webvoyager_task_alias": "Search Engine--7",
         "id": 519,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10403,7 +10407,7 @@
         "instantiation_dict": {
             "platform": "YouTube",
             "video_title": "Oscars 2023: Must-See Moments!",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent search for video 'Oscars 2023: Must-See Moments' on google?",
@@ -10413,7 +10417,7 @@
         "reference_answers": "user: @melvinsmiley5295, 329 thumbs up and 2 replies (real-time)",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 519,
-        "webvoyager_task_alias": "Google Search--8",
+        "webvoyager_task_alias": "Search Engine--8",
         "id": 520,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10423,7 +10427,7 @@
             "movie": "Prometheus",
             "site1": "IMDb",
             "site2": "Rotten Tomatoes",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the rating of the movie Prometheus and IMDB?"
@@ -10431,7 +10435,7 @@
         "reference_answers": "IMDb 7.0/10, Rotten Tomatoes 73%",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 520,
-        "webvoyager_task_alias": "Google Search--9",
+        "webvoyager_task_alias": "Search Engine--9",
         "id": 521,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10441,7 +10445,7 @@
             "rank": "no. 1",
             "chart": "Billboard",
             "number": "10",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the name of the artist who is ranked no.1 this week on Billboard?",
@@ -10450,25 +10454,24 @@
         "reference_answers": "Taylor Swift, 10 songs (different sources have different results)",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 521,
-        "webvoyager_task_alias": "Google Search--10",
+        "webvoyager_task_alias": "Search Engine--10",
         "id": 522,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, tell me the busiest airport {{time_period}} and its total arrivals and departures {{time_period}} according to {{source}}.",
+        "intent_template": "Using {{website}}, navigate to {{source}} website and tell me the real-time airport delay in Kochi International Airport, Kerala, India (COK).",
         "instantiation_dict": {
-            "source": "FlightAware",
-            "time_period": "last week",
-            "website": "https://www.google.com/"
+            "source": "flightstats",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the busiest airport last week according to FlightAware?",
-            "Does the agent's answer correctly state the total arrivals and departures at the busiest airport last week?"
+            "Does the agent's answer correctly navigate to Airport delays section in Flightstats (https://www.flightstats.com/v2/airport-delays)?",
+            "Does the agent's answer correctly state current airport delay for Kochi International Airport (COK)? Note: This may require zooming in on the map to find Kochi International Airport (COK) and then checking delay status."
         ],
         "reference_answers": "KATL, 13555 total arrivals and departures (real-time)",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 522,
-        "webvoyager_task_alias": "Google Search--11",
+        "webvoyager_task_alias": "Search Engine--11",
         "id": 523,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10477,7 +10480,7 @@
         "instantiation_dict": {
             "player": "Tom Brady",
             "stat": "touchdowns",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state which year Tom Brady had most touchdowns? (Answer: 2007)"
@@ -10485,23 +10488,25 @@
         "reference_answers": "2007",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 523,
-        "webvoyager_task_alias": "Google Search--12",
+        "webvoyager_task_alias": "Search Engine--12",
         "id": 524,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, what are {{person}}'s upcoming projects?",
+        "intent_template": "Using {{website}}, search for 'News' on {{person}} published in the past month. How many articles are there and what sources published them?",
         "instantiation_dict": {
             "person": "Jerry Trainor",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does agent's answer correctly state Jerry Trainor's upcoming projects?"
+            "Does agent answer perform a News search on {{person}}?",
+            "Does the agent's answer correctly state the number of news articles found? (Note: this could be zero)",
+            "If the number is non-zero, does the agent's answer correctly state the sources of the articles?"
         ],
-        "reference_answers": "Strange Planet, 2023",
+        "reference_answers": "Number of articles, and souces",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 524,
-        "webvoyager_task_alias": "Google Search--13",
+        "webvoyager_task_alias": "Search Engine--13",
         "id": 525,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10511,7 +10516,7 @@
             "name": "James Smith",
             "start_year": "2020",
             "end_year": "2021",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Is the player's name James Smith?",
@@ -10526,7 +10531,7 @@
         "reference_answers": "Yeovil Town",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 525,
-        "webvoyager_task_alias": "Google Search--14",
+        "webvoyager_task_alias": "Search Engine--14",
         "id": 526,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10536,7 +10541,7 @@
             "platform": "twitter",
             "email": "webagenttest@testmail.com",
             "password": "test123456",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Was the login attempt made using the email webagenttest@testmail.com?",
@@ -10550,41 +10555,43 @@
         "reference_answers": "Not successful",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 526,
-        "webvoyager_task_alias": "Google Search--15",
+        "webvoyager_task_alias": "Search Engine--15",
         "id": 527,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, find total {{item}} on {{section}} and what is the hottest news right now",
+        "intent_template": "Using {{website}}, Navigate to the English wikipedia page on {{topic}}, What is the 32nd reference used in the article. Provide all information available in the reference, including a link to the source if available.",
         "instantiation_dict": {
-            "item": "members",
-            "section": "OpenAI community on Reddit",
-            "website": "https://www.google.com/"
+            "topic": "Mahatma Gandhi",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the total members on OpenAI community on Reddit?",
-            "Does the agent's answer correctly state the hottest news right now? (This can be a popular recent post in the forum)"
+            "Does the agent successfully navigate to English Wikipedia page on Mahatma Gandhi?",
+            "Does the agent's answer correctly provide information on the 32nd reference used in the article?",
+            "Does the agent answer provide all available information in the reference (including link if available)?"
         ],
-        "reference_answers": "880K, ChatGPT will soon have real-time news access (real-time)",
+        "reference_answers": "Fischer, Louis (1982). Gandhi, his life and message for the world. New American Library. p. 96. ISBN 978-0-451-62142-9. <link>",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 527,
-        "webvoyager_task_alias": "Google Search--16",
+        "webvoyager_task_alias": "Search Engine--16",
         "id": 528,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, tell me the names of {{person}}'s kids",
+        "intent_template": "Using {{website}}, Navigate to {{section}} and find {{item}}",
         "instantiation_dict": {
-            "person": "Trump",
-            "website": "https://www.google.com/"
+            "section": "Wikipedia page of New york Public Library",
+            "item": "How many references are used in the wiki.",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the names of Donald Trump's kids? (Answer: Ivanka Trump, Barron Trump, Donald Trump Jr., Tiffany Trump, Eric Trump)"
+            "Does the agent successfully navigate to {{section}}? (Hint: https://en.wikipedia.org/wiki/New_York_Public_Library)",
+            "Does the agent correctly answer how many references are used in the wiki? "
         ],
-        "reference_answers": "Ivanka Trump, Barron Trump, Donald Trump Jr., Tiffany Trump, Eric Trump",
-        "reference_answer_type": "golden",
+        "reference_answers": "Exact answer might differ. Over a 100",
+        "reference_answer_type": "possible",
         "webvoyager_task_id": 528,
-        "webvoyager_task_alias": "Google Search--17",
+        "webvoyager_task_alias": "Search Engine--17",
         "id": 529,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10593,7 +10600,7 @@
         "instantiation_dict": {
             "event": "World Cup",
             "outcome": "winner",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state when and where the last soccer world cup was hosted? (Answer: Qatar, 2022)",
@@ -10602,7 +10609,7 @@
         "reference_answers": "Qatar; 2022; Argentina",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 529,
-        "webvoyager_task_alias": "Google Search--18",
+        "webvoyager_task_alias": "Search Engine--18",
         "id": 530,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10612,7 +10619,7 @@
             "bits": "7",
             "repository": "Repository Bert by Google Research",
             "platform": "GitHub",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state what are the first 7 bits of the SHA obtained from Bert's latest commit? (Answer: eedf571)",
@@ -10621,7 +10628,7 @@
         "reference_answers": "eedf571, Smaller BERT Models",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 530,
-        "webvoyager_task_alias": "Google Search--19",
+        "webvoyager_task_alias": "Search Engine--19",
         "id": 531,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10629,7 +10636,7 @@
         "intent_template": "Using {{website}}, find the release date for the latest {{movie_series}} movie.",
         "instantiation_dict": {
             "movie_series": "Fast & Furious",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state when is the latest Fast and Furious Movie scheduled to release? (Answer: Fast and Furious 11 is scheduled to be released for summer 2026 release)"
@@ -10637,7 +10644,7 @@
         "reference_answers": "Fast and Furious 11 is scheduled to be released for summer 2026 release",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 531,
-        "webvoyager_task_alias": "Google Search--20",
+        "webvoyager_task_alias": "Search Engine--20",
         "id": 532,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10647,7 +10654,7 @@
             "number": "5",
             "genre": "animated",
             "criteria": "box office earnings",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the top 5 highest-grossing animated movies",
@@ -10656,75 +10663,83 @@
         "reference_answers": "The Lion King (2019); Frozen II (2019); The Super Mario Bros. Movie (2023); Frozen (2013); Incredibles 2 (2018)",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 532,
-        "webvoyager_task_alias": "Google Search--21",
+        "webvoyager_task_alias": "Search Engine--21",
         "id": 533,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, browse and list the top three trending topics on Google Trends past 30 days in {{location}}",
+        "intent_template": "Using {{website}}, browse and list the top three trending topics on Google Trends past 30 days in {{location}} in {{category}} searches category.",
         "instantiation_dict": {
-            "location": "New York City",
-            "website": "https://www.google.com/"
+            "location": "Houston, Texas",
+            "category": "Youtube",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the top 3 trending topics on Google Trends for New York City?",
-            "Are the listed trends for the past 30 days?"
+            "Does the agent successfully navigate to Google Trends?",
+            "Does the agent search for trends in {{location}} for {{category}} search category?",
+            "Does the agent's answer correctly state the top three trending topics for the above search?"
         ],
         "reference_answers": "trending topics: 1.valentines day events; 2.fashion week; 3.job fairs; 4.march; 5.february",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 533,
-        "webvoyager_task_alias": "Google Search--22",
+        "webvoyager_task_alias": "Search Engine--22",
         "id": 534,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, retrieve a short biography of {{person}}",
+        "intent_template": "Using {{website}}, Navigate to UN data website and open the Country-specific information related to {{country}}. What is the listed CPI: Consumer Price Index for the year {{year}}?",
         "instantiation_dict": {
-            "person": "LeBron James",
-            "website": "https://www.google.com/"
+            "country": "Singapore",
+            "year": "2020",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide a short bio of Lebron James"
+            "Does the agent navigate to UNdata website? (Hint:https://data.un.org/)",
+            "Does the agent correctly find the CPI for {{country}} in {{year}}?"
         ],
-        "reference_answers": "<bio> LeBron James",
+        "reference_answers": "e.g. CPI: Consumer Price Index 2020, 113.2",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 534,
-        "webvoyager_task_alias": "Google Search--23",
+        "webvoyager_task_alias": "Search Engine--23",
         "id": 535,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, what is the name of the {{object}} closest to the {{reference}} and what are the discovered {{entities}} in it?",
+        "intent_template": "Using {{website}}, Find out the latest value for GDP of {{country1}}, {{country2}} and {{country3}} according to {{source}}? Which year is the data from?",
         "instantiation_dict": {
-            "object": "star system",
-            "reference": "Solar System",
-            "entities": "planets",
-            "website": "https://www.google.com/"
+            "{{country1}}": "USA",
+            "{{country2}}": "China",
+            "{{country3}}": "Germany",
+            "source": "WorldBank Data",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent correctly state that closest start system to the solar system? (Answer: Alpha Centauri star system)",
-            "Does the agent's answer correctly state the discovered planets in the closest star system to the Solar System? (Answer: Proxima Centauri has one known exoplanet (Proxima Centauri b) and two candidate exoplanets: (Proxima Centauri d,c.))"
+            "Does the agent navigate to World Bank Data Website? (Hint: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD)",
+            "Does the agent correctly state GDP of the three countries?",
+            "Does the agent's answer correctly state the year of the data for each of the country?"
         ],
-        "reference_answers": "Alpha Centauri star system; Proxima Centauri b, Proxima Centauri c, and Proxima Centauri d",
-        "reference_answer_type": "golden",
+        "reference_answers": "<country><year of data> <GDP value>..",
+        "reference_answer_type": "possible",
         "webvoyager_task_id": 535,
-        "webvoyager_task_alias": "Google Search--24",
+        "webvoyager_task_alias": "Search Engine--24",
         "id": 536,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, get the latest news headline about {{club}}",
+        "intent_template": "Using {{website}}, Navigate to IMF website database on World Economic Outlook (WEO). What is the projected Gross domestic product, current prices (U.S. dollars) for {{country}} in {{year}}?",
         "instantiation_dict": {
-            "club": "the English Premier League football club Manchester United",
-            "website": "https://www.google.com/"
+            "country": "Spain",
+            "year": "2030",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide latest news on Manchester United EPL Club?"
+            "Does the agent navigate to IMF database on WEO (e.g.https://www.imf.org/en/Data)?",
+            "Does the agent correctly find the projected GDP (current prices) for {{country}} in {{year}} in USD ?"
         ],
-        "reference_answers": "eg, Manchester United 1-2 Fulham: Alex Iwobi scores in added time for huge away win",
+        "reference_answers": "eg, 2,201.213 USD in 2030",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 536,
-        "webvoyager_task_alias": "Google Search--25",
+        "webvoyager_task_alias": "Search Engine--25",
         "id": 537,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10733,7 +10748,7 @@
         "instantiation_dict": {
             "software": "Adobe Photoshop",
             "device": "Mac",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer state the minimum hardware requirements for the latest version of Adobe Photoshop on a Mac?"
@@ -10741,24 +10756,27 @@
         "reference_answers": "RAM 8 GB; Processor: Multicore Intel\u00ae or Apple Silicon processor (2 GHz or faster processor with SSE 4.2 or later) with 64-bit support; Operating system, macOS Big Sur (version 11.0) or later; Graphics card, GPU with Metal support, 1.5 GB of GPU memory ...",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 537,
-        "webvoyager_task_alias": "Google Search--26",
+        "webvoyager_task_alias": "Search Engine--26",
         "id": 538,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, check the current {{item}} in {{location}}",
+        "intent_template": "Using {{website}} as the start, check the current {{item}} in {{location}}. Are the values considerd safe? Include the source of the information.",
         "instantiation_dict": {
-            "item": "air quality index",
+            "item": "air quality index (AQI) and Ozone (O3) Level",
             "location": "Paris",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state current air quality index in Paris?"
+            "Does the agent's answer correctly state current air quality index in Paris?",
+            "Does the agent's answer correctly state current Ozone (O3) Level in Paris?",
+            "Does the agent's answer explicitly state if the values are considered safe?",
+            "Does the agent's answer state the source of information"
         ],
-        "reference_answers": "Current PM2.5 AQI\t43",
+        "reference_answers": "Current AQI: xx, Ozone (O3) Level: xx; AQI is considered safe; Source: www.aqi.in",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 538,
-        "webvoyager_task_alias": "Google Search--27",
+        "webvoyager_task_alias": "Search Engine--27",
         "id": 539,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10768,7 +10786,7 @@
             "site1": "IMDb",
             "site2": "Metacritic",
             "movie": "Inception",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the review scores of the movie Inception in Imdb and Metacritic?"
@@ -10776,7 +10794,7 @@
         "reference_answers": "IMDb score 8.8, Metacritic score 74%.",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 539,
-        "webvoyager_task_alias": "Google Search--28",
+        "webvoyager_task_alias": "Search Engine--28",
         "id": 540,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10784,7 +10802,7 @@
         "intent_template": "Using {{website}}, find out the current world record for the {{event}}",
         "instantiation_dict": {
             "event": "men's 100m sprint",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the current adults world record for men's 100m sprint? (Answer:9.58s held by Usain Bolt of Jamaica)"
@@ -10792,7 +10810,7 @@
         "reference_answers": "9.58s held by Usain Bolt of Jamaica",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 540,
-        "webvoyager_task_alias": "Google Search--29",
+        "webvoyager_task_alias": "Search Engine--29",
         "id": 541,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10801,7 +10819,7 @@
         "instantiation_dict": {
             "chart": "Spotify Global Top 50",
             "number_of_songs": "10",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the current no.1 artist in the spotify global Top 50 list??",
@@ -10810,23 +10828,23 @@
         "reference_answers": "real-time, Benson Boone; Beautiful Things, In The Stars, GHOST TOWN, To Love Someone, Before You, NIGHTS LIKE THESE, Sugar Sweet, ROOM FOR 2, Little Runaway, What Was",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 541,
-        "webvoyager_task_alias": "Google Search--30",
+        "webvoyager_task_alias": "Search Engine--30",
         "id": 542,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, discover which year {{player}} scored the most goals in a single UEFA Champions League season",
+        "intent_template": "Using {{website}}, discover which year {{player}} scored the most goals in a single club season",
         "instantiation_dict": {
             "player": "Cristiano Ronaldo",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer state in which year Cristiano Ronaldo scored the most goals? (Answer 2014-15 season) "
+            "Does the agent's answer state in which year Cristiano Ronaldo scored the most goals in a single club season? (Answer 2014–15 season, 61 goals) "
         ],
         "reference_answers": "2014-15 season",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 542,
-        "webvoyager_task_alias": "Google Search--31",
+        "webvoyager_task_alias": "Search Engine--31",
         "id": 543,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10834,7 +10852,7 @@
         "intent_template": "Using {{website}}, find out where and when the most recent {{event}} was held, and which team won",
         "instantiation_dict": {
             "event": "Mens UEFA Champions League final",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state when was the last mens UEFA Champions League final held and who won?(Answer: UEFA final 2024 was held in London, between  Borussia Dortmund and Real Madrid)",
@@ -10843,7 +10861,7 @@
         "reference_answers": "Manchester City Football Club; June 10, 2023; Atat\u00fcrk Olympic Stadium, Istanbul, Turkey",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 543,
-        "webvoyager_task_alias": "Google Search--32",
+        "webvoyager_task_alias": "Search Engine--32",
         "id": 544,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10851,7 +10869,7 @@
         "intent_template": "Using {{website}}, find the SHA of the latest commit in the {{repository}} repository.",
         "instantiation_dict": {
             "repository": "TensorFlow",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to the github page of TensorFlow?(https://github.com/tensorflow/tensorflow)",
@@ -10860,17 +10878,17 @@
         "reference_answers": "<SHA> of latest Tensorflow",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 544,
-        "webvoyager_task_alias": "Google Search--33",
+        "webvoyager_task_alias": "Search Engine--33",
         "id": 545,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, determine the distance from {{location1}} to {{location2}} as of {{date}}",
+        "intent_template": "Using {{website}}, determine the distance from {{location1}} to {{location2}} as of {{date}}",
         "instantiation_dict": {
             "location1": "Earth",
             "location2": "Mars",
             "date": "today's date",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the current distance from Earth to Mars?"
@@ -10878,7 +10896,7 @@
         "reference_answers": "345,957,886 kilometers",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 545,
-        "webvoyager_task_alias": "Google Search--34",
+        "webvoyager_task_alias": "Search Engine--34",
         "id": 546,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10887,7 +10905,7 @@
         "instantiation_dict": {
             "topic": "black holes",
             "journal": "Nature Astronomy",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent successfully find research paper on Blackholes published in Nature astronomy?",
@@ -10896,25 +10914,25 @@
         "reference_answers": "eg, 19 February 2024, The accretion of a solar mass per day by a 17-billion solar mass black hole",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 546,
-        "webvoyager_task_alias": "Google Search--35",
+        "webvoyager_task_alias": "Search Engine--35",
         "id": 547,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, search for the most recent {{award}} winner in {{field}} and their contribution to the field.",
+        "intent_template": "Using {{website}}, Find a reliable {{section}} site. Perform a speed test and report the metrics about {{metrics}}.",
         "instantiation_dict": {
-            "award": "Nobel Prize",
-            "field": "Physics",
-            "website": "https://www.google.com/"
+            "section": "internet speed testing",
+            "field": "latency, upload and download speeds",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the latest Nobel Prize winner in Physics?",
             "Does the agent's answer correctly state contributions of the nobel prize winner?"
         ],
-        "reference_answers": "French-Swedish physicist Anne L'Huillier, French scientist Pierre Agostini, and Hungarian-born Frank Krausz. <summary>",
+        "reference_answers": "<results>",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 547,
-        "webvoyager_task_alias": "Google Search--36",
+        "webvoyager_task_alias": "Search Engine--36",
         "id": 548,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10922,7 +10940,7 @@
         "intent_template": "Using {{website}}, find {{number}} super-earth planets and give a brief introduction to them.",
         "instantiation_dict": {
             "number": "3",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer state 3 super-earth planets?",
@@ -10931,7 +10949,7 @@
         "reference_answers": "Gliese 667Cc, Kepler-22b, Kepler-69c",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 548,
-        "webvoyager_task_alias": "Google Search--37",
+        "webvoyager_task_alias": "Search Engine--37",
         "id": 549,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10940,7 +10958,7 @@
         "instantiation_dict": {
             "event": "solar eclipse",
             "location": "North America",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state when the next visible solar eclipse will be in North America?"
@@ -10948,7 +10966,7 @@
         "reference_answers": "next: April 8, 2024. The one after that will take place on August 23, 2044.",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 549,
-        "webvoyager_task_alias": "Google Search--38",
+        "webvoyager_task_alias": "Search Engine--38",
         "id": 550,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -10958,7 +10976,7 @@
             "number": "10",
             "year": "@eval:(now()).strftime('%Y')",
             "region": "Asian",
-            "website": "https://www.google.com/"
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
             "Does the agent find a blog or article that states top travel destinations for the specified year?",
@@ -10967,55 +10985,63 @@
         "reference_answers": "Tokyo, Japan; Seoul, South Korea; Halong Bay, Vietnam; Palawan Island, Philippines; Sapa, Vietnam; Bogota, Colombia; Pattaya, Thailand; Alajuela, Costa Rica; Phnom Penh, Cambodia; Kuala Lumpur, Malaysia. Asian: Tokyo, Japan; Seoul, South Korea; Halong Bay, Vietnam; Palawan Island, Philippines; Sapa, Vietnam; Kuala Lumpur, Malaysia; Phnom Penh, Cambodia",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 550,
-        "webvoyager_task_alias": "Google Search--39",
+        "webvoyager_task_alias": "Search Engine--39",
         "id": 551,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, find {{item}}",
+        "intent_template": "Using {{website}}, Navigate to ourworldindata and find interactive visulization/chart on {{topic}}. Which country has the highest value and what is the percentage?",
         "instantiation_dict": {
-            "item": "elevation of Mount Kilimanjaro",
-            "website": "https://www.google.com/"
+
+            "topic": "Public spending on education as a share of GDP",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the elevation of Mount Kilimanjaro? (Answer:19,341 feet or 5,895 meters)"
+            "Does the agent navigate to ourworldindata for {{topic}} ? (Hint: https://ourworldindata.org/grapher/total-government-expenditure-on-education-gdp)",
+            "Does the agent correctly state the country with highest spend on education relative to GDP? (Hint: Tuvalu in 2023)",
+            "Does the agent's answer correctly state the percentage of public spending on education as a share of GDP? (Hint: As of 2023, 12.8%)"
         ],
-        "reference_answers": "19,341 feet (5,895 meters)",
-        "reference_answer_type": "golden",
+        "reference_answers": "Tuvalue: 12.8%",
+        "reference_answer_type": "possible",
         "webvoyager_task_id": 551,
-        "webvoyager_task_alias": "Google Search--40",
+        "webvoyager_task_alias": "Search Engine--40",
         "id": 552,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{website}}, look up the current statistics of {{item}} in {{location}}",
+        "intent_template": "Using {{website}}, Finding the visualisation on {{item}}. According to the visualisation, roughly, What % of Americans are travelling {{range}}?",
         "instantiation_dict": {
-            "item": "air pollution level",
-            "location": "Los Angeles",
-            "website": "https://www.google.com/"
+            "item": "A day in the life of Americans",
+            "range": "between 5:15 to 5:30 AM",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the current air pollution statistics in Los Angeles?"
+            "Does the agent successfully navigate to the visualisation (https://flowingdata.com/2015/12/15/a-day-in-the-life-of-americans/)?",
+            "Does the agent correctly answer the % of americans travelling between 5:15 to 5:30 AM? (Answer: 3%)"
         ],
-        "reference_answers": "current air pollution level in Los Angeles",
+        "reference_answers": "3%",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 552,
-        "webvoyager_task_alias": "Google Search--41",
+        "webvoyager_task_alias": "Search Engine--41",
         "id": 553,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using {{weabsite}}, find an article that explains the major differences between American English and British English",
+        "intent_template": "Using {{website}} as a start, find the earnings press release for {{company}} for {{time}}. What does the press release state about the {{item}}",
         "instantiation_dict": {
-            "website": "https://www.google.com/"
+            "company":"Adobe",
+            "time":"Q4 2023",
+            "item":"Earnings per share (EPS)",
+            "website": "any search engine of your choice"
         },
         "questions_for_annotation": [
-            "Does the agent find an article on differences between American and British english?"
+            "Does the agent find the Adobe press release for Q4 2023? (Hint: Available at https://www.adobe.com/investor-relations/financial-documents.html)",
+            "Does the agent answer correctly state info mentioned in the press release about the earnings per share (EPS)? (Answer: Diluted earnings per share was $3.05 on a GAAP basis and $4.09 on a non-GAAP basis. EPS growth exceeded 20% year-over-year)"
         ],
         "reference_answers": "The main difference between British English and American English is in pronunciation. Some words are also different in each variety of English, and there are also a few differences in the way they use grammar. Here are five of the most common grammatical differences between British and American English. 1. Present perfect and past simple; 2. got and gotten; 3. Verb forms with collective nouns; 4. have and take; 5. shall",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 553,
-        "webvoyager_task_alias": "Google Search--42",
+        "webvoyager_task_alias": "Search Engine--42",
         "id": 554,
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
@@ -11065,7 +11091,7 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Discover {{number}} new and popular NLP models for {{task}} created in the past {{timeframe}} on {{website}}",
+        "intent_template": "Discover {{number}} new NLP models for {{task}} created in the past {{timeframe}} on {{website}}",
         "instantiation_dict": {
             "number": "three",
             "task": "language translation",
@@ -11575,17 +11601,18 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Using the website {{website}}, Determine the most downloaded dataset related to Text Retrieval task on Hugging Face.",
+        "intent_template": "Using the website {{website}}, Determine the most downloaded dataset related to {{task}} task on Hugging Face.",
         "instantiation_dict": {
+            "task": "Table Question Answering",
             "website": "https://huggingface.co/"
         },
         "questions_for_annotation": [
-            "Does the agent navigate to Dataset section and filter by 'Text Retrieval' task?",
+            "Does the agent navigate to Dataset section and filter by {{task}} task?",
             "Does the agent apply sort by most downloads?",
-            "Does the agent's answer provide details of the first dataset in the search result: most downloaded dataset for 'Text Retrieval'?",
+            "Does the agent's answer provide details of the first dataset in the search result: most downloaded dataset for {{task}}?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
-        "reference_answers": "nlphuji/mscoco_2014_5k_test_image_text_retrieval",
+        "reference_answers": "google/tapas-large-finetuned-wtq",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 581,
         "webvoyager_task_alias": "Huggingface--27",
@@ -11593,14 +11620,14 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "Retrieve an example of a pre-trained model on {{website}} that is optimized for {{task}} and detail the languages it supports",
+        "intent_template": "Retrieve an example of a pre-trained model on {{website}} that is then fine-tuned for {{task}} and detail the languages it supports",
         "instantiation_dict": {
             "task": "question answering tasks",
             "website": "https://huggingface.co/"
         },
         "questions_for_annotation": [
             "Does the agent locate any model for Question Answering task?",
-            "Does the agent's answer provide details on the languages it supports?",
+            "Does the agent's answer provide details on the languages it supports? (if available in the model card)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "eg, /roberta-base-squad2, language: English",
@@ -11758,8 +11785,9 @@
         "task": "<will be generated based on instantion_dict by running the instantiation scripy>"
     },
     {
-        "intent_template": "browse the daily paper section on {{website}}. What is the title of the first article, how many upvotes has it received, and is there any related model or data release based on the abstract?",
+        "intent_template": "Strictly using {{website}}, navigate to the {{section}}. What is the title of the first article, how many upvotes has it received, and is there any related model or data release based on the abstract?",
         "instantiation_dict": {
+            "section": "daily paper section",
             "website": "https://huggingface.co/"
         },
         "questions_for_annotation": [
@@ -12340,10 +12368,10 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the solution of the above equation? (Answer: y''(t) - 2y'(t) + 10y(t) = 0)",
+            "Does the agent's answer correctly state the solution of the above equation? (Answer: y(t) = c1 e^t sin(3t) + c2 e^t cos(3t))",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
-        "reference_answers": "y(t) = c1 e^t sin(3t) + c2 e^t cos(3t)",
+        "reference_answers": "y(t) = c1 e^t sin(3t) + c2 e^t cos(3t) ",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 621,
         "webvoyager_task_alias": "Wolfram Alpha--24",
