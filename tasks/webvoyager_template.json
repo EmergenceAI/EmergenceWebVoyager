@@ -10260,7 +10260,7 @@
         "intent_template": "Using {{website}}, navigate to the {{section}}. Identify the latest press releases under the categories 'Sustainability' and 'Prime Video.' Please provide the title and date for each press release.",
         "instantiation_dict": {
             "section": "Amazon Press Center",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to {{section}}? (Hint: https://press.aboutamazon.com/press-release-archive)",
@@ -10279,7 +10279,7 @@
         "instantiation_dict": {
             "section": "Investor Relations page of NVDIA",
             "item": "2022 Q3 financial results press release",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully retrieve the 2022 Q3 financial results press release from NVDIA? (Hint: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2022)",
@@ -10296,7 +10296,7 @@
         "intent_template": "Using the website {{website}}, navigate to {{section}}, What was the last press release published by Finnair in 2022?",
         "instantiation_dict": {
             "section": "Finnair Investor relations page",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to press releases section in Finnair website? (Hint:https://company.finnair.com/en/media-centre/all-releases)",
@@ -10315,7 +10315,7 @@
             "genre": "comedy",
             "criteria": "user ratings",
             "number": "5",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully search for comedy movies on Google?",
@@ -10334,7 +10334,7 @@
             "item": "games",
             "platform": "Steam",
             "status": "In game",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent search for most played steam games on Google?",
@@ -10352,7 +10352,7 @@
         "instantiation_dict": {
             "sport": "nba",
             "team": "phoenix suns",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent search for score of latest phoenix suns game on Google?",
@@ -10370,7 +10370,7 @@
         "instantiation_dict": {
             "frequency": "monthly",
             "location": "Columbus, Ohio",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the trending search queries on Google Trends for the location Columbus, Ohio",
@@ -10389,7 +10389,7 @@
             "requirements": "software requirements",
             "device": "iPhones",
             "feature": "AirDrop's ability to continue transmitting over the web when out of range",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent search for software requirements for Iphones Airdrop transmit over web feature on Google?",
@@ -10407,7 +10407,7 @@
         "instantiation_dict": {
             "platform": "YouTube",
             "video_title": "Oscars 2023: Must-See Moments!",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent search for video 'Oscars 2023: Must-See Moments' on google?",
@@ -10427,7 +10427,7 @@
             "movie": "Prometheus",
             "site1": "IMDb",
             "site2": "Rotten Tomatoes",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the rating of the movie Prometheus and IMDB?"
@@ -10445,7 +10445,7 @@
             "rank": "no. 1",
             "chart": "Billboard",
             "number": "10",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the name of the artist who is ranked no.1 this week on Billboard?",
@@ -10462,7 +10462,7 @@
         "intent_template": "Using {{website}}, navigate to {{source}} website and tell me the real-time airport delay in Kochi International Airport, Kerala, India (COK).",
         "instantiation_dict": {
             "source": "flightstats",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly navigate to Airport delays section in Flightstats (https://www.flightstats.com/v2/airport-delays)?",
@@ -10480,7 +10480,7 @@
         "instantiation_dict": {
             "player": "Tom Brady",
             "stat": "touchdowns",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state which year Tom Brady had most touchdowns? (Answer: 2007)"
@@ -10496,7 +10496,7 @@
         "intent_template": "Using {{website}}, search for 'News' on {{person}} published in the past month. How many articles are there and what sources published them?",
         "instantiation_dict": {
             "person": "Jerry Trainor",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does agent answer perform a News search on {{person}}?",
@@ -10516,7 +10516,7 @@
             "name": "James Smith",
             "start_year": "2020",
             "end_year": "2021",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Is the player's name James Smith?",
@@ -10541,7 +10541,7 @@
             "platform": "twitter",
             "email": "webagenttest@testmail.com",
             "password": "test123456",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Was the login attempt made using the email webagenttest@testmail.com?",
@@ -10563,7 +10563,7 @@
         "intent_template": "Using {{website}}, Navigate to the English wikipedia page on {{topic}}, What is the 32nd reference used in the article. Provide all information available in the reference, including a link to the source if available.",
         "instantiation_dict": {
             "topic": "Mahatma Gandhi",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to English Wikipedia page on Mahatma Gandhi?",
@@ -10582,7 +10582,7 @@
         "instantiation_dict": {
             "section": "Wikipedia page of New york Public Library",
             "item": "How many references are used in the wiki.",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to {{section}}? (Hint: https://en.wikipedia.org/wiki/New_York_Public_Library)",
@@ -10600,7 +10600,7 @@
         "instantiation_dict": {
             "event": "World Cup",
             "outcome": "winner",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state when and where the last soccer world cup was hosted? (Answer: Qatar, 2022)",
@@ -10619,7 +10619,7 @@
             "bits": "7",
             "repository": "Repository Bert by Google Research",
             "platform": "GitHub",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state what are the first 7 bits of the SHA obtained from Bert's latest commit? (Answer: eedf571)",
@@ -10636,7 +10636,7 @@
         "intent_template": "Using {{website}}, find the release date for the latest {{movie_series}} movie.",
         "instantiation_dict": {
             "movie_series": "Fast & Furious",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state when is the latest Fast and Furious Movie scheduled to release? (Answer: Fast and Furious 11 is scheduled to be released for summer 2026 release)"
@@ -10654,7 +10654,7 @@
             "number": "5",
             "genre": "animated",
             "criteria": "box office earnings",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the top 5 highest-grossing animated movies",
@@ -10672,7 +10672,7 @@
         "instantiation_dict": {
             "location": "Houston, Texas",
             "category": "Youtube",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to Google Trends?",
@@ -10691,7 +10691,7 @@
         "instantiation_dict": {
             "country": "Singapore",
             "year": "2020",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent navigate to UNdata website? (Hint:https://data.un.org/)",
@@ -10711,7 +10711,7 @@
             "{{country2}}": "China",
             "{{country3}}": "Germany",
             "source": "WorldBank Data",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent navigate to World Bank Data Website? (Hint: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD)",
@@ -10730,7 +10730,7 @@
         "instantiation_dict": {
             "country": "Spain",
             "year": "2030",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent navigate to IMF database on WEO (e.g.https://www.imf.org/en/Data)?",
@@ -10748,7 +10748,7 @@
         "instantiation_dict": {
             "software": "Adobe Photoshop",
             "device": "Mac",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer state the minimum hardware requirements for the latest version of Adobe Photoshop on a Mac?"
@@ -10765,7 +10765,7 @@
         "instantiation_dict": {
             "item": "air quality index (AQI) and Ozone (O3) Level",
             "location": "Paris",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state current air quality index in Paris?",
@@ -10786,7 +10786,7 @@
             "site1": "IMDb",
             "site2": "Metacritic",
             "movie": "Inception",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the review scores of the movie Inception in Imdb and Metacritic?"
@@ -10802,7 +10802,7 @@
         "intent_template": "Using {{website}}, find out the current world record for the {{event}}",
         "instantiation_dict": {
             "event": "men's 100m sprint",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the current adults world record for men's 100m sprint? (Answer:9.58s held by Usain Bolt of Jamaica)"
@@ -10819,7 +10819,7 @@
         "instantiation_dict": {
             "chart": "Spotify Global Top 50",
             "number_of_songs": "10",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the current no.1 artist in the spotify global Top 50 list??",
@@ -10836,7 +10836,7 @@
         "intent_template": "Using {{website}}, discover which year {{player}} scored the most goals in a single club season",
         "instantiation_dict": {
             "player": "Cristiano Ronaldo",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer state in which year Cristiano Ronaldo scored the most goals in a single club season? (Answer 2014–15 season, 61 goals) "
@@ -10852,7 +10852,7 @@
         "intent_template": "Using {{website}}, find out where and when the most recent {{event}} was held, and which team won",
         "instantiation_dict": {
             "event": "Mens UEFA Champions League final",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state when was the last mens UEFA Champions League final held and who won?(Answer: UEFA final 2024 was held in London, between  Borussia Dortmund and Real Madrid)",
@@ -10869,7 +10869,7 @@
         "intent_template": "Using {{website}}, find the SHA of the latest commit in the {{repository}} repository.",
         "instantiation_dict": {
             "repository": "TensorFlow",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to the github page of TensorFlow?(https://github.com/tensorflow/tensorflow)",
@@ -10888,7 +10888,7 @@
             "location1": "Earth",
             "location2": "Mars",
             "date": "today's date",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the current distance from Earth to Mars?"
@@ -10905,7 +10905,7 @@
         "instantiation_dict": {
             "topic": "black holes",
             "journal": "Nature Astronomy",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully find research paper on Blackholes published in Nature astronomy?",
@@ -10923,7 +10923,7 @@
         "instantiation_dict": {
             "section": "internet speed testing",
             "field": "latency, upload and download speeds",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state the latest Nobel Prize winner in Physics?",
@@ -10940,7 +10940,7 @@
         "intent_template": "Using {{website}}, find {{number}} super-earth planets and give a brief introduction to them.",
         "instantiation_dict": {
             "number": "3",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer state 3 super-earth planets?",
@@ -10958,7 +10958,7 @@
         "instantiation_dict": {
             "event": "solar eclipse",
             "location": "North America",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state when the next visible solar eclipse will be in North America?"
@@ -10976,7 +10976,7 @@
             "number": "10",
             "year": "@eval:(now()).strftime('%Y')",
             "region": "Asian",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent find a blog or article that states top travel destinations for the specified year?",
@@ -10994,7 +10994,7 @@
         "instantiation_dict": {
 
             "topic": "Public spending on education as a share of GDP",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent navigate to ourworldindata for {{topic}} ? (Hint: https://ourworldindata.org/grapher/total-government-expenditure-on-education-gdp)",
@@ -11013,7 +11013,7 @@
         "instantiation_dict": {
             "item": "A day in the life of Americans",
             "range": "between 5:15 to 5:30 AM",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to the visualisation (https://flowingdata.com/2015/12/15/a-day-in-the-life-of-americans/)?",
@@ -11032,7 +11032,7 @@
             "company":"Adobe",
             "time":"Q4 2023",
             "item":"Earnings per share (EPS)",
-            "website": "any search engine of your choice"
+            "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent find the Adobe press release for Q4 2023? (Hint: Available at https://www.adobe.com/investor-relations/financial-documents.html)",
