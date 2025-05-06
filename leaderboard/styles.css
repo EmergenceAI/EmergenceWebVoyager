@@ -152,7 +152,7 @@ body {
     font-family: "pp-neue-machina", monospace;
     line-height: 1.6;
     color: var(--text-color);
-    background-image: url('background.png');
+    background-image: url('https://cdn.prod.website-files.com/66de0985d14d58299084e1e4/66df8fa77070e6c441bc0fb8_jumbotron-background-desktop-p-2000.png');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
