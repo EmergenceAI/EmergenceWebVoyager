@@ -73,7 +73,7 @@ for index, item in enumerate(template_data, start=1):
             question = question.replace(f"{{{{{key}}}}}", str(value))
             questions_for_annotators[q_index] = question
     item['task'] = intent_updated
-    if item.get('status') == "removed":
+    if item.get('status') and "remove" in item.get('status'):
         continue
     domain=item['webvoyager_task_alias'].split('--')[0]
     # print(f"Updated intent for task {task_id}: {intent_updated}")
@@ -85,7 +85,3 @@ new_file_name = f'webvoyager_instantiated_{today_date}.json'
 # Write the modified contents to a new JSON file
 with open(new_file_name, 'w') as new_file:
     json.dump(updated_data, new_file, indent=4)
-
-new_file_name = f'webvoyager_instantiated_with_meta_{today_date}.json'
-with open(new_file_name, 'w') as new_file:
-    json.dump(template_data, new_file, indent=4)
