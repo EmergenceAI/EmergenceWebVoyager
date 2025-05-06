@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Leaderboard - Emergence WebVoyager</title>
+    <link rel="stylesheet" href="https://use.typekit.net/okr0yzj.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+    <div class="top-logo">
+        <img src="https://cdn.prod.website-files.com/66de0985d14d58299084e1e4/670071614eb67b9382724ca1_logo-emergence-black.svg" alt="Emergence Logo" class="company-logo">
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>Emergence WebVoyager</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="leaderboard.html" class="active">Leaderboard</a></li>
+                    <li><a href="viewer.html">Execution Viewer</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div class="leaderboard-container">
+            <h2>WebAgent Performance Leaderboard</h2>
+            
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Overall Success Rate</th>
+                        <th>Avg Completion Time (Success)</th>
+                        <th>Avg Completion Time (Failure)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Agent 1 -->
+                    <tr>
+                        <td>Operator <button class="expand-btn" data-agent="operator"><i class="fas fa-plus"></i></button></td>
+                        <td>75.3%</td>
+                        <td>42.7s</td>
+                        <td>68.5s</td>
+                    </tr>
+                    <tr id="operator-details" class="domain-details">
+                        <td colspan="4">
+                            <table class="domain-table">
+                                <thead>
+                                    <tr>
+                                        <th>Domain</th>
+                                        <th>Success Rate</th>
+                                        <th>Avg Completion Time (Success)</th>
+                                        <th>Avg Completion Time (Failure)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="domain-row success">
+                                        <td>Google Search</td>
+                                        <td>91.2%</td>
+                                        <td>37.3s</td>
+                                        <td>65.1s</td>
+                                    </tr>
+                                    <tr class="domain-row success">
+                                        <td>Wikipedia</td>
+                                        <td>88.7%</td>
+                                        <td>39.5s</td>
+                                        <td>58.2s</td>
+                                    </tr>
+                                    <tr class="domain-row success">
+                                        <td>YouTube</td>
+                                        <td>84.3%</td>
+                                        <td>41.8s</td>
+                                        <td>63.7s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Amazon</td>
+                                        <td>76.9%</td>
+                                        <td>45.2s</td>
+                                        <td>70.3s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Reddit</td>
+                                        <td>72.5%</td>
+                                        <td>43.6s</td>
+                                        <td>69.4s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>GitHub</td>
+                                        <td>71.8%</td>
+                                        <td>46.3s</td>
+                                        <td>72.1s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Twitter</td>
+                                        <td>68.4%</td>
+                                        <td>44.7s</td>
+                                        <td>70.8s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>LinkedIn</td>
+                                        <td>67.2%</td>
+                                        <td>43.9s</td>
+                                        <td>68.3s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Google Maps</td>
+                                        <td>59.8%</td>
+                                        <td>47.5s</td>
+                                        <td>75.2s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Spotify</td>
+                                        <td>58.3%</td>
+                                        <td>44.8s</td>
+                                        <td>71.6s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Gmail</td>
+                                        <td>56.7%</td>
+                                        <td>48.9s</td>
+                                        <td>76.4s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Netflix</td>
+                                        <td>53.2%</td>
+                                        <td>46.7s</td>
+                                        <td>73.9s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Calendar Apps</td>
+                                        <td>51.5%</td>
+                                        <td>49.8s</td>
+                                        <td>78.3s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Online Banking</td>
+                                        <td>48.3%</td>
+                                        <td>51.2s</td>
+                                        <td>82.7s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Slack/Discord</td>
+                                        <td>45.9%</td>
+                                        <td>50.4s</td>
+                                        <td>80.5s</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Agent 2 -->
+                    <tr>
+                        <td>Computer Use</td>
+                        <td colspan="3" class="coming-soon">Coming Soon</td>
+                    </tr>
+
+                    <!-- Agent 3 -->
+                    <tr>
+                        <td>Emergence WebAgent</td>
+                        <td colspan="3" class="coming-soon">Coming Soon</td>
+                    </tr>
+
+                    <!-- Agent 4 -->
+                    <tr>
+                        <td>Browser Use</td>
+                        <td colspan="3" class="coming-soon">Coming Soon</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+    <div id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    
+    <footer class="footer">
+        <p>Got feedback or found a bug? Hop into our <a href="https://discord.com/invite/wgNfmFuqJF" target="_blank"><i class="fab fa-discord"></i>Discord!</a></p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Expand/collapse domain details
+            const expandButtons = document.querySelectorAll('.expand-btn');
+            
+            expandButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const agent = this.getAttribute('data-agent');
+                    const detailsRow = document.getElementById(`${agent}-details`);
+                    const icon = this.querySelector('i');
+                    
+                    // Toggle details visibility
+                    detailsRow.classList.toggle('show');
+                    
+                    // Toggle icon
+                    if (icon.classList.contains('fa-plus')) {
+                        icon.classList.remove('fa-plus');
+                        icon.classList.add('fa-minus');
+                    } else {
+                        icon.classList.remove('fa-minus');
+                        icon.classList.add('fa-plus');
+                    }
+                });
+            });
+            
+            // Back to top button
+            const backToTopButton = document.getElementById('back-to-top');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('visible');
+                } else {
+                    backToTopButton.classList.remove('visible');
+                }
+            });
+            
+            backToTopButton.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
