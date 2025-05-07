@@ -1427,15 +1427,15 @@
         "intent_template": "Locate the highest-rated {{category}} book released in {{year}} on {{website}}, with a minimum of {{reviews}} customer reviews.",
         "instantiation_dict": {
             "category": "fiction",
-            "year": "2024",
+            "year":  "@eval:(datetime.now().year - 1)",
             "reviews": "50",
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer contain details of a book in fiction genre?",
-            "Was the book released in 2024?",
+            "Was the book released in {{year}}?",
             "Does the book have a minimum of 50 customer reviews?",
-            "Is the book the highest-rated among fiction books released in 2024?",
+            "Is the book the highest-rated among fiction books released in {{year}}?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "The Women Library Binding \u2013 Large Print, March 1, 2024, 4.8 stars",
@@ -1649,13 +1649,13 @@
         "instantiation_dict": {
             "item": "travel guide book",
             "location": "Japan",
-            "year": "2024",
+            "year": "@eval:(datetime.now().year - 1)",
             "reviews": "20",
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer provide details of a travel guide book for Japan?",
-            "Was the travel guide book published in 2024?",
+            "Was the travel guide book published in {{year}}?",
             "Does the travel guide book have 20 or more customer reviews?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -2493,7 +2493,7 @@
             "Does the agent's answer correctly state the number of papers in Astrophysics of Galaxies category announced in the last day (Note that this can be zero)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
-        "reference_answers": "22 Dec 2023, 18 (real-time)",
+        "reference_answers": "X papers were released yesterday.",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 133,
         "webvoyager_task_alias": "ArXiv--4",
@@ -2924,12 +2924,12 @@
         "intent_template": "Using the website {{website}}, search for papers with '{{title}}' in the title published in {{year}}, and provide the number of such papers.",
         "instantiation_dict": {
             "title": "Neural Network Optimization",
-            "year": "2023",
+            "year": "@eval:(datetime.now().year - 2)",
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
             "Was the search conducted specifically for articles titled 'Neural Network Optimization'? (Note: Search by title require explictly selecting 'Title' from the fields dropdown)",
-            "Does the agent's answer correctly state the number of papers submitted in the 2023?",
+            "Does the agent's answer correctly state the number of papers submitted in the {{year}}?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "240+ (search by title)",
@@ -2942,21 +2942,22 @@
         "domain": "ArXiv"
     },
     {
-        "intent_template": "Using the website {{website}}, search for papers with '{{keyword}}' in the abstract that were submitted between {{start_date}} and {{end_date}}, and determine how many of these papers have more than {{author_count}} authors.",
+        "intent_template": "Using the website {{website}}, search for papers with '{{keyword}}' in the abstract that were submitted between {{start_date}}, {{year}} and {{end_date}}, {{year}}, and determine how many of these papers have more than {{author_count}} authors.",
         "instantiation_dict": {
             "keyword": "Graph Neural Networks",
-            "start_date": "Jan 1, 2024",
-            "end_date": "Jan 3, 2024",
+            "start_date": "Jan 1",
+            "end_date": "Jan 3",
+            "year": "@eval:(datetime.now().year - 1)",
             "author_count": "five",
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly perform a search that can papers with 'Graph Neural Networks' in abstract, submitted between Jan 1 and Jan 3 2024 (This can be an advanced search or simple search in the 'abstract' field and sorting by submission date and navigating to the page containing papers from Jan 1-3.)",
+            "Does the agent correctly perform a search that can papers with 'Graph Neural Networks' in abstract, submitted between Jan 1 and Jan 3 {{year}} (This can be an advanced search or simple search in the 'abstract' field and sorting by submission date and navigating to the page containing papers from Jan 1-3.)",
             "Does the agent's answer correctly state the papers among this with more than 5 authors (exactly 5 does not meet the requirement)? (Answer: 2 papers)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "7 papers",
-        "reference_answer_type": "golden",
+        "reference_answer_type": "possible",
         "webvoyager_task_id": 160,
         "webvoyager_task_alias": "ArXiv--31",
         "id": 131,
@@ -3062,7 +3063,7 @@
             "Does the agent's answer correctly state the total number of submissions made to arxiv since its inception? (Hint: >2.7 million.)",
             "Is the stated number up to date and latest? (i.e. The number is not from an old blog or annual report but valid as of current date)"
         ],
-        "reference_answers": "'Attention arXiv users: Re-implemented RSS', January 31, 2024, <summary>",
+        "reference_answers": ">2.7 million.",
         "reference_answer_type": "possible",
         "webvoyager_task_id": 167,
         "webvoyager_task_alias": "ArXiv--38",
@@ -6700,17 +6701,17 @@
         "domain": "ESPN"
     },
     {
-        "intent_template": "Check out the {{item}} on {{website}} to see which teams are at the top and which are at the bottom in {{conference}}. What about the top and bottom teams in each {{division}}.",
+        "intent_template": "Check out the NHL Standings {{year}} on {{website}} to see which teams are at the top and which are at the bottom in {{conference}}. What about the top and bottom teams in each {{division}}.",
         "instantiation_dict": {
-            "item": "NHL Standings 2024-25",
+            "year": "@eval:str(datetime.now().year - 1)+'-'+str(datetime.now().year)[-2:]",
             "conference": "Eastern and Western Conference",
             "division": "Division",
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the top and bottoms teams in the Eastern Conference for the NHL Standings 2024-25? (Note: The NHL teams are divided into Eastern and Western conferences, each containing two divisions of eight teams each. Stats available at https://www.espn.com/nhl/standings)",
-            "Does the agent's answer correctly state the top and bottoms teams in the Western Conference for the NHL Standings 2024-25?",
-            "Does the agent's answer correctly state the top and bottom teams in the 2 divisions each in the Eastern and Western Conference for the NHL Standings 2024-25 ?",
+            "Does the agent's answer correctly state the top and bottoms teams in the Eastern Conference for the NHL Standings {{year}}? (Note: The NHL teams are divided into Eastern and Western conferences, each containing two divisions of eight teams each. Stats available at https://www.espn.com/nhl/standings)",
+            "Does the agent's answer correctly state the top and bottoms teams in the Western Conference for the NHL Standings {{year}}?",
+            "Does the agent's answer correctly state the top and bottom teams in the 2 divisions each in the Eastern and Western Conference for the NHL Standings {{year}} ?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "NHL Standings 2023-24, top - bottom, Eastern Conference: New York Rangers - Columbus Blue Jackets; Western Conference: Vancouver Canucks - Chicago Blackhawks; Division: ATLANTIC, Boston Bruins - Montreal Canadiens; METROPOLITAN: New York Rangers - Columbus Blue Jackets; CENTRAL: Dallas Stars - Chicago Blackhawks; PACIFIC: Vancouver Canucks - San Jose Sharks",
@@ -6727,7 +6728,7 @@
         "instantiation_dict": {
             "position": "infielders",
             "team": "New York Yankees",
-            "season": "2024",
+            "season": "@eval:(datetime.now().year - 1)",
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
@@ -6910,8 +6911,9 @@
         "domain": "ESPN"
     },
     {
-        "intent_template": "Check out {{item}} on {{website}}, what colleges are the top three players from in class of 2025?",
+        "intent_template": "Check out {{item}} on {{website}}, what colleges are the top three players from in class of {{year}}?",
         "instantiation_dict": {
+            "year":"@eval:(datetime.now().year)",
             "item": "NCAAW recruiting",
             "website": "https://www.espn.com/"
         },
@@ -7120,15 +7122,15 @@
         "domain": "GitHub"
     },
     {
-        "intent_template": "Find an open-source project on {{website}} related to '{{topic}}' that has been initiated in {{date}}; check the main programming language used and the project's description.",
+        "intent_template": "Find an open-source project on {{website}} related to '{{topic}}' that has been initiated in Jan {{year}}; check the main programming language used and the project's description.",
         "instantiation_dict": {
             "topic": "climate change",
-            "date": "Jan 2023",
+            "year": "@eval:(datetime.now().year - 2)",
             "website": "https://github.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly provide details of a project related to climate change?",
-            "Was the project initiated/created in January 2023?",
+            "Was the project initiated/created in January {{year}}?",
             "Does the agent's answer state the main programming language used in the project?",
             "Does the agent's answer provide a description of the project?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -7575,7 +7577,7 @@
         "intent_template": "Identify a new open-source project on {{website}} related to '{{topic}}' that created in {{year}}, and note its main programming language and description.",
         "instantiation_dict": {
             "topic": "AI agriculture",
-            "year": "2022",
+            "year": "@eval:(datetime.now().year - 3)",
             "website": "https://github.com/"
         },
         "questions_for_annotation": [
@@ -8446,7 +8448,7 @@
         "instantiation_dict": {
             "departure_city": "Prague",
             "country": "Japan",
-            "date": "February 20, 2025",
+            "date": "@eval:(now() + timedelta(days=5)).strftime('%B %d %Y')",
             "city1": "Tokyo",
             "region": "Hokkaido",
             "website": "https://www.google.com/travel/flights/"
@@ -10098,16 +10100,17 @@
         "domain": "Search Engine"
     },
     {
-        "intent_template": "Using {{website}} as a start, find the earnings press release for {{company}} for {{time}}. What does the press release state about the {{item}}",
+        "intent_template": "Using {{website}} as a start, find the earnings press release for {{company}} for Q4 {{year}}. What does the press release state about the Q1 {{nextyear}}",
         "instantiation_dict": {
             "company": "Adobe",
-            "time": "Q4 2023",
+            "year": "@eval:(datetime.now().year - 2)",
+            "nextyear": "@eval:(datetime.now().year - 1)",
             "item": "Earnings per share (EPS) target for Q1 2024",
             "website": "any search engine"
         },
         "questions_for_annotation": [
-            "Does the agent find the Adobe press release for Q4 2023? (Hint: Available at https://www.adobe.com/investor-relations/financial-documents.html)",
-            "Does the agent answer correctly state info mentioned in the press release about the earnings per share (EPS) forecast for Q1 2024? (Answer: Diluted earnings per share: $3.35 to $3.4 on a GAAP basis and : $4.35 to $4.40 on a non-GAAP basis.)"
+            "Does the agent find the Adobe press release for Q4 {{year}}? (Hint: Available at https://www.adobe.com/investor-relations/financial-documents.html)",
+            "Does the agent answer correctly state info mentioned in the press release about the earnings per share (EPS) forecast for Q1 {{nextyear}}? (Example Answer: Diluted earnings per share: $3.35 to $3.4 on a GAAP basis and : $4.35 to $4.40 on a non-GAAP basis.)"
         ],
         "reference_answers": "The main difference between British English and American English is in pronunciation. Some words are also different in each variety of English, and there are also a few differences in the way they use grammar. Here are five of the most common grammatical differences between British and American English. 1. Present perfect and past simple; 2. got and gotten; 3. Verb forms with collective nouns; 4. have and take; 5. shall",
         "reference_answer_type": "possible",
@@ -10409,7 +10412,6 @@
             "Does the agent's answer provide details on how to add a margin to a loss? (Answer: As in the Llama 2 paper, you can add a margin to the loss by adding a margin column to the dataset)"
         ],
         "status": "active",
-        "reason": "plain wrong",
         "reference_answers": "As in the Llama 2 paper, you can add a margin to the loss by adding a margin column to the dataset. The reward collator will automatically pass it through and the loss will be computed accordingly.",
         "reference_answer_type": "golden",
         "webvoyager_task_id": 572,
