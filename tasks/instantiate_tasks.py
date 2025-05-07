@@ -53,14 +53,13 @@ def generate_dynamic_data(evaluation_string):
 
 template_data = None
 # Open the questions JSON file
-with open('webvoyager_template.json', 'r') as questions_file:
+with open('webvoyager_template.json', 'r', encoding='utf-8') as questions_file:
     template_data = json.load(questions_file)
 
 updated_data = []
 updated_task_index=1
 # Iterate over the baseline data and update with questions data
 for index, item in enumerate(template_data, start=1):
-    task_id = item.get('webvoyager_task_id')
     # Create intent_updated field
     intent_updated = item['intent_template']
     for key, value in item['instantiation_dict'].items():
@@ -75,9 +74,9 @@ for index, item in enumerate(template_data, start=1):
     item['task'] = intent_updated
     if item.get('status') and "remove" in item.get('status'):
         continue
-    domain=item['webvoyager_task_alias'].split('--')[0]
+    domain=item['domain']
     # print(f"Updated intent for task {task_id}: {intent_updated}")
-    updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "original_webvoyager_task_id":task_id, "questions_for_annotation":item['questions_for_annotation']})
+    updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "questions_for_annotation":item['questions_for_annotation']})
     updated_task_index+=1
 today_date = datetime.now().strftime("%d_%m_%Y")
 
