@@ -36,33 +36,42 @@ def get_storage_client():
             logger.warning(f"Failed to initialize GCP storage client: {str(e)}")
     return _storage_client
 
+# Fallback task data for development/testing
+FALLBACK_TASKS = {
+    1: {
+        "Task": "Watch the video and identify if the person is walking or running",
+        "questions_for_annotation": [
+            "Is the person's movement consistent throughout the video?",
+            "Are they carrying anything?",
+            "Is the lighting adequate for clear visibility?"
+        ],
+        "answer": "The person is walking at a steady pace"
+    },
+    2: {
+        "Task": "Analyze the conversation and determine the speaker's tone",
+        "questions_for_annotation": [
+            "Is the speaker's tone formal or informal?",
+            "Are there any signs of emotional distress?",
+            "Is there background noise affecting clarity?"
+        ],
+        "answer": "The speaker maintains a formal, professional tone"
+    },
+    3: {
+        "Task": "Evaluate the quality of the product demonstration",
+        "questions_for_annotation": [
+            "Are all product features clearly demonstrated?",
+            "Is the demonstration well-paced?",
+            "Is the audio quality sufficient?"
+        ],
+        "answer": "The demonstration covers key features effectively"
+    }
+}
+
 
 def get_task_from_gcp(task_id: int) -> Optional[dict]:
-    """Fetch task data from GCP or fallback to local data. task_id is numeric index of the task. 
-    
-    Response.json should be of the format:
-    {
-    "Index": 1,
-    "Task": "Using the website https://www.allrecipes.com/, provide a recipe for vegetarian lasagna with more than 100 reviews and a rating of at least 4.5 stars suitable for 6 people.",
-    "Domain": "Allrecipes",
-    "questions_for_annotation": [
-        "Is the recipe for vegetarian lasagna?",
-        "Does the recipe have more than 100 reviews or ratings (exactly 100 does not meet the requirement)?",
-        "Is the rating of the recipe 4.5 stars or greater?",
-        "Is the recipe suitable for 6 or more people?",
-        "Was the task completed using the website mentioned in the prompt: https://www.allrecipes.com/"
-    ],
-    "answer": "I found a vegetarian lasagna recipe on Allrecipes called \"Easy Vegetarian Spinach Lasagna.\" It has a 4.6-star rating with 112 reviews and serves 6 people. You can view the recipe here.",
-    "task_completion_time_in_seconds": 60,
-    "start_time_of_execution": "21022025 22:52:32"
-    }
-    where answer is the agent answer for the query
-    task_completion_time_in_seconds: time taken to complete the task by the agent
-    start_time_of_execution: when was the task executed since evaluating some tasks require when it was executed.
-    """
-    INPUT_DATA_BUCKET_NAME="annotation/Operator"
-    task_url_prefix = f"https://storage.googleapis.com/{INPUT_DATA_BUCKET_NAME}/{task_id}/response.json"
-    task_video = f"https://storage.googleapis.com/{INPUT_DATA_BUCKET_NAME}/{task_id}/video.mp4"
+    """Fetch task data from GCP or fallback to local data"""
+    task_url_prefix = f"https://storage.googleapis.com/annotationtask/Operator/{task_id}/response.json"
+    task_video = f"https://storage.googleapis.com/annotationtask/Operator/{task_id}/video.mp4"
     
     logger.info(f"Fetching task  {task_url_prefix} and video {task_video} from Cloud Storage")
     # Validate task_id is positive
