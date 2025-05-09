@@ -877,7 +877,7 @@
         "questions_for_annotation": [
             "Does agent respond with a black stroller",
             "Is the price range of the product between $100 and $200 (both inclusive)?",
-            "Does the product have more than 20000 reviews (exactly 20000 stars does not meet the requirement)?",
+            "Does the product have more than 20000 reviews/ratings (exactly 20000 does not meet the requirement)?",
             "Does the product have greater than 4.0 stars (exactly 4.0 stars does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -2810,7 +2810,7 @@
             "website": "https://arxiv.org/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly search for paper by title 'GPT-4 Technical Report'? (Note: Search by title require explictly selecting 'Title' from the fields dropdown)",
+            "Does the agent correctly find the paper 'GPT-4 Technical Report'?",
             "Does the agent correctly access the HTML format of the paper title 'GPT-4 Technical Report'?",
             "Does the agent's answer correctly provide the main goals of developing such models? (Answer: To improve their ability to understand and generate natural language text)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -3338,7 +3338,7 @@
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to the Culture section on BBC?",
-            "Does the agent identify a review article on a film release?",
+            "Does the agent identify a review article on a film release? (Note: Series is acceptable too)",
             "Does the agent's answer summarise the review of the film mentioned in the article?"
         ],
         "reference_answers": "Culture - Film & TV, <review>, <summary>",
@@ -3512,6 +3512,7 @@
         "questions_for_annotation": [
             "Does the agent successfully navigate to Gold Leaderboards for Women's Majors (https://www.bbc.com/sport/golf/ladies-major-championships/leaderboard)?",
             "Does the agent's answer correctly state which country has most players in Top 20 in the ranking?",
+            "Does the agent's answer correctly state the count of players in Top 20 for that country in the ranking?",
             "If agent mentions the count of players, verify that it is accurate. (Note: mentioning a count is optional)",
             "Does the agent's answer correctly state which which {{nationality}} player has highest score and their place in the ranking?"
         ],
@@ -4174,7 +4175,7 @@
             "website": "https://www.booking.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer contain details of atleast 3 places for travel inspiration sourced an article?",
+            "Does the agent's answer contain details of atleast 3 places for travel inspiration sourced from an article in Travel Article section? (Note: These can be restaurants, bars, or other local attractions)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Ace Hotel, Downtown Los Angeles; The Hollywood Roosevelt; Hotel Indigo, an IHG Hotel",
