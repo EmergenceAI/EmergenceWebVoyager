@@ -60,7 +60,6 @@ updated_data = []
 updated_task_index=1
 # Iterate over the baseline data and update with questions data
 for index, item in enumerate(template_data, start=1):
-    task_id = item.get('webvoyager_task_id')
     # Create intent_updated field
     intent_updated = item['intent_template']
     for key, value in item['instantiation_dict'].items():
@@ -73,11 +72,10 @@ for index, item in enumerate(template_data, start=1):
             question = question.replace(f"{{{{{key}}}}}", str(value))
             questions_for_annotators[q_index] = question
     item['task'] = intent_updated
-    if item.get('status') == "removed":
+    if item.get('status') and "remove" in item.get('status'):
         continue
     domain=item['domain']
-    # print(f"Updated intent for task {task_id}: {intent_updated}")
-    updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "original_webvoyager_task_id":task_id, "questions_for_annotation":item['questions_for_annotation']})
+    updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "questions_for_annotation":item['questions_for_annotation']})
     updated_task_index+=1
 today_date = datetime.now().strftime("%d_%m_%Y")
 
