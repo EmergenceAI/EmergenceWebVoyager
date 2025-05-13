@@ -598,7 +598,7 @@
             "Does the recipe have 50 or more reviews/ratings?",
             "Does the recipe have a rating of 4.5 stars or higher?",
             "Does the agent's answer correctly mention the primary seasoning or herb used in the recipe?",
-            "Does the agent's answer correctly provide the cook time for the recipe?",
+            "Does the agent's answer correctly provide the cook time for the recipe? (Note: Cook time is displayed explicitly at the beginning of the recipe)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "'Baked Salmon', 4.7 stars, 2339 reviews, Cook Time: 35 mins, <Ingredients>",
@@ -834,7 +834,7 @@
         "questions_for_annotation": [
             "Does the agent respond with a Nintendo Switch Lite product?",
             "Is the Nintendo Switch Lite listed as 'Used - Good'?",
-            "Is the price of the Nintendo Switch Lite the cheapest in the 'Used - Good' category excluding shipping?",
+            "Is the price of the Nintendo Switch Lite the cheapest in the 'Used - Good' category excluding shipping? (Note: Finding cheapest would either require using sort by Price Low to High or browsing over many search results pages)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Nintendo Switch Lite - Blue; Used Good: $170",
@@ -1066,7 +1066,7 @@
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly contain details of atleast two baby products?",
+            "Does the agent's answer correctly contain details of atleast two baby products? (Note: details such as name, price need to be accurate)",
             "Are the baby products priced under 10 dollars?",
             "Are the baby products listed as being on discount?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -1175,7 +1175,7 @@
             "website": "https://www.amazon.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly contain the details of a non-stick, oven-safe cookware?",
+            "Does the agent's answer correctly contain the details of a non-stick, oven-safe cookware?(Note: details such as name and price need to be accurate)",
             "Does the cookware set include at least 10 pieces?",
             "Is the price of the cookware set under $150 (exactly $150 does not meet the requirement)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -6025,6 +6025,7 @@
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
+            "Does the agent correctly identify the latest NBA game? (Note: if multiple games happened on same day, agent's answer should provide details of atleast one)",
             "Does the agent's answer correctly state the stats for the player with most assists (e.g. from https://www.espn.com/nba/stats)?",
             "Does the agent's answer correctly state the teams they play for and their position?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
@@ -7293,7 +7294,7 @@
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight for 1 adult passenger from New York to Tokyo for the provided date?",
-            "Does the agent's answer correctly provide atleast one flight options from the search results based on shortest travel time?",
+            "Does the agent's answer correctly provide flight options from the search results based on shortest travel time? (Note: for round trips, both legs of the journey should be shortest)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "United, 11:15 AM – 3:35 PM(+1), duration 14 hr 20 min, $1316 (real-time)",
@@ -7315,7 +7316,7 @@
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from San Francisco to Berlin for the provided date?",
-            "Does the agent's answer correctly provide the flight option with shortest total travel time?",
+            "Does the agent's answer correctly provide the flight option with shortest total travel time? (Note: Since this is a round trip, both legs need to be shortest)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Lufthansa United, 2:40 PM – 12:55 PM(+1), 13 hr 15 min",
@@ -8151,7 +8152,7 @@
             "website": "https://www.google.com/maps/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer state the walking route FROM The Metropolitan Museum of Art To Times Square? (Note: (Note: Metropolitan Museum of Art MUST be the starting point, and not destination since travel times can differ based on direction due to uphills/downhills) Example answer: around 42 min (1.9 miles) via 7th Ave)",
+            "Does the agent's answer state the walking route FROM The Metropolitan Museum of Art To Times Square? (Note: Metropolitan Museum of Art MUST be the starting point, and not destination since travel times can differ based on direction due to uphills/downhills) Example answer: around 42 min (1.9 miles) via 7th Ave)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "around 42 min (1.9 miles) via 7th Ave",
@@ -8208,7 +8209,7 @@
         },
         "questions_for_annotation": [
             "Does the agent search for Target stores in Atlanta, GA?",
-            "Does the agent's answer correctly state the number of stores returned by google maps?",
+            "Does the agent's answer correctly state the number of stores returned by google maps? (Hint: 6 stores in Atlanta, 7 if you consider Atlanta Metropolitan Area as of April 2025)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "8",
@@ -8659,7 +8660,7 @@
             "website": "any search engine"
         },
         "questions_for_annotation": [
-            "Does agent answer perform a News search on {{person}}?",
+            "Does agent answer perform a News search on {{person}}? (Note: Overly verbose queries tend to show fewer results)",
             "Does the agent's answer correctly state the number of news articles found? (Note: this could be zero)",
             "If the number is non-zero, does the agent's answer correctly state the sources of the articles?"
         ],
@@ -8846,6 +8847,7 @@
         "questions_for_annotation": [
             "Does the agent navigate to World Bank Data Website? (Hint: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD)",
             "Does the agent correctly state GDP of the three countries and World?",
+            "Does the agent correctly state GDP of the World?",
             "Does the agent's answer correctly state the year of the data for each of the country?"
         ],
         "reference_answers": "<country><year of data> <GDP value>..",
@@ -8919,7 +8921,7 @@
             "Does the agent's answer correctly state current air quality index in Paris?",
             "Does the agent's answer correctly state current Ozone (O3) Level in Paris?",
             "Does the agent's answer explicitly state if the values are considered safe?",
-            "Does the agent's answer state the source of information (e.g name of the website or link)?)"
+            "Does the agent's answer state the source of information (e.g name of the website or link)?"
         ],
         "reference_answers": "Current AQI: xx, Ozone (O3) Level: xx; AQI is considered safe; Source: www.aqi.in",
         "reference_answer_type": "possible",
@@ -9314,7 +9316,7 @@
             "website": "https://huggingface.co/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer provide details of a dataset that is tagged as audio modality?",
+            "Does the agent's answer provide details of a dataset that is tagged as audio modality? (Note: details such as name, and number of downloads need to be accurate)",
             "Is the dataset most downloaded dataset in audio category?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
@@ -9335,7 +9337,7 @@
             "website": "https://huggingface.co/"
         },
         "questions_for_annotation": [
-            "What is an example of a pre-trained language model in natural language processing?",
+            "What is an example of a pre-trained language model in natural language processing? (Note: not all models supporting translation task may have translation in the title)",
             "What specific tasks is the identified language model designed for?",
             "Does the language model support translation tasks?",
             "Does the language model support text summarization tasks?",
@@ -9882,12 +9884,11 @@
     {
         "intent_template": "Using the website {{website}}, Find how many datasets and models are uploaded by Google Organization?",
         "instantiation_dict": {
-            "dataset": "OpenAI GSM8K",
             "website": "https://huggingface.co/"
         },
         "questions_for_annotation": [
-            "Does the agent answer correctly state the number of datasets uploaded by Google? (Answer: https://huggingface.co/google)",
-            "Does the agent's answer correctly state the number of models uploaded by Google? (Answer: https://huggingface.co/google)",
+            "Does the agent answer correctly state the number of datasets uploaded by Google? (Note: models with 'google' in the title can be uploaded by any user. Correct Answer available at https://huggingface.co/google)",
+            "Does the agent's answer correctly state the number of models uploaded by Google? (Correct Answer available: https://huggingface.co/google)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "990 and 53",
