@@ -5,6 +5,4 @@ AnnotationTool/.env
 /AnnotationTool/data
 AnnotationTool/em-annotator-gcp_serviceaccount.json
 *.pyc
-tasks/easy_share.py
-tasks/processing.py
-tasks/reconcile.py
+*.yml
