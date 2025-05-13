@@ -53,7 +53,7 @@ def generate_dynamic_data(evaluation_string):
 
 template_data = None
 # Open the questions JSON file
-with open('webvoyager_template.json', 'r') as questions_file:
+with open('webvoyager_template.json', 'r', encoding='utf-8') as questions_file:
     template_data = json.load(questions_file)
 
 updated_data = []
@@ -75,7 +75,7 @@ for index, item in enumerate(template_data, start=1):
     item['task'] = intent_updated
     if item.get('status') == "removed":
         continue
-    domain=item['webvoyager_task_alias'].split('--')[0]
+    domain=item['domain']
     # print(f"Updated intent for task {task_id}: {intent_updated}")
     updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "original_webvoyager_task_id":task_id, "questions_for_annotation":item['questions_for_annotation']})
     updated_task_index+=1
@@ -85,7 +85,3 @@ new_file_name = f'webvoyager_instantiated_{today_date}.json'
 # Write the modified contents to a new JSON file
 with open(new_file_name, 'w') as new_file:
     json.dump(updated_data, new_file, indent=4)
-
-new_file_name = f'webvoyager_instantiated_with_meta_{today_date}.json'
-with open(new_file_name, 'w') as new_file:
-    json.dump(template_data, new_file, indent=4)
