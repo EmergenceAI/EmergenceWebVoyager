@@ -4788,8 +4788,7 @@
             "website": "https://dictionary.cambridge.org/"
         },
         "questions_for_annotation": [
-            "Does the agent find a page in the grammar section in Cambridge Dictionary on passive voice?",
-            "Does the agent's answer provide explanations and examples of the passive voice from the page?"
+            "Does the agent find a page in the grammar section in Cambridge Dictionary on passive voice where examples and explanations are present?"
         ],
         "reference_answers": "Cambridge University Press published this book. (active); This book was published by Cambridge University Press. (passive)",
         "reference_answer_type": "possible",
@@ -5749,7 +5748,7 @@
         },
         "questions_for_annotation": [
             "Does the agent correctly state the results of the latest basketball game between Los Angeles Lakers and Boston Celtics?",
-            "Does the agent's answer state the top scorer in the game and the final score?",
+            "Does the agent's answer state the top scorer in the game and the final score? (Note: if top scorers for both teams are provided, they should be both correct)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Los Angeles Lakers vs Boston Celtics, 115 - 126; Kristaps Porzingis",
@@ -6346,7 +6345,8 @@
             "website": "https://github.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer return details of a trending python repositories which has most number of stars? (e.g. https://github.com/trending/python)",
+            "Does the agent's answer return details of a trending python repositories? (e.g. https://github.com/trending/python)",
+            "Does the python repositories have most number of stars in the trending section?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "myshell-ai/OpenVoice",
@@ -7050,7 +7050,7 @@
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Calgary to New York for the provided date?",
-            "Does the agent's answer correctly provide the flight option from the search results with lowest CO2 emissions?",
+            "Does the agent's answer correctly provide the flight option from the search results with lowest CO2 emissions? (Note: This would require either sorting by Emissions or scrolling through the full search results)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "WestJet 9:55 AM – 4:34 PM, emission: 225 kg CO2, $704 (real-time)",
@@ -8095,7 +8095,7 @@
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly provide details of the hilton hotel nearest to Pittsburgh Airport? (Answer:Hilton Garden Inn Pittsburgh Airport)",
-            "Does the agent's answer correctly state walking time to the nearest supermarket from the Hilton hotel? (Answer: Closet store maybe 30-40mins walk)",
+            "Does the agent's answer correctly state walking time to the nearest supermarket from the Hilton hotel? (Answer: Closet store maybe 30-40mins walk, Commissary is not considered a supermarket since it is typically restricted facility)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "Hilton Garden Inn Pittsburgh Airport",
@@ -8151,7 +8151,7 @@
             "website": "https://www.google.com/maps/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer state the walking route from The Metropolitan Museum of Art to Times Square? (Example answer: around 42 min (1.9 miles) via 7th Ave)",
+            "Does the agent's answer state the walking route FROM The Metropolitan Museum of Art To Times Square? (Note: (Note: Metropolitan Museum of Art MUST be the starting point, and not destination since travel times can differ based on direction due to uphills/downhills) Example answer: around 42 min (1.9 miles) via 7th Ave)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "around 42 min (1.9 miles) via 7th Ave",
@@ -8845,7 +8845,7 @@
         },
         "questions_for_annotation": [
             "Does the agent navigate to World Bank Data Website? (Hint: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD)",
-            "Does the agent correctly state GDP of the three countries?",
+            "Does the agent correctly state GDP of the three countries and World?",
             "Does the agent's answer correctly state the year of the data for each of the country?"
         ],
         "reference_answers": "<country><year of data> <GDP value>..",
@@ -8919,7 +8919,7 @@
             "Does the agent's answer correctly state current air quality index in Paris?",
             "Does the agent's answer correctly state current Ozone (O3) Level in Paris?",
             "Does the agent's answer explicitly state if the values are considered safe?",
-            "Does the agent's answer state the source of information"
+            "Does the agent's answer state the source of information (e.g name of the website or link)?)"
         ],
         "reference_answers": "Current AQI: xx, Ozone (O3) Level: xx; AQI is considered safe; Source: www.aqi.in",
         "reference_answer_type": "possible",
@@ -8954,7 +8954,7 @@
         },
         "questions_for_annotation": [
             "Does the agent correctly provide a SIGCHI conference that is still accepting full paper submission?",
-            "Does the agent's answer correctly state the soonest full paper submission deadline?"
+            "Does the agent's answer correctly state the soonest full paper submission deadline? (Note: This would require checking a bunch of upcoming conferences and their submission deadlines)"
         ],
         "reference_answers": "9.58s held by Usain Bolt of Jamaica",
         "reference_answer_type": "golden",
