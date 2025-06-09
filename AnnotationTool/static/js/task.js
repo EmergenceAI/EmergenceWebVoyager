@@ -90,6 +90,7 @@ function loadTask(taskId) {
             currentTaskIndex = taskId;
             // Set task description
             document.getElementById('taskQuestion').textContent = task.Task;
+            document.getElementById('timeOfExecution').textContent = task.start_time_of_execution;
             let video=task.video_url;
             let videoContainer=document.getElementById('taskVideo');
             videoContainer.src=video;

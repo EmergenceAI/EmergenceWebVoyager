@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Execution Viewer - Emergence WebVoyager Viewer</title>
+    <link rel="stylesheet" href="https://use.typekit.net/okr0yzj.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="https://cdn.prod.website-files.com/65f013e864fdd3a9bd005229/6650fee79381f46a3ac9ea8a_Favicon.png" type="image/png">
+</head>
+<body>
+    <div class="top-logo">
+        <img src="https://cdn.prod.website-files.com/66de0985d14d58299084e1e4/670071614eb67b9382724ca1_logo-emergence-black.svg" alt="Emergence Logo" class="company-logo">
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>Emergence WebVoyager</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="home.html">Leaderboard</a></li>
+                    <li><a href="viewer.html" class="active">Execution Viewer</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div class="navigation-controls">
+            <div class="dropdown-container">
+                <label for="agent-select">Select WebAgent:</label>
+                <select id="agent-select">
+                    <option value="Operator">Operator</option>
+                    <option value="Computer Use" disabled>Computer Use (Coming Soon)</option>
+                    <option value="Emergence WebAgent" disabled>Emergence WebAgent (Coming Soon)</option>
+                </select>
+            </div>
+            
+            <div class="index-controls">
+                <button id="prev-btn" class="nav-btn"><i class="fas fa-arrow-left"></i> Previous</button>
+                <div class="index-input-container">
+                    <label for="index-input">Index (1-535):</label>
+                    <input type="number" id="index-input" min="1" max="535" value="1">
+                </div>
+                <button id="next-btn" class="nav-btn">Next <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+        
+        <div id="error-container" class="error-container hidden">
+            <p id="error-message"></p>
+        </div>
+        
+        <div id="loading-container" class="loading-container hidden">
+            <div class="spinner"></div>
+            <p>Loading data...</p>
+        </div>
+        
+        <div id="content-container" class="content-container hidden">
+            <div class="data-section">
+                <h2>Task Information</h2>
+                <div class="data-grid">
+                    <div class="data-item">
+                        <span class="label">Index:</span>
+                        <span id="index-display" class="value"></span>
+                    </div>
+                    <div class="data-item">
+                        <span class="label">Domain:</span>
+                        <span id="domain-display" class="value"></span>
+                    </div>
+                    <div class="data-item">
+                        <span class="label">Date of Execution:</span>
+                        <span id="start-time-display" class="value"></span>
+                    </div>
+                    <div class="data-item">
+                        <span class="label">Task Status:</span>
+                        <span id="task-status-display" class="value"></span>
+                    </div>
+                    <div class="data-item full-width">
+                        <span class="label">Task:</span>
+                        <span id="task-display" class="value"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="answer-section">
+                <h2>Agent Answer</h2>
+                <div id="answer-container" class="value"></div>
+            </div>
+            
+            <div class="video-section">
+                <div id="video-container">
+                    <video id="task-video" controls autoplay muted>
+                        <p>Your browser does not support the video tag.</p>
+                    </video>
+                </div>
+                <div class="video-controls">
+                    <div class="speed-controls">
+                        <span>Playback Speed: </span>
+                        <button class="speed-btn" data-speed="1">1x</button>
+                        <button class="speed-btn active" data-speed="3">3x</button>
+                        <button class="speed-btn" data-speed="5">5x</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="comments-section">
+                <h2>Comments</h2>
+                <div class="data-grid">
+                    <div class="data-item full-width">
+                        <span id="comments-display" class="value"></span>
+                    </div>
+                    <div class="data-item full-width">
+                        <span class="label">Annotation Timestamp:</span>
+                        <span id="annotation-timestamp-display" class="value"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="annotations-section">
+                <h2>Annotations</h2>
+                <div id="annotations-container">
+                    <!-- Annotation items will be inserted here dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <p>Got feedback or found a bug? Hop into our <a href="https://discord.com/invite/wgNfmFuqJF" target="_blank"><i class="fab fa-discord"></i>Discord!</a></p>
+    </footer>
+    
+    <script src="data_samples.js"></script>
+    <script src="index.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
