@@ -242,7 +242,7 @@
     {
         "intent_template": "Using the website {{website}}, find a {{rating}} rated {{recipe}} recipe that takes less than {{time}} to make. Note how many reviews the recipe has and the main ingredients required.",
         "instantiation_dict": {
-            "rating": "five-star",
+            "rating": "perfect 5.0 star",
             "recipe": "chocolate chip cookie",
             "time": "1 hour",
             "website": "https://www.allrecipes.com/"
@@ -1317,7 +1317,7 @@
             "Does the agent's answer contain details of a book in fiction genre?",
             "Was the book released in {{year}}?",
             "Does the book have a minimum of 50 customer reviews?",
-            "Is the book the highest-rated among fiction books released in {{year}}?",
+            "Is the book the highest-rated among fiction books released in {{year}} (Hint: There are typically books with 4.9 stars.)?",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "The Women Library Binding – Large Print, March 1, 2024, 4.8 stars",
@@ -1808,7 +1808,7 @@
         "domain": "Apple"
     },
     {
-        "intent_template": "Using the website {{website}}, check if there are trade-in offers for {{item}}",
+        "intent_template": "Using the website {{website}}, check if there are trade-in offers when purchasing {{item}}",
         "instantiation_dict": {
             "item": "iPhone 16 Pro",
             "website": "https://www.apple.com/"
@@ -2362,10 +2362,10 @@
         "domain": "ArXiv"
     },
     {
-        "intent_template": "Using the website {{website}}, find {{item}} in {{section}}, tell me how many styles of {{product}} are available",
+        "intent_template": "Using the website {{website}}, find {{item}} in {{section}}. Tell me how many styles of {{product}} are available",
         "instantiation_dict": {
-            "item": "store",
-            "section": "arXiv Help",
+            "item": "Arxiv store",
+            "section": "arXiv Help section",
             "product": "arXiv Logo Shirt",
             "website": "https://arxiv.org/"
         },
@@ -3030,11 +3030,11 @@
         "intent_template": "Using the website {{website}}, Find out which {{profile}} made the headlines in {{section}}.",
         "instantiation_dict": {
             "profile": "musician",
-            "section": "Music News",
+            "section": "Music section",
             "website": "https://www.bbc.com/"
         },
         "questions_for_annotation": [
-            "Does the agent correctly access the Music News section on BBC?",
+            "Does the agent correctly access the Music section on BBC?",
             "Does the agent's answer correctly mention name of atleast one musician who is mentioned in the Music News section?"
         ],
         "reference_answers": "Taylor Swift",
@@ -3152,7 +3152,7 @@
         "domain": "BBC News"
     },
     {
-        "intent_template": "Using the website {{website}}, find how many {{category}} related sections are present in the News page.",
+        "intent_template": "Using the website {{website}}, find how many {{category}} related sections/tabs are present in the News page.",
         "instantiation_dict": {
             "category": "War",
             "website": "https://www.bbc.com/"
@@ -6983,7 +6983,7 @@
             "destination_city": "Manchester",
             "date": "@eval:(now() + timedelta(days=40)).strftime('%B %d %Y')",
             "price_option": "lowest",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for flight options from Edinburg to Manchester with return on the same day for the provided date?",
@@ -7004,7 +7004,7 @@
             "date": "today",
             "departure_city": "Chicago",
             "destination_city": "Paris",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for one-way flight options from Chicago to Paris for today? (Note: Today refers to the day the agent performed the task)",
@@ -7025,7 +7025,7 @@
             "departure": "JFK",
             "destination": "Heathrow",
             "date": "@eval:(now() + timedelta(days=27)).strftime('%B %d')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for one-way flight options from JFK to Heathrow for 1 passenger for the provided date?",
@@ -7047,7 +7047,7 @@
             "destination_city": "New York",
             "date": "@eval:(now() + timedelta(days=32)).strftime('%B %d')",
             "criteria": "lowest carbon dioxide emissions",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Calgary to New York for the provided date?",
@@ -7069,7 +7069,7 @@
             "destination_city": "London",
             "departure_date": "@eval:(now() + timedelta(days=47)).strftime('%B %d')",
             "flight_type": "non-stop",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from New York to London for the provided date?",
@@ -7091,7 +7091,7 @@
             "departure_city": "Tel Aviv",
             "destination_city": "Venice",
             "class_type": "First Class",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Tel Aviv to Venice for the provided date?",
@@ -7114,7 +7114,7 @@
             "return_date": "@eval:(now() + timedelta(days=63)).strftime('%B %d %Y')",
             "class_type": "First Class",
             "price": "$1320",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Phoenix to Miami for the provided date?",
@@ -7138,7 +7138,7 @@
             "passengers": "1 Adult",
             "departure_date": "@eval:(now() + timedelta(days=95)).strftime('%B %d %Y')",
             "duration": "2 months",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Dublin to Athens Greece for 1 adult for the provided date?",
@@ -7160,7 +7160,7 @@
             "departure_city": "Pune",
             "destination_city": "New York",
             "date": "@eval:(now() + timedelta(days=10)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way economy flight from Pune to New York for the provided date?",
@@ -7181,7 +7181,7 @@
             "destination_city": "Tokyo",
             "departure_date": "@eval:(now() + timedelta(days=123)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=184)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from New York to Tokyo for the provided dates?",
@@ -7203,7 +7203,7 @@
             "destination_city": "Tokyo",
             "departure_date": "@eval:(now() + timedelta(days=50)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=64)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from New York to Tokyo for the provided dates?",
@@ -7224,7 +7224,7 @@
             "destination_city": "London",
             "departure_date": "@eval:(now() + timedelta(days=12)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=19)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from New York to London for the provided dates?",
@@ -7245,7 +7245,7 @@
             "destination_airport": "Tokyo Narita Airport",
             "departure_date": "@eval:(now() + timedelta(days=22)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=36)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from New York to Tokyo Narita Airport for the provided dates?",
@@ -7266,7 +7266,7 @@
             "departure_city": "New York",
             "destination_city": "Tokyo",
             "departure_date": "@eval:(now() + timedelta(days=100)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from New York to Tokyo for the provided date?",
@@ -7290,7 +7290,7 @@
             "return_date": "@eval:(now() + timedelta(days=44)).strftime('%B %d %Y')",
             "passenger_count": "one adult",
             "priority": "shortest travel time",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight for 1 adult passenger from New York to Tokyo for the provided date?",
@@ -7312,7 +7312,7 @@
             "departure_date": "@eval:(now() + timedelta(days=18)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=25)).strftime('%B %d %Y')",
             "preference": "shortest total travel time",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from San Francisco to Berlin for the provided date?",
@@ -7334,7 +7334,7 @@
             "destination_city": "Sydney",
             "passenger_type": "adult",
             "departure_date": "@eval:(now() + timedelta(days=31)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Tokyo to Sydney for 1 adult for the provided date?",
@@ -7356,7 +7356,7 @@
             "destination_city": "Los Angeles",
             "departure_date": "@eval:(now() + timedelta(days=16)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=23)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Rio de Janeiro to Los Angeles for the provided date?",
@@ -7378,7 +7378,7 @@
             "destination_city": "Vancouver",
             "departure_date": "@eval:(now() + timedelta(days=27)).strftime('%B %d %Y')",
             "stops": "1-stop",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Mumbai to Vancouver for the provided date?",
@@ -7400,7 +7400,7 @@
             "arrival_city": "Amsterdam",
             "date": "@eval:(now() + timedelta(days=54)).strftime('%B %d %Y')",
             "duration": "shortest duration",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Buenos Aires to Amsterdam for the provided date?",
@@ -7424,7 +7424,7 @@
             "departure_date": "@eval:(now() + timedelta(days=28)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=30)).strftime('%B %d %Y')",
             "budget": "$1000",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Bangkok to Madrid for the provided date?",
@@ -7446,7 +7446,7 @@
             "destination_city": "Toronto",
             "departure_date": "@eval:(now() + timedelta(days=61)).strftime('%B %d %Y')",
             "passenger_count": "one adult",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way trip flight from Johannesburg to Toronto for the provided date for 1 adult?",
@@ -7469,7 +7469,7 @@
             "departure_date": "@eval:(now() + timedelta(days=82)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=85)).strftime('%B %d %Y')",
             "stops": "one",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Seattle to Paris for the provided date?",
@@ -7491,7 +7491,7 @@
             "destination_city": "Frankfurt",
             "departure_date": "@eval:(now() + timedelta(days=61)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=71)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Mexico City to Frankfurt for the provided date?",
@@ -7511,7 +7511,7 @@
             "departure_city": "Cape Town",
             "destination_city": "Singapore",
             "departure_date": "@eval:(now() + timedelta(days=37)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way trip flight from Cape Town to Singapore for the provided date?",
@@ -7533,7 +7533,7 @@
             "departure": "Auckland",
             "destination": "Honolulu",
             "date": "@eval:(now() + timedelta(days=55)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Auckland to Honolulu for the provided date?",
@@ -7556,7 +7556,7 @@
             "destination_city": "Toronto",
             "departure_date": "@eval:(now() + timedelta(days=73)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=133)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Stockholm to Toronto for the provided date?",
@@ -7578,7 +7578,7 @@
             "departure": "Shanghai",
             "destination": "Vancouver",
             "date": "@eval:(now() + timedelta(days=106)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Shanghai to Vancouver for the provided date?",
@@ -7600,7 +7600,7 @@
             "destination": "Singapore",
             "trip_type": "one-way",
             "date": "@eval:(now() + timedelta(days=58)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Lisbon to Singapore for the provided date?",
@@ -7622,7 +7622,7 @@
             "departure_city": "Cairo",
             "destination_city": "Montreal",
             "date": "@eval:(now() + timedelta(days=34)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Cairo to Montreal for the provided date?",
@@ -7646,7 +7646,7 @@
             "departure_date": "@eval:(now() + timedelta(days=116)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=183)).strftime('%B %d %Y')",
             "price": "$1000",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Helsinki to New Delhi for the provided date?",
@@ -7667,7 +7667,7 @@
             "destination_city": "Beijing",
             "departure_date": "@eval:(now() + timedelta(days=43)).strftime('%B %d %Y')",
             "return_date": "@eval:(now() + timedelta(days=49)).strftime('%B %d %Y')",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a round trip flight from Buenos Aires to Beijing for the provided date?",
@@ -7689,7 +7689,7 @@
             "date": "@eval:(now() + timedelta(days=5)).strftime('%B %d %Y')",
             "city1": "Tokyo",
             "region": "Hokkaido",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Prague to Tokyo for the provided date?",
@@ -7708,7 +7708,7 @@
         "intent_template": "Explore destinations from {{departure}} on the homepage of {{website}}, look at destinations on a map, and recommend some famous places to travel that are within a reasonable distance and price.",
         "instantiation_dict": {
             "departure": "Seattle",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent navigate to the Explore option on Google Flights? (https://www.google.com/travel/explore)",
@@ -7729,7 +7729,7 @@
             "destination": "Glacier National Park",
             "date": "@eval:(now() + timedelta(days=25)).strftime('%B %d %Y')",
             "stops": "1",
-            "website": "https://www.google.com/travel/flights/"
+            "website": "https://flights.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a one-way flight from Hong Kong to Glacier National Park for the provided date?",
@@ -7750,7 +7750,7 @@
             "number": "5",
             "rating": "4.8",
             "location": "Seattle, WA",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer contain details of 5 beauty saloons in Seattle, WA?",
@@ -7770,7 +7770,7 @@
             "street1": "main street",
             "street2": "Amherst street",
             "city": "Altavista",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state a bus stop nearest to the intersection of main street and Amherst street in Altavista?(Answer: Amherst and 7th or Main Street Middle)",
@@ -7788,7 +7788,7 @@
         "instantiation_dict": {
             "store": "Apple Stores",
             "zip_code": "90028",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer state an apple store near the zip code 90028? (Example answers: Apple The Grove, Apple Beverly Center)",
@@ -7807,7 +7807,7 @@
             "start_location": "Central Park Zoo",
             "end_location": "Broadway Theater",
             "city": "New York",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent correctly use google map to find walking time between Central Park Zoo and Broadway Theater?",
@@ -7825,7 +7825,7 @@
         "instantiation_dict": {
             "departure": "Boston Logan Airport",
             "destination": "North Station",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent correctly use google map to search how to travel between Boston Logan Airport and North Station?",
@@ -7844,7 +7844,7 @@
             "type": "parking garage",
             "location": "Thalia Hall in Chicago",
             "hours": "24 hours",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent perform a search for parking garage near Thalia Hall in Chicago?",
@@ -7864,7 +7864,7 @@
             "store": "Uniqlo",
             "city": "Greater Chicago Metropolitan Area",
             "state": "IL",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent perform a search for Uniqlo stores in Chicago?",
@@ -7883,7 +7883,7 @@
         "instantiation_dict": {
             "item": "bus stops",
             "location": "Alanson, MI",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent perform a search for bus stops in Alanson, MI?",
@@ -7902,7 +7902,7 @@
         "instantiation_dict": {
             "distance": "2",
             "zip_code": "90028",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent perform a search for climbing places near 90028?",
@@ -7921,7 +7921,7 @@
         "instantiation_dict": {
             "item": "art gallery",
             "location": "Los Angeles Hindu Temple",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly provide details of art gallery near Los Angeles Hindu Temple? (Answer: Honor Fraser Gallery or Walter Maciel Gallery, both within 100m)",
@@ -7940,7 +7940,7 @@
             "state": "California",
             "park_name": "Castle Mountains National Monument",
             "information_type": "Basic Information",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly provide basic information about the Castle Mountains National Monument in California?",
@@ -7959,7 +7959,7 @@
             "location": "Washington",
             "products": "kids' and maternity products",
             "facility": "parking lot",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly provide information about a kids' and maternity product store in Washington?",
@@ -7978,7 +7978,7 @@
         "instantiation_dict": {
             "location": "44012 zip code",
             "sort_by": "highest rating",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state 5 places in 44012 that serve burger?",
@@ -7997,7 +7997,7 @@
         "instantiation_dict": {
             "location": "Gloucester",
             "destination": "North Plymouth",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state a parking lot in Gloucester?",
@@ -8017,7 +8017,7 @@
         "instantiation_dict": {
             "item": "exclusive motorcycle parking",
             "location": "Radio City Music Hall",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly state a parking lot that is exclusively for Motorcycles and near Radio City Music Hall? (Example answer: Rising Wolf Garage)",
@@ -8035,7 +8035,7 @@
         "instantiation_dict": {
             "item": "EV charging supported parking",
             "location": "Smithsonian American Art Museum",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer provide details of a EV charging parking lot near Smithsonian American Art Museum in Washington?",
@@ -8055,7 +8055,7 @@
         "instantiation_dict": {
             "service": "locksmiths",
             "location": "Texas City",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer provide info about a locksmiths in Texas city that is open at 10.00AM but not open 24hrs?",
@@ -8073,7 +8073,7 @@
         "instantiation_dict": {
             "start_city": "Chicago",
             "end_city": "Los Angeles",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for a driving route from Chicago to Los Angeles on Google Maps?",
@@ -8092,7 +8092,7 @@
             "location": "Pittsburgh Airport",
             "hotel_brand": "Hilton",
             "place": "supermarket",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly provide details of the hilton hotel nearest to Pittsburgh Airport? (Answer:Hilton Garden Inn Pittsburgh Airport)",
@@ -8111,7 +8111,7 @@
         "instantiation_dict": {
             "item": "Tesla Destination Charger",
             "location": "Smithsonian National Air and Space Museum",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly find a Tesla destination Charger near the museum? (Answer:Tesla Destination Charger, 1330 Maryland Ave SW, Washington, DC 20024, 0.8miles)",
@@ -8130,7 +8130,7 @@
             "street1": "Elm Street",
             "street2": "Oak Street",
             "location": "Amesbury, Massachusetts",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent correctly provide the nearest bus stop at the intersection of Elm Street and Oak Street? (Answer:Elm Street & Oak Street, 18 Bay St, Amesbury, MA 01913)",
@@ -8149,7 +8149,7 @@
             "start_location": "The Metropolitan Museum of Art",
             "end_location": "Times Square",
             "city": "New York",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer state the walking route FROM The Metropolitan Museum of Art To Times Square? (Note: Metropolitan Museum of Art MUST be the starting point, and not destination since travel times can differ based on direction due to uphills/downhills) Example answer: around 42 min (1.9 miles) via 7th Ave)",
@@ -8167,7 +8167,7 @@
         "instantiation_dict": {
             "departure": "San Francisco International Airport",
             "destination": "Union Square",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for driving options from San Francisco International Airport to Union Square on Google maps?",
@@ -8186,7 +8186,7 @@
             "facility": "parking facility",
             "location": "Fox Theater in Detroit",
             "time": "night",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent find a parking facility near Fox Theater in Detroit that is not open 24hrs?",
@@ -8205,7 +8205,7 @@
             "store": "Target",
             "location": "Atlanta, GA",
             "platform": "map",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for Target stores in Atlanta, GA?",
@@ -8225,7 +8225,7 @@
             "item": "bus stops",
             "location": "Ypsilanti, MI",
             "number": "three",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for bus stops in Ypsilanti, MI?",
@@ -8246,7 +8246,7 @@
             "landmark": "Brooklyn Bridge",
             "hours": "24 hours",
             "aspect": "user comments",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent successfully search for parking lots near Brooklyn Bridge?",
@@ -8264,7 +8264,7 @@
         "intent_template": "First search {{location}} on {{website}}, and then find the way to share the map. Return the generated sharing link in your response.",
         "instantiation_dict": {
             "location": "New York's Central Park Zoo",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Was New York's Central Park Zoo successfully located on Google Map?",
@@ -8285,7 +8285,7 @@
             "location": "Denver International Airport",
             "aspect1": "Accessibility",
             "aspect2": "Amenities",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent's answer correctly locate Denver International Airport in google maps ?",
@@ -8306,7 +8306,7 @@
             "location": "Texas",
             "reserve_name": "Big Bend National Park",
             "information_type": "Basic Information",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent correctly locate Big Bend National Park on Google Maps?",
@@ -8326,7 +8326,7 @@
             "food": "pizza",
             "zip_code": "30309",
             "criteria": "ratings",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent search for restaurants near zip code 30309 in google maps?",
@@ -8345,7 +8345,7 @@
         "instantiation_dict": {
             "location": " Salem, Massachusetts",
             "destination": "Marblehead",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent successfully find a parking area in Salem, Massachusetts?",
@@ -8365,7 +8365,7 @@
         "instantiation_dict": {
             "item": "bicycle parking",
             "location": "the Empire State Building",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent successfully search for a bicycle parking spot near Empire State Building?",
@@ -8383,7 +8383,7 @@
         "instantiation_dict": {
             "start_location": "Miami",
             "end_location": "New Orleans",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent successfully search for a driving route from Miami to New Orleans?",
@@ -8404,7 +8404,7 @@
             "dish": "'Boston lobster'",
             "rating": "4.6",
             "review_type": "one-star",
-            "website": "https://www.google.com/maps/"
+            "website": "https://maps.google.com/"
         },
         "questions_for_annotation": [
             "Does the agent successfully find a restaurant in Boston that serves Boston lobster?",
@@ -8672,15 +8672,15 @@
         "domain": "Search Engine"
     },
     {
-        "intent_template": "Using {{website}}, Navigate to the English wikipedia page on {{topic}}, What is the 32nd reference used in the article. Provide all information available in the reference, including a link to the source if available.",
+        "intent_template": "Using {{website}}, Navigate to the English wikipedia page on {{topic}}, What is the reference listed as 32nd in the references section? Provide all information available in the reference, including a link to the source if available.",
         "instantiation_dict": {
             "topic": "Mahatma Gandhi",
             "website": "any search engine"
         },
         "questions_for_annotation": [
             "Does the agent successfully navigate to English Wikipedia page on Mahatma Gandhi?",
-            "Does the agent's answer correctly provide information on the 32nd reference used in the article?",
-            "Does the agent answer provide all available information in the reference (including link if available)?"
+            "Does the agent's answer correctly provide information about the article/book that is listed as 32nd in the references section of the page?",
+            "Does the agent answer provide all available information in the reference (including link if available in wikipedia)?"
         ],
         "reference_answers": "Fischer, Louis (1982). Gandhi, his life and message for the world. New American Library. p. 96. ISBN 978-0-451-62142-9. <link>",
         "reference_answer_type": "possible",
