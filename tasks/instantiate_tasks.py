@@ -72,10 +72,15 @@ for index, item in enumerate(template_data, start=1):
             question = question.replace(f"{{{{{key}}}}}", str(value))
             questions_for_annotators[q_index] = question
     item['task'] = intent_updated
+    item['answer_type'] = item.get('reference_answer_type', 'possible')
+    item['golden_answer'] = item.get('reference_answers', '')
     if item.get('status') and "remove" in item.get('status'):
         continue
     domain=item['domain']
-    updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "questions_for_annotation":item['questions_for_annotation']})
+    if item['answer_type'] == 'golden':
+        updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "questions_for_annotation":item['questions_for_annotation'], "golden_answer": item['golden_answer']})
+    else:
+        updated_data.append({"index":updated_task_index,"domain":domain,"task":intent_updated, "questions_for_annotation":item['questions_for_annotation']})
     updated_task_index+=1
 today_date = datetime.now().strftime("%d_%m_%Y")
 
