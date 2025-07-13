@@ -6119,7 +6119,7 @@
         "instantiation_dict": {
             "position": "infielders",
             "team": "New York Yankees",
-            "season": "@eval:(datetime.now().year - 1)",
+            "season": "for the latest season",
             "website": "https://www.espn.com/"
         },
         "questions_for_annotation": [
@@ -8956,10 +8956,10 @@
         },
         "questions_for_annotation": [
             "Does the agent correctly provide a SIGCHI conference that is still accepting full paper submission?",
-            "Does the agent's answer correctly state the soonest full paper submission deadline? (Note: This would require checking a bunch of upcoming conferences and their submission deadlines)"
+            "Does the agent's answer correctly state the soonest full paper submission deadline? (Note: This would require checking a bunch of upcoming SIGCHI conferences, (example SIGCHI conferences: CHI, Ubicomp, IUI, CSCW etc) and their submission deadlines)"
         ],
-        "reference_answers": "9.58s held by Usain Bolt of Jamaica",
-        "reference_answer_type": "golden",
+        "reference_answers": "",
+        "reference_answer_type": "possible",
         "id": 450,
         "task": "<will be generated based on instantion_dict by running the instantiation script>",
         "status": "active",
@@ -10275,7 +10275,7 @@
             "website": "https://www.wolframalpha.com/"
         },
         "questions_for_annotation": [
-            "Does the agent's answer correctly state the population growth of Canada between 2020 and 2023? (Answer: mean growth of 0.9998% per year)",
+            "Does the agent's answer correctly state the population growth of Canada between 2020 and 2023? (Answer: mean growth of 0.9886% per year based on updated WolframAlpha data)",
             "Was the task completed using the website mentioned in the prompt: {{website}}"
         ],
         "reference_answers": "mean population growth rate of Canada from 2020 to 2023 is 0.9998% per year",
