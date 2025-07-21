@@ -12,12 +12,8 @@ EmergenceWebVoyager builds upon the original [WebVoyager benchmark](https://gith
 - **Transparent Leaderboard**: Open, verifiable results with video evidence of agent performance
 
 ## Leaderboard
-- [Leaderboard Home](https://emergenceai.github.io/EmergenceWebVoyager/leaderboard/home.html)
-- Leaderboard Viewer : Coming Soon
+- Leaderboard And Leaderboard Video Viewer : Coming Soon 
 
-
-## Execution Videos
-Check out the execution videos on the leaderboard pages linked above. These videos provide transparent evidence of agent performance and enable verification of evaluation results.
 
 ## Discord
 Got feedback or found a bug? Hop into our [Discord](https://discord.com/invite/wgNfmFuqJF)!
