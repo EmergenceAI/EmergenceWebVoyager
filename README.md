@@ -14,6 +14,7 @@ EmergenceWebVoyager builds upon the original [WebVoyager benchmark](https://gith
 ## Leaderboard
 - Leaderboard And Leaderboard Video Viewer : Coming Soon 
 
+
 ## Discord
 Got feedback or found a bug? Hop into our [Discord](https://discord.com/invite/wgNfmFuqJF)!
 
