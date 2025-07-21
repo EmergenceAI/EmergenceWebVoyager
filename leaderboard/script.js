@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', function() {
         contentContainer.classList.add('hidden');
         loadingContainer.classList.remove('hidden');
         
-        const url = `https://storage.googleapis.com/emergence_webvoyager_annotations/${agent}/${index}.json`;
+        const url = `emergence_webvoyager_annotations/${agent}/${index}.json`;
         fetch(url)
             .then(response => {
                 if (!response.ok) {
