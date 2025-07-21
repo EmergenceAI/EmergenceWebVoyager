@@ -3,10 +3,7 @@ An enhanced version of webvoyager with methodological consideration
 
 ## Leaderboard
 - [Leaderboard Home](https://emergenceai.github.io/EmergenceWebVoyager/leaderboard/home.html)
-- Leaderboard Viewer : Coming Soon
-
-## Execution Videos
-Check out the execution videos on the leaderboard pages linked above.
+- Leaderboard Viewer : Coming Soon 
 
 ## Discord
 Got feedback or found a bug? Hop into our [Discord](https://discord.com/invite/wgNfmFuqJF)!
