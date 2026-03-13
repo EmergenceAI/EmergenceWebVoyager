@@ -1,4 +1,3 @@
-<!-- MODIFIED HTML -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,7 +20,7 @@
             <nav class="main-nav">
                 <ul>
                     <li><a href="home.html" class="active">Leaderboard</a></li>
-                    <li><a href="viewer.html" class="disabled-link">Execution Viewer</a></li>
+                    <li><a href="viewer.html">Execution Viewer</a></li>
                 </ul>
             </nav>
         </header>
@@ -39,10 +38,12 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <!-- Operator (Placeholder now) -->
+                    <!-- Agent 1 -->
                     <tr>
                         <td>Operator <button class="expand-btn" data-agent="operator"><i class="fas fa-plus"></i></button></td>
-                        <td colspan="3" class="coming-soon">Coming Soon</td>
+                        <td>68.79%</td>
+                        <td>93s</td>
+                        <td>175s</td>
                     </tr>
                     <tr id="operator-details" class="domain-details">
                         <td colspan="4">
@@ -56,64 +57,113 @@
                                     </tr>
                                 </thead>
                                 <tbody>
-                                    <tr>
-                                        <td colspan="4" class="coming-soon">Coming Soon</td>
+                                    <tr class="domain-row success">
+                                        <td>Apple</td>
+                                        <td>100%</td>
+                                        <td>137s</td>
+                                        <td>NA</td>
                                     </tr>
+                                    <tr class="domain-row success">
+                                        <td>Cambridge Dictionary</td>
+                                        <td>88.6%</td>
+                                        <td>65s</td>
+                                        <td>174s</td>
+                                    </tr>
+                                    <tr class="domain-row success">
+                                        <td>Coursera</td>
+                                        <td>88.6%</td>
+                                        <td>80s</td>
+                                        <td>93s</td>
+                                    </tr>
+                                    <tr class="domain-row success">
+                                        <td>BBC News</td>
+                                        <td>85.7%</td>
+                                        <td>98s</td>
+                                        <td>227s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Allrecipes</td>
+                                        <td>74.3%</td>
+                                        <td>69s</td>
+                                        <td>88s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>GitHub</td>
+                                        <td>74.3%</td>
+                                        <td>73s</td>
+                                        <td>143s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Wolfram Alpha</td>
+                                        <td>74.3%</td>
+                                        <td>49s</td>
+                                        <td>76s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Google Maps</td>
+                                        <td>71.4%</td>
+                                        <td>88s</td>
+                                        <td>175s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Search Engine</td>
+                                        <td>71.1%</td>
+                                        <td>83s</td>
+                                        <td>243s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Google Flights</td>
+                                        <td>62.9%</td>
+                                        <td>86s</td>
+                                        <td>73s</td>
+                                    </tr>
+                                    <tr class="domain-row medium">
+                                        <td>Hugging Face</td>
+                                        <td>60.0%</td>
+                                        <td>68s</td>
+                                        <td>99s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>ESPN</td>
+                                        <td>57.1%</td>
+                                        <td>122s</td>
+                                        <td>236s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Arxiv</td>
+                                        <td>54.3%</td>
+                                        <td>69s</td>
+                                        <td>88s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Amazon</td>
+                                        <td>40.0%</td>
+                                        <td>169s</td>
+                                        <td>208s</td>
+                                    </tr>
+                                    <tr class="domain-row low">
+                                        <td>Booking</td>
+                                        <td>28.6%</td>
+                                        <td>133s</td>
+                                        <td>287s</td>
+                                    </tr>
+         
                                 </tbody>
                             </table>
                         </td>
                     </tr>
 
-                <!-- Anthropic Computer Use -->
-                <tr>
-                    <td>Anthropic Computer Use <button class="expand-btn" data-agent="computer-use"><i class="fas fa-plus"></i></button></td>
-                    <td colspan="3" class="coming-soon">Coming Soon</td>
-                </tr>
-                <tr id="computer-use-details" class="domain-details">
-                    <td colspan="4">
-                        <table class="domain-table">
-                            <thead>
-                                <tr>
-                                    <th>Domain</th>
-                                    <th>Success Rate</th>
-                                    <th>Avg Completion Time (Success)</th>
-                                    <th>Avg Completion Time (Failure)</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td colspan="4" class="coming-soon">Coming Soon</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </td>
-                </tr>
+                    <!-- Agent 2 -->
+                    <tr>
+                        <td>Computer Use</td>
+                        <td colspan="3" class="coming-soon">Coming Soon</td>
+                    </tr>
 
-                <!-- Emergence WebAgent -->
-                <tr>
-                    <td>Emergence WebAgent <button class="expand-btn" data-agent="emergence"><i class="fas fa-plus"></i></button></td>
-                    <td colspan="3" class="coming-soon">Coming Soon</td>
-                </tr>
-                <tr id="emergence-details" class="domain-details">
-                    <td colspan="4">
-                        <table class="domain-table">
-                            <thead>
-                                <tr>
-                                    <th>Domain</th>
-                                    <th>Success Rate</th>
-                                    <th>Avg Completion Time (Success)</th>
-                                    <th>Avg Completion Time (Failure)</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td colspan="4" class="coming-soon">Coming Soon</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </td>
-                </tr>
-
+                    <!-- Agent 3 -->
+                    <tr>
+                        <td>Emergence WebAgent</td>
+                        <td colspan="3" class="coming-soon">Coming Soon</td>
+                    </tr>
 
                 </tbody>
             </table>
