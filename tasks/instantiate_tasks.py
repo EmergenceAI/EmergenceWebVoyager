@@ -1,5 +1,24 @@
 import json
+import builtins as _builtins_module
 from datetime import datetime, timedelta
+
+# Build a restricted builtins dict: keep what Python's runtime needs
+# (including __import__ for internal lazy imports like _strptime),
+# but remove functions that enable arbitrary code execution or filesystem access.
+# The string-level blocklist in generate_dynamic_data() prevents eval expressions
+# from directly calling __import__, import, exec, eval, etc.
+_DANGEROUS_BUILTINS = frozenset({
+    "eval", "exec", "compile", "open",
+    "getattr", "setattr", "delattr",
+    "globals", "locals", "vars", "dir",
+    "breakpoint", "input", "memoryview",
+    "exit", "quit", "help",
+})
+
+_SAFE_BUILTINS = {
+    k: v for k, v in vars(_builtins_module).items()
+    if k not in _DANGEROUS_BUILTINS
+}
 
 def generate_valentines_week():
     now = datetime.now()
@@ -34,19 +53,27 @@ def generate_weekend_dates_after_x_days(x_days):
 
 
 def generate_dynamic_data(evaluation_string):
-    """Generate dynamic data based on the evaluation string.
-    Note that this can potentially run unsafe code. Ensure that the input expressions are safe."""
+    """Generate dynamic data based on the evaluation string."""
 
-    safe_env = {
+    safe_globals = {"__builtins__": _SAFE_BUILTINS}
+    safe_locals = {
+        "datetime": datetime,
         "now": datetime.now,
         "timedelta": timedelta,
         "generate_valentines_week": generate_valentines_week,
         "generate_weekend_dates_after_x_days": generate_weekend_dates_after_x_days
     }
-    expression = evaluation_string[len("@eval:"):]  # Remove the prefix
-        # Try to evaluate the expression using eval with a restricted environment
-    evaluated_expression = eval(expression, None, safe_env)
-   
+
+    expression = evaluation_string[len("@eval:"):].strip()
+
+    # Reject expressions containing dunder attributes or import attempts
+    if any(token in expression for token in ("__", "import", "exec", "eval", "compile",
+                                              "open", "getattr", "setattr", "delattr",
+                                              "globals", "locals", "vars", "dir")):
+        raise ValueError(f"Disallowed token in eval expression: {expression!r}")
+
+    evaluated_expression = eval(expression, safe_globals, safe_locals)
+
     print(f"Evaluated expression: {evaluated_expression}")
     return evaluated_expression
 
